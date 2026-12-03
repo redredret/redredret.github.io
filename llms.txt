@@ -12,7 +12,7 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 
 ## The game in numbers
 
-- 222 items, including 86 pieces of gear (helmets, armour, swords, bows, staves, bucklers, rings, necklaces), from 140 crafting recipes
+- 222 items, including 86 pieces of gear (helmets, armor, swords, bows, staves, bucklers, rings, necklaces), from 140 crafting recipes
 - 30 kinds of monster, 14 of them bosses
 - 2 Stories: 19 fights in Greenshore's, then 20 across the Red Desert's 6 locations
 - The Endless Dungeon: 13 regions, a world map to plan trips on, and 10 pets to find
@@ -22,7 +22,7 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 
 ## The Farm
 
-The Farm is an endless run. Clear lines to gather logs, ore, fish and fibre, then craft with them. Quads, T-spins and combos gather more.
+The Farm is an endless run. Clear lines to gather logs, ore, fish and fiber, then craft with them. Quads, T-spins and combos gather more.
 
 - **Farm Solo**: Play on your own. Garbage rises every few pieces, so keep clearing.
 - **Farm Versus**: Up to ten players in a room, sending garbage at each other. You keep everything you gather.
@@ -30,7 +30,7 @@ The Farm is an endless run. Clear lines to gather logs, ore, fish and fibre, the
 
 ## Crafting and gear
 
-Smelt ore into ingots and weave fibre into fabric, then craft 86 pieces of gear from 140 recipes. Everything you wear shows on your character. Trade the rest with other players on the Market for Gold.
+Smelt ore into ingots and weave fiber into fabric, then craft 86 pieces of gear from 140 recipes. Everything you wear shows on your character. Trade the rest with other players on the Market for Gold.
 
 ## Dungeons
 
@@ -107,7 +107,7 @@ Not yet. LDBG needs a keyboard or a controller, so play it on a computer. Touch 
 
 ### How does the RPG side work?
 
-Clearing lines gathers logs, ore, fish and fibre on the Farm, or deals damage in a dungeon. Bigger clears hit harder, and Quads, T-spins and combos all pay extra. You earn XP and levels, spend points across 3 upgrade trees, craft gear and improve it at the Forge, finish quests, daily tasks and bounties, find pets, and open reward chests.
+Clearing lines gathers logs, ore, fish and fiber on the Farm, or deals damage in a dungeon. Bigger clears hit harder, and Quads, T-spins and combos all pay extra. You earn XP and levels, spend points across 3 upgrade trees, craft gear and improve it at the Forge, finish quests, daily tasks and bounties, find pets, and open reward chests.
 
 ### Can I play with friends?
 

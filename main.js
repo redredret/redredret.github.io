@@ -280,7 +280,7 @@
 
   // --- Inventory ----------------------------------------------------------------
 
-  const TYPE_NAMES = { material: 'Material', consumable: 'Food', weapon: 'Weapon', armor: 'Armour', accessory: 'Jewellery', quest: 'Quest item' };
+  const TYPE_NAMES = { material: 'Material', consumable: 'Food', weapon: 'Weapon', armor: 'Armor', accessory: 'Jewelry', quest: 'Quest item' };
 
   function buildInventory(items) {
     const root = document.querySelector('[data-inventory]');
