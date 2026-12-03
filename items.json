@@ -2,6 +2,7 @@
  {
   "id": "cultist_amulet",
   "icon": "cultist_amulet.webp",
+  "source": "b6875be1c4d03112",
   "name": "Cultist's Amulet",
   "rarity": "legendary",
   "type": "accessory",
@@ -10,6 +11,7 @@
  {
   "id": "hunters_ring_5",
   "icon": "hunters_ring_5.webp",
+  "source": "9e5e1f538403f4fe",
   "name": "Hunter's Ring V",
   "rarity": "legendary",
   "type": "accessory",
@@ -18,7 +20,17 @@
  {
   "id": "ancient_warhelm",
   "icon": "ancient_warhelm.webp",
+  "source": "0e35fb15a91d4ad8",
   "name": "Ancient Warhelm",
+  "rarity": "legendary",
+  "type": "armor",
+  "level": 55
+ },
+ {
+  "id": "unbound_focus",
+  "icon": "unbound_focus.webp",
+  "source": "0521f8f63a1faae1",
+  "name": "Unbound Focus",
   "rarity": "legendary",
   "type": "armor",
   "level": 55
@@ -26,6 +38,7 @@
  {
   "id": "ancient_coke",
   "icon": "ancient_coke.webp",
+  "source": "00d150539c7d0abe",
   "name": "Ancient Coke",
   "rarity": "legendary",
   "type": "material",
@@ -34,6 +47,7 @@
  {
   "id": "ancient_mask",
   "icon": "ancient_mask.webp",
+  "source": "82073bc90b015118",
   "name": "Ancient Mask",
   "rarity": "legendary",
   "type": "material",
@@ -42,7 +56,17 @@
  {
   "id": "bandit_crown",
   "icon": "bandit_crown.webp",
+  "source": "41fc0c669c1ee7e7",
   "name": "Bandit Crown",
+  "rarity": "legendary",
+  "type": "material",
+  "level": 1
+ },
+ {
+  "id": "binding_page",
+  "icon": "binding_page.webp",
+  "source": "2f554954e71831fb",
+  "name": "Binding Page",
   "rarity": "legendary",
   "type": "material",
   "level": 1
@@ -50,6 +74,7 @@
  {
   "id": "ornament_kit_gilded",
   "icon": "ornament_kit_gilded.webp",
+  "source": "61e6d301ff885930",
   "name": "Gilded Ornament Kit",
   "rarity": "legendary",
   "type": "material",
@@ -58,6 +83,7 @@
  {
   "id": "perfect_orichalcum",
   "icon": "perfect_orichalcum.webp",
+  "source": "2488d5af8f0df02c",
   "name": "Perfect Orichalcum",
   "rarity": "legendary",
   "type": "material",
@@ -66,6 +92,7 @@
  {
   "id": "respec_orb",
   "icon": "respec_orb.webp",
+  "source": "d5da1fca4def9fa3",
   "name": "Respec Orb",
   "rarity": "legendary",
   "type": "material",
@@ -74,6 +101,7 @@
  {
   "id": "pet_dog",
   "icon": "pet_dog.webp",
+  "source": "eec3014d7eaf127c",
   "name": "Cubey",
   "rarity": "legendary",
   "type": "pet",
@@ -82,6 +110,7 @@
  {
   "id": "pet_cyclops",
   "icon": "pet_cyclops.webp",
+  "source": "cfb807e43e55b839",
   "name": "Little Cyclops",
   "rarity": "legendary",
   "type": "pet",
@@ -90,6 +119,7 @@
  {
   "id": "pet_garbage_man",
   "icon": "pet_garbage_man.webp",
+  "source": "24161092c73716a4",
   "name": "Little Garbage Man",
   "rarity": "legendary",
   "type": "pet",
@@ -98,6 +128,7 @@
  {
   "id": "pet_golem",
   "icon": "pet_golem.webp",
+  "source": "a998e224d6d2e20d",
   "name": "Little Golem",
   "rarity": "legendary",
   "type": "pet",
@@ -106,6 +137,7 @@
  {
   "id": "pet_sarcophagus",
   "icon": "pet_sarcophagus.webp",
+  "source": "6d74dc2e2943dea2",
   "name": "Little Sarcophagus",
   "rarity": "legendary",
   "type": "pet",
@@ -114,6 +146,7 @@
  {
   "id": "pet_slime_king",
   "icon": "pet_slime_king.webp",
+  "source": "d2452b01d1b7a563",
   "name": "Little Slime King",
   "rarity": "legendary",
   "type": "pet",
@@ -122,6 +155,7 @@
  {
   "id": "pet_bandit",
   "icon": "pet_bandit.webp",
+  "source": "9a37d7291786bb29",
   "name": "Pet Bandit",
   "rarity": "legendary",
   "type": "pet",
@@ -130,6 +164,7 @@
  {
   "id": "pet_cultist",
   "icon": "pet_cultist.webp",
+  "source": "d1bb6649099dd5fa",
   "name": "Pet Cultist",
   "rarity": "legendary",
   "type": "pet",
@@ -138,6 +173,7 @@
  {
   "id": "pet_entling",
   "icon": "pet_entling.webp",
+  "source": "07fb4b28dcddbbce",
   "name": "Pet Entling",
   "rarity": "legendary",
   "type": "pet",
@@ -146,6 +182,7 @@
  {
   "id": "pet_zombie",
   "icon": "pet_zombie.webp",
+  "source": "0d89b105cc835633",
   "name": "Pet Zombie",
   "rarity": "legendary",
   "type": "pet",
@@ -154,6 +191,7 @@
  {
   "id": "clutched_ring",
   "icon": "clutched_ring.webp",
+  "source": "54a24a8fa5c284af",
   "name": "Clutched Ring",
   "rarity": "epic",
   "type": "accessory",
@@ -162,14 +200,16 @@
  {
   "id": "fang_necklace",
   "icon": "fang_necklace.webp",
+  "source": "2dfa77c48570c387",
   "name": "Fang Necklace",
   "rarity": "epic",
   "type": "accessory",
-  "level": 30
+  "level": 22
  },
  {
   "id": "hourglass_amulet",
   "icon": "hourglass_amulet.webp",
+  "source": "4ad53e8907e70291",
   "name": "Hourglass Amulet",
   "rarity": "epic",
   "type": "accessory",
@@ -178,6 +218,7 @@
  {
   "id": "hunters_ring_3",
   "icon": "hunters_ring_3.webp",
+  "source": "c77d343f255ec365",
   "name": "Hunter's Ring III",
   "rarity": "epic",
   "type": "accessory",
@@ -186,6 +227,7 @@
  {
   "id": "hunters_ring_4",
   "icon": "hunters_ring_4.webp",
+  "source": "d4f91aec6daf5736",
   "name": "Hunter's Ring IV",
   "rarity": "epic",
   "type": "accessory",
@@ -194,6 +236,7 @@
  {
   "id": "kings_amulet",
   "icon": "kings_amulet.webp",
+  "source": "4c2b9ef6eb960802",
   "name": "King's Amulet",
   "rarity": "epic",
   "type": "accessory",
@@ -202,6 +245,7 @@
  {
   "id": "ring_of_goop",
   "icon": "ring_of_goop.webp",
+  "source": "d9c9db8694721da4",
   "name": "Oozing Ring",
   "rarity": "epic",
   "type": "accessory",
@@ -210,6 +254,7 @@
  {
   "id": "recycler_ring",
   "icon": "recycler_ring.webp",
+  "source": "ca3b330a3eee8729",
   "name": "Recycler's Ring",
   "rarity": "epic",
   "type": "accessory",
@@ -218,6 +263,7 @@
  {
   "id": "ring_of_garbage",
   "icon": "ring_of_garbage.webp",
+  "source": "d706f232e91332fe",
   "name": "Ring of Garbage",
   "rarity": "epic",
   "type": "accessory",
@@ -226,6 +272,7 @@
  {
   "id": "ring_of_thorns",
   "icon": "ring_of_thorns.webp",
+  "source": "4e19a1e614011216",
   "name": "Ring of Thorns",
   "rarity": "epic",
   "type": "accessory",
@@ -234,6 +281,7 @@
  {
   "id": "barbed_buckler",
   "icon": "barbed_buckler.webp",
+  "source": "ca9b77aaf7fdb2d3",
   "name": "Barbed Buckler",
   "rarity": "epic",
   "type": "armor",
@@ -242,6 +290,7 @@
  {
   "id": "bernie_spirit_hat",
   "icon": "bernie_spirit_hat.webp",
+  "source": "74825f57cf340f89",
   "name": "Bernie's Spirit Hat",
   "rarity": "epic",
   "type": "armor",
@@ -250,22 +299,25 @@
  {
   "id": "cultists_focus",
   "icon": "cultists_focus.webp",
+  "source": "d45c23808d7efb65",
   "name": "Cultist's Focus",
   "rarity": "epic",
   "type": "armor",
-  "level": 40
+  "level": 47
  },
  {
   "id": "dune_goggles",
   "icon": "dune_goggles.webp",
+  "source": "ecd9a89eb1cff1c4",
   "name": "Dune Goggles",
   "rarity": "epic",
   "type": "armor",
-  "level": 35
+  "level": 26
  },
  {
   "id": "lotus_hat",
   "icon": "lotus_hat.webp",
+  "source": "2c83a3fa50780a7e",
   "name": "Lotus Hat",
   "rarity": "epic",
   "type": "armor",
@@ -274,6 +326,7 @@
  {
   "id": "lotus_robe",
   "icon": "lotus_robe.webp",
+  "source": "12b02c4a5de80df4",
   "name": "Lotus Robe",
   "rarity": "epic",
   "type": "armor",
@@ -282,6 +335,7 @@
  {
   "id": "lotus_tome",
   "icon": "lotus_tome.webp",
+  "source": "9336d62327839cb7",
   "name": "Lotus Tome",
   "rarity": "epic",
   "type": "armor",
@@ -290,6 +344,7 @@
  {
   "id": "lotus_cap",
   "icon": "lotus_cap.webp",
+  "source": "1c27d03856a41f12",
   "name": "Lotus-Lined Cap",
   "rarity": "epic",
   "type": "armor",
@@ -298,6 +353,7 @@
  {
   "id": "lotus_tunic",
   "icon": "lotus_tunic.webp",
+  "source": "7b22bbceceeda686",
   "name": "Lotus-Lined Tunic",
   "rarity": "epic",
   "type": "armor",
@@ -306,6 +362,7 @@
  {
   "id": "marauders_harness",
   "icon": "marauders_harness.webp",
+  "source": "1aa7a68ca8883354",
   "name": "Marauder's Harness",
   "rarity": "epic",
   "type": "armor",
@@ -314,6 +371,7 @@
  {
   "id": "orichalcum_armor",
   "icon": "orichalcum_armor.webp",
+  "source": "5b8d74420fe263f6",
   "name": "Orichalcum Armor",
   "rarity": "epic",
   "type": "armor",
@@ -322,6 +380,7 @@
  {
   "id": "orichalcum_buckler",
   "icon": "orichalcum_buckler.webp",
+  "source": "bde1e1a21350709c",
   "name": "Orichalcum Buckler",
   "rarity": "epic",
   "type": "armor",
@@ -330,6 +389,7 @@
  {
   "id": "orichalcum_helmet",
   "icon": "orichalcum_helmet.webp",
+  "source": "3e6e7017858f2a16",
   "name": "Orichalcum Helmet",
   "rarity": "epic",
   "type": "armor",
@@ -338,6 +398,7 @@
  {
   "id": "fused_warlord_helm",
   "icon": "fused_warlord_helm.webp",
+  "source": "20504138077c1b60",
   "name": "Orichalcum Warhelm",
   "rarity": "epic",
   "type": "armor",
@@ -346,6 +407,7 @@
  {
   "id": "punchy_spiked_hat",
   "icon": "punchy_spiked_hat.webp",
+  "source": "441d3c119886cdc4",
   "name": "Punchy's Spiked Hat",
   "rarity": "epic",
   "type": "armor",
@@ -354,6 +416,7 @@
  {
   "id": "shooty_goggled_hat",
   "icon": "shooty_goggled_hat.webp",
+  "source": "b45b12d4f293ea1e",
   "name": "Shooty's Goggled Hat",
   "rarity": "epic",
   "type": "armor",
@@ -362,6 +425,7 @@
  {
   "id": "spiked_buckler",
   "icon": "spiked_buckler.webp",
+  "source": "fb4385a272473380",
   "name": "Spiked Buckler",
   "rarity": "epic",
   "type": "armor",
@@ -370,6 +434,7 @@
  {
   "id": "spiritsight_hat",
   "icon": "spiritsight_hat.webp",
+  "source": "af16ddac324543c5",
   "name": "Spiritsight Hat",
   "rarity": "epic",
   "type": "armor",
@@ -378,14 +443,16 @@
  {
   "id": "warlords_horned_helm",
   "icon": "warlords_horned_helm.webp",
+  "source": "59076ae15c42a569",
   "name": "Warlord's Horned Helm",
   "rarity": "epic",
   "type": "armor",
-  "level": 35
+  "level": 28
  },
  {
   "id": "royal_slime_broth",
   "icon": "royal_slime_broth.webp",
+  "source": "b7fe9a84918562d9",
   "name": "Royal Slime Broth",
   "rarity": "epic",
   "type": "consumable",
@@ -394,6 +461,7 @@
  {
   "id": "cult_idol",
   "icon": "cult_idol.webp",
+  "source": "5f73afc34425f42b",
   "name": "Cult Idol",
   "rarity": "epic",
   "type": "material",
@@ -402,6 +470,7 @@
  {
   "id": "darkwood_log",
   "icon": "darkwood_log.webp",
+  "source": "ceb919ec7a6f6122",
   "name": "Darkwood Log",
   "rarity": "epic",
   "type": "material",
@@ -410,6 +479,7 @@
  {
   "id": "darkwood_plank",
   "icon": "darkwood_plank.webp",
+  "source": "f783e857cc7dd2d5",
   "name": "Darkwood Plank",
   "rarity": "epic",
   "type": "material",
@@ -418,6 +488,7 @@
  {
   "id": "desert_orb",
   "icon": "desert_orb.webp",
+  "source": "706e9098d6615d7c",
   "name": "Desert Orb",
   "rarity": "epic",
   "type": "material",
@@ -426,6 +497,7 @@
  {
   "id": "duskhide",
   "icon": "duskhide.webp",
+  "source": "9aee2748f1fad958",
   "name": "Duskhide",
   "rarity": "epic",
   "type": "material",
@@ -434,6 +506,7 @@
  {
   "id": "gamblers_brew",
   "icon": "gamblers_brew.webp",
+  "source": "4e3f8a1c2090ec66",
   "name": "Gambler's Brew",
   "rarity": "epic",
   "type": "material",
@@ -442,6 +515,7 @@
  {
   "id": "gilded_draught",
   "icon": "gilded_draught.webp",
+  "source": "53c0565461761b76",
   "name": "Gilded Draught",
   "rarity": "epic",
   "type": "material",
@@ -450,6 +524,7 @@
  {
   "id": "great_fang",
   "icon": "great_fang.webp",
+  "source": "eea765c1a0a64469",
   "name": "Great Fang",
   "rarity": "epic",
   "type": "material",
@@ -458,6 +533,7 @@
  {
   "id": "hunters_trophy",
   "icon": "hunters_trophy.webp",
+  "source": "e49bed998cefd994",
   "name": "Hunter's Trophy",
   "rarity": "epic",
   "type": "material",
@@ -466,6 +542,7 @@
  {
   "id": "lotus_cloth",
   "icon": "lotus_cloth.webp",
+  "source": "bcd752fc9ed6b054",
   "name": "Lotus Cloth",
   "rarity": "epic",
   "type": "material",
@@ -474,6 +551,7 @@
  {
   "id": "lotus_leaves",
   "icon": "lotus_leaves.webp",
+  "source": "04018594b61fb791",
   "name": "Lotus Leaves",
   "rarity": "epic",
   "type": "material",
@@ -482,6 +560,7 @@
  {
   "id": "orichalcum_ingot",
   "icon": "orichalcum_ingot.webp",
+  "source": "cff72ffc9bd89ee7",
   "name": "Orichalcum Ingot",
   "rarity": "epic",
   "type": "material",
@@ -490,6 +569,7 @@
  {
   "id": "orichalcum_ore",
   "icon": "orichalcum_ore.webp",
+  "source": "715a333087462225",
   "name": "Orichalcum Ore",
   "rarity": "epic",
   "type": "material",
@@ -498,6 +578,7 @@
  {
   "id": "respec_shard",
   "icon": "respec_shard.webp",
+  "source": "f0485c3805f42f30",
   "name": "Respec Shard",
   "rarity": "epic",
   "type": "material",
@@ -506,6 +587,7 @@
  {
   "id": "scholars_tea",
   "icon": "scholars_tea.webp",
+  "source": "d114c6ae5e0a5cc1",
   "name": "Scholar's Tea",
   "rarity": "epic",
   "type": "material",
@@ -514,6 +596,7 @@
  {
   "id": "smoked_lens",
   "icon": "smoked_lens.webp",
+  "source": "8e84055c7d0508b1",
   "name": "Smoked Lens",
   "rarity": "epic",
   "type": "material",
@@ -522,6 +605,7 @@
  {
   "id": "old_mans_chain",
   "icon": "old_mans_chain.webp",
+  "source": "89e2e1278522d57c",
   "name": "The Old Man's Chain",
   "rarity": "epic",
   "type": "material",
@@ -530,6 +614,7 @@
  {
   "id": "thick_slime",
   "icon": "thick_slime.webp",
+  "source": "aaefc57e9a045ff4",
   "name": "Thick Slime",
   "rarity": "epic",
   "type": "material",
@@ -538,6 +623,7 @@
  {
   "id": "trapped_spirit",
   "icon": "trapped_spirit.webp",
+  "source": "bc646ed03054cb82",
   "name": "Trapped Spirit",
   "rarity": "epic",
   "type": "material",
@@ -546,6 +632,7 @@
  {
   "id": "bandit_blade_a",
   "icon": "bandit_blade_a.webp",
+  "source": "5c43446794c7d045",
   "name": "Bandit Blade (A)",
   "rarity": "epic",
   "type": "weapon",
@@ -554,6 +641,7 @@
  {
   "id": "darkwood_bow",
   "icon": "darkwood_bow.webp",
+  "source": "787158e4c499b4d6",
   "name": "Darkwood Bow",
   "rarity": "epic",
   "type": "weapon",
@@ -562,6 +650,7 @@
  {
   "id": "darkwood_staff",
   "icon": "darkwood_staff.webp",
+  "source": "57b978aeb66b227d",
   "name": "Darkwood Staff",
   "rarity": "epic",
   "type": "weapon",
@@ -570,6 +659,7 @@
  {
   "id": "fanged_ipe_bow",
   "icon": "fanged_ipe_bow.webp",
+  "source": "660b6eae20f2992b",
   "name": "Fanged Ipe Bow",
   "rarity": "epic",
   "type": "weapon",
@@ -578,6 +668,7 @@
  {
   "id": "horned_staff",
   "icon": "horned_staff.webp",
+  "source": "4c2087ecea1c09d1",
   "name": "Horned Staff",
   "rarity": "epic",
   "type": "weapon",
@@ -586,6 +677,7 @@
  {
   "id": "orichalcum_sword",
   "icon": "orichalcum_sword.webp",
+  "source": "d4daf768c837e94f",
   "name": "Orichalcum Sword",
   "rarity": "epic",
   "type": "weapon",
@@ -594,6 +686,7 @@
  {
   "id": "raider_scimitar",
   "icon": "raider_scimitar.webp",
+  "source": "cb4abae431de0e8e",
   "name": "Raider Scimitar",
   "rarity": "epic",
   "type": "weapon",
@@ -602,6 +695,7 @@
  {
   "id": "spiky_bow",
   "icon": "spiky_bow.webp",
+  "source": "22562f8af31ee4ea",
   "name": "Spiky Bow",
   "rarity": "epic",
   "type": "weapon",
@@ -610,6 +704,7 @@
  {
   "id": "sunstone_staff",
   "icon": "sunstone_staff.webp",
+  "source": "c8ddb6b538605ed4",
   "name": "Sunstone Staff",
   "rarity": "epic",
   "type": "weapon",
@@ -618,6 +713,7 @@
  {
   "id": "hunters_ring_1",
   "icon": "hunters_ring_1.webp",
+  "source": "3483810b76569436",
   "name": "Hunter's Ring I",
   "rarity": "rare",
   "type": "accessory",
@@ -626,6 +722,7 @@
  {
   "id": "hunters_ring_2",
   "icon": "hunters_ring_2.webp",
+  "source": "db8c2e023cd510d0",
   "name": "Hunter's Ring II",
   "rarity": "rare",
   "type": "accessory",
@@ -634,6 +731,7 @@
  {
   "id": "kamikaze_necklace",
   "icon": "kamikaze_necklace.webp",
+  "source": "a11ab4e4ef1e8d2c",
   "name": "Kamikaze Necklace",
   "rarity": "rare",
   "type": "accessory",
@@ -642,6 +740,7 @@
  {
   "id": "adamantite_armor",
   "icon": "adamantite_armor.webp",
+  "source": "4f9dd38523712883",
   "name": "Adamantite Armor",
   "rarity": "rare",
   "type": "armor",
@@ -650,6 +749,7 @@
  {
   "id": "adamantite_buckler",
   "icon": "adamantite_buckler.webp",
+  "source": "927606e0d0deec66",
   "name": "Adamantite Buckler",
   "rarity": "rare",
   "type": "armor",
@@ -658,6 +758,7 @@
  {
   "id": "adamantite_helmet",
   "icon": "adamantite_helmet.webp",
+  "source": "9606f87d59790f34",
   "name": "Adamantite Helmet",
   "rarity": "rare",
   "type": "armor",
@@ -666,14 +767,16 @@
  {
   "id": "bernie_hat",
   "icon": "bernie_hat.webp",
+  "source": "0fc2a19ef1d20a51",
   "name": "Bernie's Hat",
   "rarity": "rare",
   "type": "armor",
-  "level": 10
+  "level": 20
  },
  {
   "id": "cultist_book",
   "icon": "cultist_book.webp",
+  "source": "c3875211291f000d",
   "name": "Cultist Book",
   "rarity": "rare",
   "type": "armor",
@@ -682,6 +785,7 @@
  {
   "id": "cultist_robe",
   "icon": "cultist_robe.webp",
+  "source": "42f89db758eaf1ac",
   "name": "Cultist Robe",
   "rarity": "rare",
   "type": "armor",
@@ -690,14 +794,16 @@
  {
   "id": "fang_quiver",
   "icon": "fang_quiver.webp",
+  "source": "9773703ea2611084",
   "name": "Fang Quiver",
   "rarity": "rare",
   "type": "armor",
-  "level": 30
+  "level": 22
  },
  {
   "id": "nettle_hat",
   "icon": "nettle_hat.webp",
+  "source": "10dfc8a0e6498405",
   "name": "Nettle Hat",
   "rarity": "rare",
   "type": "armor",
@@ -706,6 +812,7 @@
  {
   "id": "nettle_robe",
   "icon": "nettle_robe.webp",
+  "source": "e616f0ae98551ea9",
   "name": "Nettle Robe",
   "rarity": "rare",
   "type": "armor",
@@ -714,30 +821,34 @@
  {
   "id": "punchy_hat",
   "icon": "punchy_hat.webp",
+  "source": "2185da5b7eed9f6b",
   "name": "Punchy's Hat",
   "rarity": "rare",
   "type": "armor",
-  "level": 10
+  "level": 20
  },
  {
   "id": "riveted_adamantite_armor",
   "icon": "riveted_adamantite_armor.webp",
+  "source": "156d9f8a210e17ee",
   "name": "Riveted Adamantite Armor",
   "rarity": "rare",
   "type": "armor",
-  "level": 40
+  "level": 49
  },
  {
   "id": "riveted_adamantite_buckler",
   "icon": "riveted_adamantite_buckler.webp",
+  "source": "b08d2188d0b46d51",
   "name": "Riveted Adamantite Buckler",
   "rarity": "rare",
   "type": "armor",
-  "level": 40
+  "level": 48
  },
  {
   "id": "rugged_cap",
   "icon": "rugged_cap.webp",
+  "source": "789f97ad68dfc26d",
   "name": "Rugged Hide Cap",
   "rarity": "rare",
   "type": "armor",
@@ -746,6 +857,7 @@
  {
   "id": "rugged_chest",
   "icon": "rugged_chest.webp",
+  "source": "4fd8db33f88e5c98",
   "name": "Rugged Hide Cuirass",
   "rarity": "rare",
   "type": "armor",
@@ -754,14 +866,16 @@
  {
   "id": "shooty_hat",
   "icon": "shooty_hat.webp",
+  "source": "2c154c2fd01c05d4",
   "name": "Shooty's Hat",
   "rarity": "rare",
   "type": "armor",
-  "level": 10
+  "level": 20
  },
  {
   "id": "silkweave_robe",
   "icon": "silkweave_robe.webp",
+  "source": "3cf20e5d3d0a0353",
   "name": "Silkweave Robe",
   "rarity": "rare",
   "type": "armor",
@@ -770,6 +884,7 @@
  {
   "id": "emergency_ration",
   "icon": "emergency_ration.webp",
+  "source": "ce7e89bab9ec7cd9",
   "name": "Emergency Ration",
   "rarity": "rare",
   "type": "consumable",
@@ -778,6 +893,7 @@
  {
   "id": "slime_broth",
   "icon": "slime_broth.webp",
+  "source": "5011ad0d771f4978",
   "name": "Slime Broth",
   "rarity": "rare",
   "type": "consumable",
@@ -786,6 +902,7 @@
  {
   "id": "trout_pie",
   "icon": "trout_pie.webp",
+  "source": "eb80315c4e0228f5",
   "name": "Trout Pie",
   "rarity": "rare",
   "type": "consumable",
@@ -794,6 +911,7 @@
  {
   "id": "worm_steak",
   "icon": "worm_steak.webp",
+  "source": "df6f061de08e3be3",
   "name": "Worm Steak",
   "rarity": "rare",
   "type": "consumable",
@@ -802,6 +920,7 @@
  {
   "id": "adamantite_ingot",
   "icon": "adamantite_ingot.webp",
+  "source": "0fb8b9c484cbf892",
   "name": "Adamantite Ingot",
   "rarity": "rare",
   "type": "material",
@@ -810,6 +929,7 @@
  {
   "id": "adamantite_ore",
   "icon": "adamantite_ore.webp",
+  "source": "2ddcb023cc1d1d88",
   "name": "Adamantite Ore",
   "rarity": "rare",
   "type": "material",
@@ -818,6 +938,7 @@
  {
   "id": "horn",
   "icon": "horn.webp",
+  "source": "af5f69c2399f02e7",
   "name": "Broken Horn",
   "rarity": "rare",
   "type": "material",
@@ -826,6 +947,7 @@
  {
   "id": "burial_wrap",
   "icon": "burial_wrap.webp",
+  "source": "4f038b1bb00b33a5",
   "name": "Burial Wrap",
   "rarity": "rare",
   "type": "material",
@@ -834,6 +956,7 @@
  {
   "id": "bushy_tail",
   "icon": "bushy_tail.webp",
+  "source": "c9c60eb9b82cb910",
   "name": "Bushy Tail",
   "rarity": "rare",
   "type": "material",
@@ -842,6 +965,7 @@
  {
   "id": "clutch_idol",
   "icon": "clutch_idol.webp",
+  "source": "963b8e1d0891e70d",
   "name": "Clutch Idol",
   "rarity": "rare",
   "type": "material",
@@ -850,6 +974,7 @@
  {
   "id": "crew_badge",
   "icon": "crew_badge.webp",
+  "source": "7fd7eda7c6fc1627",
   "name": "Crew Badge",
   "rarity": "rare",
   "type": "material",
@@ -858,6 +983,7 @@
  {
   "id": "cult_sigil",
   "icon": "cult_sigil.webp",
+  "source": "10cd5e35279409e4",
   "name": "Cult Sigil",
   "rarity": "rare",
   "type": "material",
@@ -866,6 +992,7 @@
  {
   "id": "garbage_idol",
   "icon": "garbage_idol.webp",
+  "source": "581066d675cca43c",
   "name": "Garbage Idol",
   "rarity": "rare",
   "type": "material",
@@ -874,6 +1001,7 @@
  {
   "id": "grave_tooth",
   "icon": "grave_tooth.webp",
+  "source": "5118cb8cfd1be126",
   "name": "Grave Tooth",
   "rarity": "rare",
   "type": "material",
@@ -882,6 +1010,7 @@
  {
   "id": "heartwood_knot",
   "icon": "heartwood_knot.webp",
+  "source": "1d37902b4978663e",
   "name": "Heartwood Knot",
   "rarity": "rare",
   "type": "material",
@@ -890,6 +1019,7 @@
  {
   "id": "horn_chunk",
   "icon": "horn_chunk.webp",
+  "source": "f13c4c89c01cafd8",
   "name": "Horn Chunks",
   "rarity": "rare",
   "type": "material",
@@ -898,6 +1028,7 @@
  {
   "id": "ipe_log",
   "icon": "ipe_log.webp",
+  "source": "3ba0272bbea6b331",
   "name": "Ipe Log",
   "rarity": "rare",
   "type": "material",
@@ -906,6 +1037,7 @@
  {
   "id": "ipe_plank",
   "icon": "ipe_plank.webp",
+  "source": "f3121f39b71e1318",
   "name": "Ipe Plank",
   "rarity": "rare",
   "type": "material",
@@ -914,6 +1046,7 @@
  {
   "id": "kamikaze_idol",
   "icon": "kamikaze_idol.webp",
+  "source": "6cbfe17ac27825e7",
   "name": "Kamikaze Idol",
   "rarity": "rare",
   "type": "material",
@@ -922,6 +1055,7 @@
  {
   "id": "kings_idol",
   "icon": "kings_idol.webp",
+  "source": "1e685d4081411d4e",
   "name": "King's Idol",
   "rarity": "rare",
   "type": "material",
@@ -930,6 +1064,7 @@
  {
   "id": "nettle",
   "icon": "nettle.webp",
+  "source": "24ea969cfc4b1459",
   "name": "Nettle",
   "rarity": "rare",
   "type": "material",
@@ -938,6 +1073,7 @@
  {
   "id": "nettle_fabric",
   "icon": "nettle_fabric.webp",
+  "source": "bc5610f6d104acd3",
   "name": "Nettle Fabric",
   "rarity": "rare",
   "type": "material",
@@ -946,6 +1082,7 @@
  {
   "id": "goop_idol",
   "icon": "goop_idol.webp",
+  "source": "b26faed6168228b5",
   "name": "Ooze Idol",
   "rarity": "rare",
   "type": "material",
@@ -954,6 +1091,7 @@
  {
   "id": "riveted_plate",
   "icon": "riveted_plate.webp",
+  "source": "f2c988ca1ad44edd",
   "name": "Riveted Plate",
   "rarity": "rare",
   "type": "material",
@@ -962,6 +1100,7 @@
  {
   "id": "rockling_core",
   "icon": "rockling_core.webp",
+  "source": "300ce277dcde8280",
   "name": "Rockling Core",
   "rarity": "rare",
   "type": "material",
@@ -970,6 +1109,7 @@
  {
   "id": "royal_jelly",
   "icon": "royal_jelly.webp",
+  "source": "bd2c9a12a5826d32",
   "name": "Royal Jelly",
   "rarity": "rare",
   "type": "material",
@@ -978,6 +1118,7 @@
  {
   "id": "rugged_hide",
   "icon": "rugged_hide.webp",
+  "source": "3efa95bc06e95df1",
   "name": "Rugged Hide",
   "rarity": "rare",
   "type": "material",
@@ -986,6 +1127,7 @@
  {
   "id": "sand_idol",
   "icon": "sand_idol.webp",
+  "source": "8d4fc60adde9bc3b",
   "name": "Sand Idol",
   "rarity": "rare",
   "type": "material",
@@ -994,6 +1136,7 @@
  {
   "id": "sand_leather",
   "icon": "sand_leather.webp",
+  "source": "bbafb117d1ff2d9b",
   "name": "Sand Leather",
   "rarity": "rare",
   "type": "material",
@@ -1002,6 +1145,7 @@
  {
   "id": "scrap_idol",
   "icon": "scrap_idol.webp",
+  "source": "e640c6a75775c1e2",
   "name": "Scrap Idol",
   "rarity": "rare",
   "type": "material",
@@ -1010,6 +1154,7 @@
  {
   "id": "slime_core",
   "icon": "slime_core.webp",
+  "source": "eca87b7ad1043336",
   "name": "Slime Core",
   "rarity": "rare",
   "type": "material",
@@ -1018,6 +1163,7 @@
  {
   "id": "slime_key",
   "icon": "slime_key.webp",
+  "source": "7c82d96d910c473e",
   "name": "Slime Key",
   "rarity": "rare",
   "type": "material",
@@ -1026,6 +1172,7 @@
  {
   "id": "spider_fang",
   "icon": "spider_fang.webp",
+  "source": "0c2b1b0857c779cd",
   "name": "Spider Fang",
   "rarity": "rare",
   "type": "material",
@@ -1034,6 +1181,7 @@
  {
   "id": "spider_silk",
   "icon": "spider_silk.webp",
+  "source": "c58247127fd0af80",
   "name": "Spider Silk",
   "rarity": "rare",
   "type": "material",
@@ -1042,6 +1190,7 @@
  {
   "id": "sunstone_shard",
   "icon": "sunstone_shard.webp",
+  "source": "5c556cc5468af720",
   "name": "Sunstone Shard",
   "rarity": "rare",
   "type": "material",
@@ -1050,6 +1199,7 @@
  {
   "id": "thorny_idol",
   "icon": "thorny_idol.webp",
+  "source": "0c65f2dcb72aeff4",
   "name": "Thorny Idol",
   "rarity": "rare",
   "type": "material",
@@ -1058,6 +1208,7 @@
  {
   "id": "wanted_poster",
   "icon": "wanted_poster.webp",
+  "source": "7925d430e7b223b3",
   "name": "Wanted Poster",
   "rarity": "rare",
   "type": "material",
@@ -1066,6 +1217,7 @@
  {
   "id": "wormling_husk",
   "icon": "wormling_husk.webp",
+  "source": "7cc4f20fab3b35c0",
   "name": "Wormling Husk",
   "rarity": "rare",
   "type": "material",
@@ -1074,6 +1226,7 @@
  {
   "id": "adamantite_sword",
   "icon": "adamantite_sword.webp",
+  "source": "719d64e044e64641",
   "name": "Adamantite Sword",
   "rarity": "rare",
   "type": "weapon",
@@ -1082,6 +1235,7 @@
  {
   "id": "burning_staff",
   "icon": "burning_staff.webp",
+  "source": "9fee4e559b618fc4",
   "name": "Burning Staff",
   "rarity": "rare",
   "type": "weapon",
@@ -1090,6 +1244,7 @@
  {
   "id": "ipe_bow",
   "icon": "ipe_bow.webp",
+  "source": "31a3e7627c7d96a4",
   "name": "Ipe Bow",
   "rarity": "rare",
   "type": "weapon",
@@ -1098,6 +1253,7 @@
  {
   "id": "kris",
   "icon": "kris.webp",
+  "source": "277c43563c1733db",
   "name": "Kris",
   "rarity": "rare",
   "type": "weapon",
@@ -1106,6 +1262,7 @@
  {
   "id": "magic_ring",
   "icon": "magic_ring.webp",
+  "source": "4422a37a9d8e8891",
   "name": "Magic Ring",
   "rarity": "uncommon",
   "type": "accessory",
@@ -1114,6 +1271,7 @@
  {
   "id": "cotton_hat",
   "icon": "cotton_hat.webp",
+  "source": "95e48f2ec0409575",
   "name": "Cotton Hat",
   "rarity": "uncommon",
   "type": "armor",
@@ -1122,6 +1280,7 @@
  {
   "id": "cotton_robe",
   "icon": "cotton_robe.webp",
+  "source": "bd6feb430ec182f6",
   "name": "Cotton Robe",
   "rarity": "uncommon",
   "type": "armor",
@@ -1130,6 +1289,7 @@
  {
   "id": "iron_armor",
   "icon": "iron_armor.webp",
+  "source": "d8406be548a9254a",
   "name": "Iron Armor",
   "rarity": "uncommon",
   "type": "armor",
@@ -1138,6 +1298,7 @@
  {
   "id": "mithril_armor",
   "icon": "mithril_armor.webp",
+  "source": "c5f7b9072a2d4549",
   "name": "Mithril Armor",
   "rarity": "uncommon",
   "type": "armor",
@@ -1146,6 +1307,7 @@
  {
   "id": "mithril_buckler",
   "icon": "mithril_buckler.webp",
+  "source": "6f877a4e59d68fa2",
   "name": "Mithril Buckler",
   "rarity": "uncommon",
   "type": "armor",
@@ -1154,6 +1316,7 @@
  {
   "id": "mithril_helmet",
   "icon": "mithril_helmet.webp",
+  "source": "3efbf1c97098d950",
   "name": "Mithril Helmet",
   "rarity": "uncommon",
   "type": "armor",
@@ -1162,6 +1325,7 @@
  {
   "id": "rough_leather_cap",
   "icon": "rough_leather_cap.webp",
+  "source": "e1d6e8189408c3d9",
   "name": "Rough Leather Cap",
   "rarity": "uncommon",
   "type": "armor",
@@ -1170,6 +1334,7 @@
  {
   "id": "rough_leather_tunic",
   "icon": "rough_leather_tunic.webp",
+  "source": "d7db8710e659d854",
   "name": "Rough Leather Tunic",
   "rarity": "uncommon",
   "type": "armor",
@@ -1178,6 +1343,7 @@
  {
   "id": "carrot_stew",
   "icon": "carrot_stew.webp",
+  "source": "0169d5265d05cec6",
   "name": "Carrot Stew",
   "rarity": "uncommon",
   "type": "consumable",
@@ -1186,6 +1352,7 @@
  {
   "id": "sardine_stew",
   "icon": "sardine_stew.webp",
+  "source": "5f76402da0cdca48",
   "name": "Guppy Stew",
   "rarity": "uncommon",
   "type": "consumable",
@@ -1194,6 +1361,7 @@
  {
   "id": "minor_healing_potion",
   "icon": "minor_healing_potion.webp",
+  "source": "7bc5fef38fdf0f0e",
   "name": "Minor Healing Potion",
   "rarity": "uncommon",
   "type": "consumable",
@@ -1202,6 +1370,7 @@
  {
   "id": "trail_mix",
   "icon": "trail_mix.webp",
+  "source": "04c449fcc699ad1e",
   "name": "Trail Mix",
   "rarity": "uncommon",
   "type": "consumable",
@@ -1210,6 +1379,7 @@
  {
   "id": "bernie_skin",
   "icon": "bernie_skin.webp",
+  "source": "2335976ded40a365",
   "name": "Bernie's Skin",
   "rarity": "uncommon",
   "type": "material",
@@ -1218,6 +1388,7 @@
  {
   "id": "cotton",
   "icon": "cotton.webp",
+  "source": "543ba3730c72af7c",
   "name": "Cotton",
   "rarity": "uncommon",
   "type": "material",
@@ -1226,6 +1397,7 @@
  {
   "id": "cotton_fabric",
   "icon": "cotton_fabric.webp",
+  "source": "ab147917547c1bc0",
   "name": "Cotton Fabric",
   "rarity": "uncommon",
   "type": "material",
@@ -1234,6 +1406,7 @@
  {
   "id": "draught_of_fury",
   "icon": "draught_of_fury.webp",
+  "source": "ad62a220a9d95fd5",
   "name": "Draught of Fury",
   "rarity": "uncommon",
   "type": "material",
@@ -1242,6 +1415,7 @@
  {
   "id": "eye_ball",
   "icon": "eye_ball.webp",
+  "source": "6c5cef166a3da7e3",
   "name": "Eye Ball",
   "rarity": "uncommon",
   "type": "material",
@@ -1250,6 +1424,7 @@
  {
   "id": "hunters_brew",
   "icon": "hunters_brew.webp",
+  "source": "b62c4bfb135d6176",
   "name": "Hunter's Brew",
   "rarity": "uncommon",
   "type": "material",
@@ -1258,6 +1433,7 @@
  {
   "id": "ironbark_tonic",
   "icon": "ironbark_tonic.webp",
+  "source": "a6ca51c0d2dada1c",
   "name": "Ironbark Tonic",
   "rarity": "uncommon",
   "type": "material",
@@ -1266,6 +1442,7 @@
  {
   "id": "magic_chain",
   "icon": "magic_chain.webp",
+  "source": "2a931cba2c1b2599",
   "name": "Magic Chain",
   "rarity": "uncommon",
   "type": "material",
@@ -1274,6 +1451,7 @@
  {
   "id": "maple_log",
   "icon": "maple_log.webp",
+  "source": "89504c5fbadcfbd3",
   "name": "Maple Log",
   "rarity": "uncommon",
   "type": "material",
@@ -1282,6 +1460,7 @@
  {
   "id": "maple_plank",
   "icon": "maple_plank.webp",
+  "source": "87467a0f8393e6d5",
   "name": "Maple Plank",
   "rarity": "uncommon",
   "type": "material",
@@ -1290,6 +1469,7 @@
  {
   "id": "mithril_ingot",
   "icon": "mithril_ingot.webp",
+  "source": "2cfbf86d12535d90",
   "name": "Mithril Ingot",
   "rarity": "uncommon",
   "type": "material",
@@ -1298,6 +1478,7 @@
  {
   "id": "mithril_ore",
   "icon": "mithril_ore.webp",
+  "source": "55cc2aa7b94708d9",
   "name": "Mithril Ore",
   "rarity": "uncommon",
   "type": "material",
@@ -1306,6 +1487,7 @@
  {
   "id": "punchy_skin",
   "icon": "punchy_skin.webp",
+  "source": "75f610f4608e0219",
   "name": "Punchy's Skin",
   "rarity": "uncommon",
   "type": "material",
@@ -1314,6 +1496,7 @@
  {
   "id": "rough_fabric",
   "icon": "rough_fabric.webp",
+  "source": "1f6b276fe5926e6a",
   "name": "Rough Leather",
   "rarity": "uncommon",
   "type": "material",
@@ -1322,6 +1505,7 @@
  {
   "id": "shooty_skin",
   "icon": "shooty_skin.webp",
+  "source": "f5eee3d3e33ec350",
   "name": "Shooty's Skin",
   "rarity": "uncommon",
   "type": "material",
@@ -1330,6 +1514,7 @@
  {
   "id": "slime_gel",
   "icon": "slime_gel.webp",
+  "source": "2ed111ebf2aa79e6",
   "name": "Slime Ball",
   "rarity": "uncommon",
   "type": "material",
@@ -1338,6 +1523,7 @@
  {
   "id": "raw_trout",
   "icon": "raw_trout.webp",
+  "source": "c3f4dfbbe49f115d",
   "name": "Trout",
   "rarity": "uncommon",
   "type": "material",
@@ -1346,6 +1532,7 @@
  {
   "id": "worm_fang",
   "icon": "worm_fang.webp",
+  "source": "a1f0855256a42166",
   "name": "Worm Fang",
   "rarity": "uncommon",
   "type": "material",
@@ -1354,6 +1541,7 @@
  {
   "id": "bandit_blades",
   "icon": "bandit_blades.webp",
+  "source": "94700febd5296695",
   "name": "Bandit Blade",
   "rarity": "uncommon",
   "type": "weapon",
@@ -1362,6 +1550,7 @@
  {
   "id": "fire_staff",
   "icon": "fire_staff.webp",
+  "source": "7f8823a67b0d1d9c",
   "name": "Fire Staff",
   "rarity": "uncommon",
   "type": "weapon",
@@ -1370,6 +1559,7 @@
  {
   "id": "maple_bow",
   "icon": "maple_bow.webp",
+  "source": "a7c09b5f53fc699f",
   "name": "Maple Bow",
   "rarity": "uncommon",
   "type": "weapon",
@@ -1378,6 +1568,7 @@
  {
   "id": "mithril_sword",
   "icon": "mithril_sword.webp",
+  "source": "6b5527e5182717bd",
   "name": "Mithril Sword",
   "rarity": "uncommon",
   "type": "weapon",
@@ -1386,6 +1577,7 @@
  {
   "id": "iron_helmet",
   "icon": "iron_helmet.webp",
+  "source": "18010a519a28adf5",
   "name": "Iron Helmet",
   "rarity": "common",
   "type": "armor",
@@ -1394,6 +1586,7 @@
  {
   "id": "leather_cap",
   "icon": "leather_cap.webp",
+  "source": "d062dfcd63d5088c",
   "name": "Leather Cap",
   "rarity": "common",
   "type": "armor",
@@ -1402,6 +1595,7 @@
  {
   "id": "leather_tunic",
   "icon": "leather_tunic.webp",
+  "source": "a5bd259388199736",
   "name": "Leather Tunic",
   "rarity": "common",
   "type": "armor",
@@ -1410,6 +1604,7 @@
  {
   "id": "wizard_hat",
   "icon": "wizard_hat.webp",
+  "source": "845d57510b4f493d",
   "name": "Wizard Hat",
   "rarity": "common",
   "type": "armor",
@@ -1418,6 +1613,7 @@
  {
   "id": "wizard_robe",
   "icon": "wizard_robe.webp",
+  "source": "cd40e11e263d7bec",
   "name": "Wizard Robe",
   "rarity": "common",
   "type": "armor",
@@ -1426,6 +1622,7 @@
  {
   "id": "wooden_buckler",
   "icon": "wooden_buckler.webp",
+  "source": "1aec3792fc1365fc",
   "name": "Wooden Buckler",
   "rarity": "common",
   "type": "armor",
@@ -1434,6 +1631,7 @@
  {
   "id": "anglers_compost",
   "icon": "anglers_compost.webp",
+  "source": "da755f215e8145ab",
   "name": "Angler's Compost",
   "rarity": "common",
   "type": "material",
@@ -1442,6 +1640,7 @@
  {
   "id": "bandage_roll",
   "icon": "bandage_roll.webp",
+  "source": "8f04d2405d2576aa",
   "name": "Bandage Roll",
   "rarity": "common",
   "type": "material",
@@ -1450,6 +1649,7 @@
  {
   "id": "blank_chart",
   "icon": "blank_chart.webp",
+  "source": "db12eb0e4cccecb3",
   "name": "Blank Chart",
   "rarity": "common",
   "type": "material",
@@ -1458,6 +1658,7 @@
  {
   "id": "bone_meal",
   "icon": "bone_meal.webp",
+  "source": "2eac52d01f8db240",
   "name": "Bone Meal",
   "rarity": "common",
   "type": "material",
@@ -1466,6 +1667,7 @@
  {
   "id": "dust_bowl_chart",
   "icon": "dust_bowl_chart.webp",
+  "source": "44cf5bc3cb36acac",
   "name": "Bowl Chart",
   "rarity": "common",
   "type": "material",
@@ -1474,6 +1676,7 @@
  {
   "id": "bandit_camp_chart",
   "icon": "bandit_camp_chart.webp",
+  "source": "29302f28bb33e3d2",
   "name": "Camp Chart",
   "rarity": "common",
   "type": "material",
@@ -1482,6 +1685,7 @@
  {
   "id": "carrot",
   "icon": "carrot.webp",
+  "source": "37f7ac76b468695e",
   "name": "Carrot",
   "rarity": "common",
   "type": "material",
@@ -1490,6 +1694,7 @@
  {
   "id": "sand_cave_chart",
   "icon": "sand_cave_chart.webp",
+  "source": "16a5083d804b0643",
   "name": "Cave Chart",
   "rarity": "common",
   "type": "material",
@@ -1498,6 +1703,7 @@
  {
   "id": "coal",
   "icon": "coal.webp",
+  "source": "579155a1500d08cf",
   "name": "Coal",
   "rarity": "common",
   "type": "material",
@@ -1506,6 +1712,7 @@
  {
   "id": "cultist_tower_chart",
   "icon": "cultist_tower_chart.webp",
+  "source": "fd7fba451b680534",
   "name": "Cultist Chart",
   "rarity": "common",
   "type": "material",
@@ -1514,6 +1721,7 @@
  {
   "id": "cyclops_arena_chart",
   "icon": "cyclops_arena_chart.webp",
+  "source": "8d8456e1c77016cc",
   "name": "Cyclops Chart",
   "rarity": "common",
   "type": "material",
@@ -1522,6 +1730,7 @@
  {
   "id": "the_dump_chart",
   "icon": "the_dump_chart.webp",
+  "source": "7e9aa5c61d7beccd",
   "name": "Dump Chart",
   "rarity": "common",
   "type": "material",
@@ -1530,6 +1739,7 @@
  {
   "id": "farmers_compost",
   "icon": "farmers_compost.webp",
+  "source": "808acdba29513a9b",
   "name": "Farmer's Compost",
   "rarity": "common",
   "type": "material",
@@ -1538,6 +1748,7 @@
  {
   "id": "fertiliser",
   "icon": "fertiliser.webp",
+  "source": "b7254925a268f760",
   "name": "Fertiliser",
   "rarity": "common",
   "type": "material",
@@ -1546,6 +1757,7 @@
  {
   "id": "greenshore_fields_chart",
   "icon": "greenshore_fields_chart.webp",
+  "source": "37c47af59bfa68e0",
   "name": "Fields Chart",
   "rarity": "common",
   "type": "material",
@@ -1554,6 +1766,7 @@
  {
   "id": "flax",
   "icon": "flax.webp",
+  "source": "28a4e5f7e8bf4896",
   "name": "Flax",
   "rarity": "common",
   "type": "material",
@@ -1562,6 +1775,7 @@
  {
   "id": "flax_fabric",
   "icon": "flax_fabric.webp",
+  "source": "bd548f4a5971afa8",
   "name": "Flax Fabric",
   "rarity": "common",
   "type": "material",
@@ -1570,6 +1784,7 @@
  {
   "id": "gold_coin",
   "icon": "gold_coin.webp",
+  "source": "6cfb04beec0f5565",
   "name": "Gold Coin",
   "rarity": "common",
   "type": "material",
@@ -1578,6 +1793,7 @@
  {
   "id": "slime_grotto_chart",
   "icon": "slime_grotto_chart.webp",
+  "source": "6545db36ecfb9ae9",
   "name": "Grotto Chart",
   "rarity": "common",
   "type": "material",
@@ -1586,6 +1802,7 @@
  {
   "id": "raw_guppy",
   "icon": "raw_guppy.webp",
+  "source": "7b6922bc7ac94c06",
   "name": "Guppy",
   "rarity": "common",
   "type": "material",
@@ -1594,6 +1811,7 @@
  {
   "id": "iron_ingot",
   "icon": "iron_ingot.webp",
+  "source": "0a2739b5dcd8841c",
   "name": "Iron Ingot",
   "rarity": "common",
   "type": "material",
@@ -1602,15 +1820,8 @@
  {
   "id": "iron_ore",
   "icon": "iron_ore.webp",
+  "source": "9d2df5cbb6eac17a",
   "name": "Iron Ore",
-  "rarity": "common",
-  "type": "material",
-  "level": 1
- },
- {
-  "id": "iron_shard",
-  "icon": "iron_shard.webp",
-  "name": "Iron Shard",
   "rarity": "common",
   "type": "material",
   "level": 1
@@ -1618,6 +1829,7 @@
  {
   "id": "leather",
   "icon": "leather.webp",
+  "source": "f317f71b02e74610",
   "name": "Leather",
   "rarity": "common",
   "type": "material",
@@ -1626,6 +1838,7 @@
  {
   "id": "miners_compost",
   "icon": "miners_compost.webp",
+  "source": "654ea11177193b3b",
   "name": "Miner's Compost",
   "rarity": "common",
   "type": "material",
@@ -1634,6 +1847,7 @@
  {
   "id": "oak_log",
   "icon": "oak_log.webp",
+  "source": "ff5b1b837da80ab5",
   "name": "Oak Log",
   "rarity": "common",
   "type": "material",
@@ -1642,6 +1856,7 @@
  {
   "id": "oak_plank",
   "icon": "oak_plank.webp",
+  "source": "aef4817d3a9c5304",
   "name": "Oak Plank",
   "rarity": "common",
   "type": "material",
@@ -1650,6 +1865,7 @@
  {
   "id": "provisions_pouch",
   "icon": "provisions_pouch.webp",
+  "source": "7e9c3df3b85c2dee",
   "name": "Provisions Pouch",
   "rarity": "common",
   "type": "material",
@@ -1658,6 +1874,7 @@
  {
   "id": "pyramids_chart",
   "icon": "pyramids_chart.webp",
+  "source": "a4d2fee0c1f3e4ba",
   "name": "Pyramid Chart",
   "rarity": "common",
   "type": "material",
@@ -1666,6 +1883,7 @@
  {
   "id": "rich_compost",
   "icon": "rich_compost.webp",
+  "source": "a0cbc455d066b160",
   "name": "Rich Compost",
   "rarity": "common",
   "type": "material",
@@ -1674,6 +1892,7 @@
  {
   "id": "rugged_satchel",
   "icon": "rugged_satchel.webp",
+  "source": "fb0493b231329703",
   "name": "Rugged Satchel",
   "rarity": "common",
   "type": "material",
@@ -1682,6 +1901,7 @@
  {
   "id": "scrap",
   "icon": "scrap.webp",
+  "source": "a12f4dddda2245b3",
   "name": "Scrap",
   "rarity": "common",
   "type": "material",
@@ -1690,6 +1910,7 @@
  {
   "id": "slime_bag",
   "icon": "slime_bag.webp",
+  "source": "7729d04ba3f5be0e",
   "name": "Slime Bag",
   "rarity": "common",
   "type": "material",
@@ -1698,6 +1919,7 @@
  {
   "id": "sand_storm_chart",
   "icon": "sand_storm_chart.webp",
+  "source": "a48b2cfbe529d416",
   "name": "Storm Chart",
   "rarity": "common",
   "type": "material",
@@ -1706,6 +1928,7 @@
  {
   "id": "super_compost",
   "icon": "super_compost.webp",
+  "source": "18eafe83c59d3626",
   "name": "Super Compost",
   "rarity": "common",
   "type": "material",
@@ -1714,6 +1937,7 @@
  {
   "id": "bandit_town_chart",
   "icon": "bandit_town_chart.webp",
+  "source": "3dd985d891d64811",
   "name": "Town Chart",
   "rarity": "common",
   "type": "material",
@@ -1722,6 +1946,7 @@
  {
   "id": "treasure_seal",
   "icon": "treasure_seal.webp",
+  "source": "6954e38bb5bf4f2b",
   "name": "Treasure Seal",
   "rarity": "common",
   "type": "material",
@@ -1730,6 +1955,7 @@
  {
   "id": "wardens_seal",
   "icon": "wardens_seal.webp",
+  "source": "4155fde6401194b2",
   "name": "Warden's Seal",
   "rarity": "common",
   "type": "material",
@@ -1738,6 +1964,7 @@
  {
   "id": "woodcutters_compost",
   "icon": "woodcutters_compost.webp",
+  "source": "30a07130935d113f",
   "name": "Woodcutter's Compost",
   "rarity": "common",
   "type": "material",
@@ -1746,6 +1973,7 @@
  {
   "id": "worm_meat",
   "icon": "worm_meat.webp",
+  "source": "ba2650c8bf2a53a7",
   "name": "Worm Meat",
   "rarity": "common",
   "type": "material",
@@ -1754,6 +1982,7 @@
  {
   "id": "iron_sword",
   "icon": "iron_sword.webp",
+  "source": "cc8eb79835bb6782",
   "name": "Iron Sword",
   "rarity": "common",
   "type": "weapon",
@@ -1762,6 +1991,7 @@
  {
   "id": "oak_bow",
   "icon": "oak_bow.webp",
+  "source": "5db5c548b6ea48b6",
   "name": "Oak Bow",
   "rarity": "common",
   "type": "weapon",

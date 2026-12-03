@@ -12,12 +12,12 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 
 ## The game in numbers
 
-- 221 items, including 85 pieces of gear (helmets, armour, swords, bows, staves, bucklers, rings, necklaces), from 139 crafting recipes
+- 222 items, including 86 pieces of gear (helmets, armour, swords, bows, staves, bucklers, rings, necklaces), from 140 crafting recipes
 - 30 kinds of monster, 14 of them bosses
 - 2 Stories: 19 fights in Greenshore's, then 20 across the Red Desert's 6 locations
 - The Endless Dungeon: 13 regions, a world map to plan trips on, and 10 pets to find
 - 109 upgrades across 3 upgrade trees (Combat, Skills and Build)
-- 86 quests from 8 townsfolk, and 97 daily and weekly tasks
+- 102 quests from 8 townsfolk, and 97 daily and weekly tasks
 - Live totals, read 2026-11-18: 25 adventurers, 8,357 monsters slain, 2,653 bosses slain, 3,370 Quads and 1,891 T-spins cleared, 1,690 Farm runs
 
 ## The Farm
@@ -30,7 +30,7 @@ The Farm is an endless run. Clear lines to gather logs, ore, fish and fibre, the
 
 ## Crafting and gear
 
-Smelt ore into ingots and weave fibre into fabric, then craft 85 pieces of gear from 139 recipes. Everything you wear shows on your character. Trade the rest with other players on the Market for Gold.
+Smelt ore into ingots and weave fibre into fabric, then craft 86 pieces of gear from 140 recipes. Everything you wear shows on your character. Trade the rest with other players on the Market for Gold.
 
 ## Dungeons
 
@@ -123,42 +123,47 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
-- 2026-11-27, **The Farm grows the best Darkwood and Lotus**: Darkwood and Lotus are now rarer everywhere except the Farm.
-• From chests, the Garbage Man, the Slime King's vault, desert monsters and rare drops: a quarter as often
-• A fully built Farm is now the best way to gather them
-• Orichalcum and Duskhide drop as before
-• Runs you started before this keep the old odds
-- 2026-11-27, **The Farm pays more XP as it speeds up**: Farm experience now grows with your run, the way its materials do.
-• Every clear's XP is multiplied by the run's stage: 1x at the start, up to 3x from stage 19
-• Lord of the Harvest still doubles it
-• In Farm Solo, versus rooms and Dark Farm
-- 2026-11-27, **Buy orders on the Market**: Ask for what you want on the Market, and let sellers come to you.
-• Say how many you want and what each is worth to you; your Gold waits in the order
-• Anyone who lists at your price or less is paid at once, even while you're away
-• Find them on the Market's new ORDERS tab, and cancel any time for your Gold back
-• Selling? The Market shows what buyers are offering
-- 2026-11-27, **The Region of the Week**: Every week one Endless Dungeon region takes its turn in the spotlight.
-• Rare drops there are 25% likelier
-• Kills there pay more Bounty Marks
-• The same region for everyone, and it moves on each Monday
-• See which one on the Endless card and the world map
-- 2026-11-27, **Quads gather more on the Farm**: A quad on the Farm now gathers one more of what it harvests.
-• On top of what four lines already pay, before the Farm's speed bonus
-• In Farm Solo, versus rooms, Dark Farm and Ranked
-• Well Digger still adds its own on top
-- 2026-11-27, **Supplies at Katherine's**: Katherine's General Goods now sells supplies for Gold.
-• Coal, Fertiliser, Bandage Rolls and Blank Charts
-• Skip the gathering when you have Gold to spare
-• Crafting your own is still cheaper
-- 2026-11-27, **See what beat you, and how you played**: Runs now say more about how they went.
-• Lose a dungeon run and the results show what hit you hardest, the blow that finished you, and a tip for next time
-• With your stack near the top, the HOLD box warns what a top-out would cost, in red if it would end the run
-• PLAY STATS on every results card: pieces a second, attack a minute, combos, T-Spins, finesse and more
-- 2026-11-27, **Try a fight before you sign up**: Playing as a guest now gets you into a real dungeon fight.
-• Greenshore's first five fights, up to the Entling, right from the Dungeons menu
-• What you find goes in your bag for the visit; log in to keep going and keep it all
-• Places a guest can't go yet say LOG IN TO PLAY
-• On a phone, the game tells you it needs a keyboard or controller before the big download
+- 2026-12-03, **Fairer Dark runs**: Dark and the omens are fairer to a player who plays well.
+• Thorns now go through your Armor, and cost at most 5 health a fight
+• Brambles is drawn only in the Endless Dungeon, never in Dark
+• No omen or champion makes an enemy attack more often than once every two seconds, and the omen tray shows the real speed
+• At a Dark checkpoint, the clock leaves for you if you are away, and goes on if you are there
+• A Dark run cut off by a closed tab or a crash is settled from where you were: if a minute of the fight would not have killed you, you leave at your last checkpoint with your gear
+• Dark duels pair players with similar gear as well as level
+• Runs you started before this keep the old rules
+- 2026-12-01, **A clearer Market**: The Market is easier to find your way around.
+• BROWSE, SELL and MY OFFERS tabs, with what's been listed most recently first
+• Every item has two clear choices: buy it now, or place a buy offer at your price
+• Selling works the same way: sell now to the best buyer, or list it
+• A BACK button (or Esc) on every page, and your offers on a page of their own
+- 2026-12-01, **Offers tell you when they fill**: Your Market offers now tell you when they fill, wherever you are.
+• A buy offer that has bought everything shows a card, even mid-run
+• Every fill lights the dot on the Store, buys as well as sales
+• A quiet chime plays when one fills, soft enough to play through
+- 2026-11-29, **The Market on one page**: Buying and selling now happen on one page, with your offers beside the shelf.
+• Press BUY or SELL, pick an item, and the price is set to what trades right away
+• One bar shows how many trade now and how many wait
+• Your offers show how far they have filled; press one to buy more or cancel
+• PRICES shows the month's prices and any enhanced pieces for sale
+- 2026-11-29, **Four Combat skills worth more a point**: Four Combat skills now give more for every point.
+• Technique: hard clears hit 3% harder a rank (was 2%)
+• Rising Rhythm: every third clear in a combo hits 6.7% harder a rank (was 3.3%)
+• Dodge and Parry: 2% a rank (was 1.26%), half that in duels
+• Runs you started before this keep the old values
+- 2026-11-29, **Goals on Unlocks**: Unlocks now opens on FOR YOU: what you can finish now, and what is closest.
+• Pick a goal to see what it needs and where to find it
+• TRACK one and it follows you: on the main menu, beside the Farm, and on your results
+• Every shop and crafting item now shows its stats and how it compares with what you wear
+- 2026-11-29, **A board for every activity**: PLAY still opens on the Farm, Dungeons and the Arena, and each now opens a board of its own.
+• Every mode of the activity side by side
+• Pick one to see what it costs, what it pays and what you could lose, and set it up
+• Partners, rooms, the Story's place, Omens and Head Start sit with the mode they belong to
+• Fewer screens between the main menu and a run
+- 2026-11-29, **The Upgrade trees explain themselves**: Every tree now says what it is for and what your next point changes.
+• Each path named beside the map, with your points in it
+• NOW and THIS POINT on every skill
+• Search any atlas for a skill or what it does
+• YOUR CHARACTER adds up everything your points do
 
 ## Data
 
