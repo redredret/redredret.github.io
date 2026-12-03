@@ -115,7 +115,7 @@ Yes. Farm Versus seats up to ten players who send garbage at each other. In Dark
 
 ### Is my progress saved?
 
-Yes. When you log in, your progress is kept on the game's servers and follows you to any computer. It stays through the beta, so nothing you earn now will be wiped. Guest play is a short local demo, and nothing earned as a guest moves to an account.
+Yes. When you log in, your progress is kept on the game's servers and follows you to any computer. We don't plan to wipe accounts, but a serious bug, an exploit or lost data could mean undoing some progress, as the Terms explain. Guest play is a short local demo, and nothing earned as a guest moves to an account.
 
 ### Is LDBG finished?
 
