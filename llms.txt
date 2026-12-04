@@ -123,6 +123,13 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-03, **Demonlings in the Hellish Desert**: The Endless Dungeon's Hellish Desert has monsters of its own: Demonlings.
+• Small cousins of the Unbound, who still waits as the region's boss
+• Their Rend tears a block off your stack, and their Hellblight turns one to brimstone
+• They drop Gold and Coal, and things you could only make until now: Worm Steaks, Provisions Pouches, Warden's Seals, Rugged Satchels and composts
+• Now and then a Fang Quiver, a Fang Necklace, a Riveted Adamantite Buckler, a Cultist's Focus or the Binding Page
+• Each has its own page in the Collection Log
+• Runs you started before this keep the old Hellish Desert
 - 2026-12-03, **Fairer Dark runs**: Dark and the omens are fairer to a player who plays well.
 • Thorns now go through your Armor, and cost at most 5 health a fight
 • Brambles is drawn only in the Endless Dungeon, never in Dark
@@ -159,11 +166,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • Pick one to see what it costs, what it pays and what you could lose, and set it up
 • Partners, rooms, the Story's place, Omens and Head Start sit with the mode they belong to
 • Fewer screens between the main menu and a run
-- 2026-11-29, **The Upgrade trees explain themselves**: Every tree now says what it is for and what your next point changes.
-• Each path named beside the map, with your points in it
-• NOW and THIS POINT on every skill
-• Search any atlas for a skill or what it does
-• YOUR CHARACTER adds up everything your points do
 
 ## Data
 
