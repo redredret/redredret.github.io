@@ -123,6 +123,11 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-05, **All Clears pay big on the Farm**: An All Clear on the Farm is now one of the best clears you can make.
+• It rolls its material three times and keeps the rarest
+• It's worth 10 XP, grown with the Farm's speed
+• Three new skills under Clean Sweep: Deep Clean (level 25), Encore (level 35) and Gleaming Clear (level 40)
+• An All Clear in your first ten clears pays its bonus once you've made ten more
 - 2026-12-03, **Demonlings in the Hellish Desert**: The Endless Dungeon's Hellish Desert has monsters of its own: Demonlings.
 • Small cousins of the Unbound, who still waits as the region's boss
 • Their Rend tears a block off your stack, and their Hellblight turns one to brimstone
@@ -161,11 +166,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • Pick a goal to see what it needs and where to find it
 • TRACK one and it follows you: on the main menu, beside the Farm, and on your results
 • Every shop and crafting item now shows its stats and how it compares with what you wear
-- 2026-11-29, **A board for every activity**: PLAY still opens on the Farm, Dungeons and the Arena, and each now opens a board of its own.
-• Every mode of the activity side by side
-• Pick one to see what it costs, what it pays and what you could lose, and set it up
-• Partners, rooms, the Story's place, Omens and Head Start sit with the mode they belong to
-• Fewer screens between the main menu and a run
 
 ## Data
 
