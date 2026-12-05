@@ -123,6 +123,14 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-05, **Wander walks the map**: WANDER in the Endless Dungeon now walks the world map, one road at a time.
+• At every region chest it turns onto a road out of where you are, and never back the way it came unless it has to
+• It goes only to places you have open, and takes the roads you've built
+• A chart jumps you straight to its place at the first turn, and is used only if it does
+• On the open road you meet wanderers and rare visitors more often than on a planned trip, and each new place adds a find to its chest
+• Playing solo, the road card at each chest says where the road turns next, with EXIT in the corner
+• The Dark Endless Dungeon always opens on a trip you plan on the map, and its checkpoint is the road card
+• Runs you started before this keep the old Wander
 - 2026-12-05, **All Clears pay big on the Farm**: An All Clear on the Farm is now one of the best clears you can make.
 • It rolls its material three times and keeps the rarest
 • It's worth 10 XP, grown with the Farm's speed
@@ -162,10 +170,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • Rising Rhythm: every third clear in a combo hits 6.7% harder a rank (was 3.3%)
 • Dodge and Parry: 2% a rank (was 1.26%), half that in duels
 • Runs you started before this keep the old values
-- 2026-11-29, **Goals on Unlocks**: Unlocks now opens on FOR YOU: what you can finish now, and what is closest.
-• Pick a goal to see what it needs and where to find it
-• TRACK one and it follows you: on the main menu, beside the Farm, and on your results
-• Every shop and crafting item now shows its stats and how it compares with what you wear
 
 ## Data
 
