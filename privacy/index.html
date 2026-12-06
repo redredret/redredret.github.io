@@ -25,7 +25,7 @@
 
 <main>
 <h1>Privacy Policy</h1>
-<p class="updated">In force from <time datetime="2026-12-03">3 December 2026</time> · Version 1.1 (version 1 was in force from 19 November 2026; 1.1 only lists records we already kept)</p>
+<p class="updated">In force from <time datetime="2026-12-06">6 December 2026</time> · Version 1.2 (version 1 was in force from 19 November 2026, and 1.1 from 3 December; 1.2 only corrects how a checkout reaches Tebex)</p>
 
 <section class="summary" aria-labelledby="short">
   <h2 id="short">The short version</h2>
@@ -102,7 +102,7 @@
 
 <h2 id="purchases">4. Purchases and payments</h2>
 <p>Purchases are sold by <b>Tebex Limited</b>, a company in England and Wales, as the seller. You pay on Tebex's own page, in a separate window. Tebex collects your payment details, billing address, country and whatever its checkout asks for, and decides what to do with them under <a href="https://checkout.tebex.io/privacy">its own privacy policy</a> and <a href="https://checkout.tebex.io/terms">terms</a>. Tebex is a separate controller of that data, not someone working for us.</p>
-<p>We never see or store your card or billing details. When our server opens a checkout, it tells Tebex only what you're buying, its price, and a number that lets our server match the payment to your checkout: not your name, email or account id. Tebex then tells our server that the payment went through, was refunded or was disputed, and our server keeps the record in the table above. Our server checks with Tebex once a day in case a message was missed.</p>
+<p>We never see or store your card or billing details. When you buy something, our server writes the checkout and the game sends it from your browser straight to Tebex, so Tebex sees your IP address and browser, as it does on its payment page. The checkout names only what you're buying, how many, and a number that lets our server match the payment to your checkout: not your name, email or account id. Tebex then tells our server that the payment went through, was refunded or was disputed, and our server keeps the record in the table above. If that message doesn't reach our server, Tebex sends it again.</p>
 
 <h2 id="diagnostics">5. Crash reports, bug reports and fair play</h2>
 <ul>
@@ -145,14 +145,14 @@
   <li><b>Sign-in</b>: for the ten minutes a login takes, a few one-time security values in the tab's session storage, deleted as soon as you're logged in. Your login itself is kept only in the tab's memory, and is gone when you close the tab.</li>
 </ul>
 <p>The <b>Windows app</b> also keeps its window size and position, its own settings, and any crash report waiting to be sent, in your Windows user folder. It checks GitHub for updates.</p>
-<p>The <b>sign-in service</b> run by Clockwork Labs sets its own cookies to keep you logged in there. Those are theirs, under their policy.</p>
+<p>The <b>sign-in service</b> run by Clockwork Labs sets its own cookies to keep you logged in there. Those are theirs, under their policy. So are any cookies on Tebex's payment page, which opens in its own window when you buy something.</p>
 <p>Because nothing here tracks you, the game doesn't need a cookie banner. If that ever changes, we'll ask first.</p>
 
 <h2 id="not">9. What we don't collect</h2>
 <ul>
   <li>Your real name, address, phone number, birthday or age.</li>
   <li>Your card or bank details (Tebex has those).</li>
-  <li>Your IP address. Our game server isn't told it. The companies that host the websites and the server see it as part of running them (see <a href="#processors">section 11</a>).</li>
+  <li>Your IP address. Our game server isn't told it. The companies that host the websites and the server see it as part of running them, and Tebex sees it when you buy something (see <a href="#processors">section 11</a>).</li>
   <li>Your contacts, location, camera or microphone.</li>
   <li>Anything from other websites or apps you use.</li>
 </ul>
@@ -173,7 +173,7 @@
   <thead><tr><th>Who</th><th>What they do</th><th>What they see</th></tr></thead>
   <tbody>
     <tr><td><b>Clockwork Labs</b> (SpacetimeDB Maincloud and SpacetimeAuth), USA. <a href="https://spacetimedb.com/privacy">Privacy policy</a></td><td>Host the game's server and database, and run the sign-in.</td><td>Everything our server keeps. Your login account (email and the provider you log in with) and your IP address.</td></tr>
-    <tr><td><b>Tebex Limited</b>, England and Wales. <a href="https://checkout.tebex.io/privacy">Privacy policy</a></td><td>Sell purchases to you, as the seller.</td><td>Your payment, billing details and what you bought. A separate controller (<a href="#purchases">section 4</a>).</td></tr>
+    <tr><td><b>Tebex Limited</b>, England and Wales. <a href="https://checkout.tebex.io/privacy">Privacy policy</a></td><td>Sell purchases to you, as the seller.</td><td>Your payment, billing details and what you bought, and your IP address and browser when you open a checkout. A separate controller (<a href="#purchases">section 4</a>).</td></tr>
     <tr><td><b>Your login provider</b>: Google, GitHub or Discord, if you log in with one.</td><td>Confirm who you are when you log in.</td><td>That you logged in to LDBG. Their own policy applies.</td></tr>
     <tr><td><b>GitHub</b> (Microsoft), USA. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy statement</a></td><td>Host ldbg.net, play.ldbg.net and the Windows app's downloads and updates.</td><td>Your IP address and the pages and files you load, which GitHub logs for security.</td></tr>
     <tr><td><b>Cloudflare</b>, USA. <a href="https://www.cloudflare.com/privacypolicy/">Privacy policy</a></td><td>Answer for the ldbg.net domain name, and forward mail sent to support@ldbg.net.</td><td>The emails you send us, as they pass through. It doesn't see game traffic.</td></tr>
