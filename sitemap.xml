@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ldbg.net/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://ldbg.net/llms.txt</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://ldbg.net/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ldbg.net/llms.txt</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.3</priority></url>
   <url><loc>https://ldbg.net/terms/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
   <url><loc>https://ldbg.net/privacy/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
   <url><loc>https://ldbg.net/store/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ldbg.net/store/blossom-skin/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ldbg.net/store/circuit-board-skin/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ldbg.net/store/ember-forge-skin/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ldbg.net/store/honeycomb-skin/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ldbg.net/store/jade-skin/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ldbg.net/store/prism-skin/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
   <url><loc>https://ldbg.net/store/prismatic-ornament-kit/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ldbg.net/store/spirit-flame-skin/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ldbg.net/store/starlight-skin/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ldbg.net/store/tide-pool-skin/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
   <url><loc>https://ldbg.net/store/void-ornament-kit/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
 </urlset>
