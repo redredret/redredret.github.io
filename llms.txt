@@ -123,6 +123,11 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-07, **28 more board backgrounds**: BOARD BACKGROUNDS has 28 more to pick from, in every colour.
+• Blueprint, Denim, Pegboard, Gold inlay, Picnic cloth, Card table and more
+• Checks, stitches, tiles, rivets, frames, and plain ones with no grid
+• Five that fade from one colour to another, like Sunset and Abyss
+• Free for everyone, on SKINS > BOARD BACKGROUNDS
 - 2026-12-07, **Pick your board background**: The board behind your blocks is now its own choice.
 • SKINS has a new BOARD BACKGROUNDS tab
 • Every card shows the skin you're wearing on that board
@@ -165,11 +170,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • A buy offer that has bought everything shows a card, even mid-run
 • Every fill lights the dot on the Store, buys as well as sales
 • A quiet chime plays when one fills, soft enough to play through
-- 2026-11-29, **The Market on one page**: Buying and selling now happen on one page, with your offers beside the shelf.
-• Press BUY or SELL, pick an item, and the price is set to what trades right away
-• One bar shows how many trade now and how many wait
-• Your offers show how far they have filled; press one to buy more or cancel
-• PRICES shows the month's prices and any enhanced pieces for sale
 
 ## Data
 
