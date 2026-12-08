@@ -123,6 +123,11 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-07, **Pick your board background**: The board behind your blocks is now its own choice.
+• SKINS has a new BOARD BACKGROUNDS tab
+• Every card shows the skin you're wearing on that board
+• Pick any one, or MATCH SKIN to keep each skin's own
+• Your choice follows your account to other devices
 - 2026-12-05, **Wander walks the map**: WANDER in the Endless Dungeon now walks the world map, one road at a time.
 • At every region chest it turns onto a road out of where you are, and never back the way it came unless it has to
 • It goes only to places you have open, and takes the roads you've built
@@ -165,11 +170,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • One bar shows how many trade now and how many wait
 • Your offers show how far they have filled; press one to buy more or cancel
 • PRICES shows the month's prices and any enhanced pieces for sale
-- 2026-11-29, **Four Combat skills worth more a point**: Four Combat skills now give more for every point.
-• Technique: hard clears hit 3% harder a rank (was 2%)
-• Rising Rhythm: every third clear in a combo hits 6.7% harder a rank (was 3.3%)
-• Dodge and Parry: 2% a rank (was 1.26%), half that in duels
-• Runs you started before this keep the old values
 
 ## Data
 
