@@ -123,6 +123,12 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-10, **Four new skins in the Store**: Four clean new premium skins are in the Store.
+• Keycaps: keyboard keys that press down as each piece lands
+• Fuse: slabs of colour, and blocks of one colour that touch join into one shape
+• Quarters: blocks scored into four that jump apart on a landing and fly apart on a clear
+• Switch: lit panels that glow their own colour
+• $4.99 each, looks only, in STORE > PREMIUM > SKINS
 - 2026-12-07, **28 more board backgrounds**: BOARD BACKGROUNDS has 28 more to pick from, in every colour.
 • Blueprint, Denim, Pegboard, Gold inlay, Picnic cloth, Card table and more
 • Checks, stitches, tiles, rivets, frames, and plain ones with no grid
@@ -166,10 +172,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • Every item has two clear choices: buy it now, or place a buy offer at your price
 • Selling works the same way: sell now to the best buyer, or list it
 • A BACK button (or Esc) on every page, and your offers on a page of their own
-- 2026-12-01, **Offers tell you when they fill**: Your Market offers now tell you when they fill, wherever you are.
-• A buy offer that has bought everything shows a card, even mid-run
-• Every fill lights the dot on the Store, buys as well as sales
-• A quiet chime plays when one fills, soft enough to play through
 
 ## Data
 
