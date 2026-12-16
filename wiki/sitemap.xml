@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ldbg.net/wiki/enemies/baby-zombie/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/bandit/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/bandit-elite/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/bandit-king/</loc></url>
@@ -14,6 +15,7 @@
   <url><loc>https://ldbg.net/wiki/enemies/lesser-cult-leader/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/mummy/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/entling/</loc></url>
+  <url><loc>https://ldbg.net/wiki/enemies/orange-slime/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/sarcophagus/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/punchy/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/raider/</loc></url>
@@ -29,6 +31,7 @@
   <url><loc>https://ldbg.net/wiki/enemies/super-zombie/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/old-man/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/old-man-unbound/</loc></url>
+  <url><loc>https://ldbg.net/wiki/enemies/weak-entling/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/wormling/</loc></url>
   <url><loc>https://ldbg.net/wiki/enemies/zombie/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/adamantite-armor/</loc></url>
@@ -254,6 +257,7 @@
   <url><loc>https://ldbg.net/wiki/items/worm-meat/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/worm-steak/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/wormling-husk/</loc></url>
+  <url><loc>https://ldbg.net/wiki/locations/learners-isle/</loc></url>
   <url><loc>https://ldbg.net/wiki/locations/greenshore/</loc></url>
   <url><loc>https://ldbg.net/wiki/locations/dust-bowl/</loc></url>
   <url><loc>https://ldbg.net/wiki/locations/sand-storm/</loc></url>
