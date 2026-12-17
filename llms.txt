@@ -18,7 +18,7 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 - The Endless Dungeon: 14 regions, a world map to plan trips on, and 10 pets to find
 - 112 upgrades across 3 upgrade trees (Combat, Skills and Build)
 - 102 quests from 8 townsfolk, and 97 daily and weekly tasks
-- Live totals, read 2026-12-17: 27 adventurers, 11,492 monsters slain, 3,268 bosses slain, 4,286 Quads and 2,534 T-spins cleared, 2,051 Farm runs
+- Live totals, read 2026-12-17: 27 adventurers, 11,500 monsters slain, 3,268 bosses slain, 4,289 Quads and 2,550 T-spins cleared, 2,052 Farm runs
 
 ## The Farm
 
@@ -123,6 +123,15 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-16, **Greenshore and Learner's Isle, repainted**: Two places have new scenery.
+• Greenshore Fields: brighter grass, a clear lake, snowy mountains, and clouds down to the trees
+• Learner's Isle: a long sandy beach with palms and a sailboat
+• START on the Story card now always opens the place it shows
+- 2026-12-16, **Pick your menu colour**: The menus come in two more colours.
+• Darkwood: warm brown wood with green buttons
+• Game Table: green felt with ivory buttons
+• Slate is the one you know, and nothing changes unless you pick
+• In SETTINGS > ACCESSIBILITY, and it follows your account
 - 2026-12-16, **Upgrades explained at a glance**: Two small things that were asked for.
 • Point at any upgrade to read what it does and what the next rank gives, on Combat, Skills and Build
 • Your account menu shows how long you've played
@@ -157,18 +166,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • Playing solo, the road card at each chest says where the road turns next, with EXIT in the corner
 • The Dark Endless Dungeon always opens on a trip you plan on the map, and its checkpoint is the road card
 • Runs you started before this keep the old Wander
-- 2026-12-05, **All Clears pay big on the Farm**: An All Clear on the Farm is now one of the best clears you can make.
-• It rolls its material three times and keeps the rarest
-• It's worth 10 XP, grown with the Farm's speed
-• Three new skills under Clean Sweep: Deep Clean (level 25), Encore (level 35) and Gleaming Clear (level 40)
-• An All Clear in your first ten clears pays its bonus once you've made ten more
-- 2026-12-03, **Demonlings in the Hellish Desert**: The Endless Dungeon's Hellish Desert has monsters of its own: Demonlings.
-• Small cousins of the Unbound, who still waits as the region's boss
-• Their Rend tears a block off your stack, and their Hellblight turns one to brimstone
-• They drop Gold and Coal, and things you could only make until now: Worm Steaks, Provisions Pouches, Warden's Seals, Rugged Satchels and composts
-• Now and then a Fang Quiver, a Fang Necklace, a Riveted Adamantite Buckler, a Cultist's Focus or the Binding Page
-• Each has its own page in the Collection Log
-• Runs you started before this keep the old Hellish Desert
 
 ## Data
 
