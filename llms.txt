@@ -14,11 +14,11 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 
 - 222 items, including 86 pieces of gear (helmets, armor, swords, bows, staves, bucklers, rings, necklaces), from 140 crafting recipes
 - 33 kinds of monster, 15 of them bosses
-- 3 Stories: 19 fights in Greenshore's, then 20 across the Red Desert's 6 locations
+- 3 Stories: Learner's Isle, a short first one, then 19 fights in Greenshore's and 20 across the Red Desert's 6 locations
 - The Endless Dungeon: 14 regions, a world map to plan trips on, and 10 pets to find
 - 112 upgrades across 3 upgrade trees (Combat, Skills and Build)
 - 102 quests from 8 townsfolk, and 97 daily and weekly tasks
-- Live totals, read 2026-12-16: 27 adventurers, 11,536 monsters slain, 3,283 bosses slain, 4,291 Quads and 2,545 T-spins cleared, 2,051 Farm runs
+- Live totals, read 2026-12-17: 27 adventurers, 11,492 monsters slain, 3,268 bosses slain, 4,286 Quads and 2,534 T-spins cleared, 2,051 Farm runs
 
 ## The Farm
 
@@ -34,10 +34,10 @@ Smelt ore into ingots and weave fiber into fabric, then craft 86 pieces of gear 
 
 ## Dungeons
 
-Greenshore's story runs 19 fights long, from zombies on the shore to the Cult Leader at the top of the tower. Beat him and the Red Desert opens, with 20 more fights across 6 places, ending with the Unbound in the Hellish Desert. Your lines are your attacks, and theirs land on your board. Arrows knock out blocks, fire spreads along the bottom row, a worm chomps your tower and a mummy shuts your HOLD.
+You start on Learner's Isle, with four easy fights to learn on. After it Greenshore's story runs 19 fights long, from zombies on the shore to the Cult Leader at the top of the tower. Beat him and the Red Desert opens, with 20 more fights across 6 places, ending with the Unbound in the Hellish Desert. Your lines are your attacks, and theirs land on your board. Arrows knock out blocks, fire spreads along the bottom row, a worm chomps your tower and a mummy shuts your HOLD.
 
-- **Story**: Two set routes through every area and boss. Greenshore's comes first, then the Red Desert's.
-- **The Endless Dungeon**: 14 regions, from Greenshore's fields to the Hellish Desert. The desert's open once you have finished its Story. Plan a trip place by place on the world map, or just wander. The deeper you go, the better the chests.
+- **Story**: Three set routes through every area and boss. Learner's Isle comes first, then Greenshore, then the Red Desert.
+- **The Endless Dungeon**: 14 regions, from Learner's Isle to the Hellish Desert. The desert's open once you have finished its Story. Plan a trip place by place on the world map, or just wander. The deeper you go, the better the chests.
 - **With a Friend**: Take a friend into the Endless Dungeon. You fight the same monster, share every kill, and can pick each other up when one of you goes down.
 - **Dark Endless**: DANGER. A riskier, more rewarding endless dungeon. Fight other players for their gear, and higher monster drop rates, while risking your gear.
 - **The Garbage Man**: 10 waves of garbage, faster every wave. One top-out ends it.
@@ -123,6 +123,9 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-16, **Upgrades explained at a glance**: Two small things that were asked for.
+• Point at any upgrade to read what it does and what the next rank gives, on Combat, Skills and Build
+• Your account menu shows how long you've played
 - 2026-12-16, **Learner's Isle**: A new first stop for new players: Learner's Isle.
 • Four easy fights: Weak Entlings, a Baby Zombie and the Orange Slime
 • Clearing it opens Greenshore, the Endless Dungeon, the other dungeons and the Arena
@@ -166,14 +169,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • Now and then a Fang Quiver, a Fang Necklace, a Riveted Adamantite Buckler, a Cultist's Focus or the Binding Page
 • Each has its own page in the Collection Log
 • Runs you started before this keep the old Hellish Desert
-- 2026-12-03, **Fairer Dark runs**: Dark and the omens are fairer to a player who plays well.
-• Thorns now go through your Armor, and cost at most 5 health a fight
-• Brambles is drawn only in the Endless Dungeon, never in Dark
-• No omen or champion makes an enemy attack more often than once every two seconds, and the omen tray shows the real speed
-• At a Dark checkpoint, the clock leaves for you if you are away, and goes on if you are there
-• A Dark run cut off by a closed tab or a crash is settled from where you were: if a minute of the fight would not have killed you, you leave at your last checkpoint with your gear
-• Dark duels pair players with similar gear as well as level
-• Runs you started before this keep the old rules
 
 ## Data
 
