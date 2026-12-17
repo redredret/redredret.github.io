@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T02:58:52.857Z",
+  "generatedAt": "2026-12-17T03:05:14.001Z",
   "content": {
     "items": 222,
     "equipment": 86,
     "recipes": 140,
     "upgrades": 112,
     "upgradeTrees": 3,
-    "enemies": 33,
+    "enemies": 34,
     "bosses": 15,
     "storyEncounters": 19,
     "stories": 3,
@@ -48,7 +48,7 @@
     "storyClears": 5,
     "desertClears": 3,
     "duelWins": 105,
-    "readAt": "2026-12-17T02:58:52.856Z"
+    "readAt": "2026-12-17T03:05:14.000Z"
   },
   "obtainableItemIds": [
     "adamantite_armor",

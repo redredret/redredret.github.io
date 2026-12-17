@@ -13,7 +13,7 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 ## The game in numbers
 
 - 222 items, including 86 pieces of gear (helmets, armor, swords, bows, staves, bucklers, rings, necklaces), from 140 crafting recipes
-- 33 kinds of monster, 15 of them bosses
+- 34 kinds of monster, 15 of them bosses
 - 3 Stories: Learner's Isle, a short first one, then 19 fights in Greenshore's and 20 across the Red Desert's 6 locations
 - The Endless Dungeon: 14 regions, a world map to plan trips on, and 10 pets to find
 - 112 upgrades across 3 upgrade trees (Combat, Skills and Build)
