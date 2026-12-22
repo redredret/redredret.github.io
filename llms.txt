@@ -123,6 +123,10 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-22, **Replays at your own speed**: A replay now plays every piece when you placed it.
+• Every move, turn and wait is the one you made, on the Farm and in dungeons and duels
+• PIECES/S shows on Farm replays too
+• Runs you finished before today play as they did
 - 2026-12-22, **Your Farm Solo run is safe**: Close the tab in the middle of a Farm Solo run and you still get what you earned.
 • It's paid the next time you log in on the same browser, as if you had left the Farm
 • LATELY on the main menu now names you for a new rank, a first place or a badge, as it does for a big find
@@ -161,10 +165,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • On Learner's Isle, reaching the top hurts but never knocks you out
 • Your welcome vault always has something to put on
 • Your next step always tells you what to do, from your first quest to Greenshore
-- 2026-12-16, **Greenshore and Learner's Isle, repainted**: Two places have new scenery.
-• Greenshore Fields: brighter grass, a clear lake, snowy mountains, and clouds down to the trees
-• Learner's Isle: a long sandy beach with palms and a sailboat
-• START on the Story card now always opens the place it shows
 
 ## Data
 
