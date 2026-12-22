@@ -138,11 +138,6 @@ p { margin: 0 0 10px; }
 .recipe { background: var(--well); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 6px 0 10px; }
 .ingredients { margin: 4px 0; padding-left: 18px; }
 
-/* The placeholder where hand-written text is owed */
-.owed { border: 2px dashed var(--gold); border-radius: 8px; padding: 10px 14px; background: repeating-linear-gradient(-45deg, transparent 0 12px, rgba(230,200,136,.05) 12px 24px); }
-.owed p { margin: 6px 0 0; }
-.owed-chip { display: inline-block; font: 700 12px/1 var(--body); letter-spacing: .6px; text-transform: uppercase; color: #1a1408; background: var(--gold); padding: 4px 8px; border-radius: 999px; }
-.owed-key { color: var(--muted); font-size: 13px; }
 .curated { border-left: 3px solid var(--mint); padding-left: 12px; }
 
 /* Navbox */
@@ -197,7 +192,7 @@ ul.tree { list-style: none; padding-left: 18px; border-left: 1px dashed var(--li
 ul.tree li { margin: 3px 0; }
 .wide { overflow-x: auto; }
 /* Boxes that sit beside the infobox rather than under it. */
-blockquote.said, .advice, .owed, .spoiler, .curated, .gallery-grid { overflow: hidden; }
+blockquote.said, .advice, .spoiler, .curated, .gallery-grid { overflow: hidden; }
 /* A category with no pictures: a compact index of names. */
 .index-list { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
 .index-list li { text-align: left; padding: 8px 12px; }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:39:39.219Z",
+  "generatedAt": "2026-12-22T09:06:44.037Z",
   "content": {
     "items": 222,
     "equipment": 86,
@@ -22,12 +22,11 @@
     "feats": 13
   },
   "live": {
-    "players": 27,
-    "monstersSlain": 11500,
+    "monstersSlain": 11524,
     "bossKills": {
       "bandit_king": 467,
       "punchy": 186,
-      "cyclops": 799,
+      "cyclops": 800,
       "shooty": 191,
       "bernie": 196,
       "sand_veil_cultist": 123,
@@ -36,19 +35,17 @@
       "lesser_cult_leader": 57
     },
     "championsSlain": 1707,
-    "quads": 4289,
-    "tSpins": 2550,
-    "allSpins": 1818,
-    "perfectClears": 458,
-    "itemsCrafted": 8215,
+    "quads": 4342,
+    "tSpins": 2596,
+    "allSpins": 1858,
+    "perfectClears": 461,
+    "itemsCrafted": 8217,
     "chestsOpened": 832,
     "versusWins": 467,
-    "farmRuns": 2052,
+    "farmRuns": 2069,
     "darkEscapes": 34,
-    "storyClears": 5,
-    "desertClears": 3,
     "duelWins": 105,
-    "readAt": "2026-12-17T05:39:39.218Z"
+    "readAt": "2026-12-22T09:06:44.037Z"
   },
   "obtainableItemIds": [
     "adamantite_armor",

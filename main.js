@@ -237,13 +237,20 @@
 
   function applyStats(stats) {
     const counted = [];
+    // A count too small to say anything stays hidden until it passes its floor,
+    // and what stands in for it shows instead (bake_page.mjs, the same rule).
+    document.querySelectorAll('[data-over], [data-until]').forEach((element) => {
+      const [key, floor] = (element.dataset.over || element.dataset.until).split('>');
+      const passed = lookup(stats, key) > Number(floor);
+      element.hidden = 'over' in element.dataset ? !passed : passed;
+    });
     document.querySelectorAll('[data-count]').forEach((element) => {
       const value = lookup(stats, element.dataset.count);
       if (typeof value !== 'number') return;
       element.textContent = format(value);
       // The live tallies and the big tiles count up once, when first seen:
       // they are the numbers the page wants read.
-      if (element.closest('.tally, .inside')) counted.push([element, value]);
+      if (element.closest('.tally, .inside') && !element.closest('[hidden]')) counted.push([element, value]);
     });
     document.querySelectorAll('[data-kills]').forEach((element) => {
       const value = (stats.live && stats.live.bossKills || {})[element.dataset.kills];
@@ -395,7 +402,6 @@
   function clipsPlay() {
     if (reducedMotion || !('IntersectionObserver' in window)) return false;
     if (navigator.connection && navigator.connection.saveData) return false;
-    if (/Apple/.test(navigator.vendor || '')) return false;
     const probe = document.createElement('video');
     return Boolean(probe.canPlayType && probe.canPlayType('video/webm; codecs="vp9"'));
   }
@@ -408,7 +414,10 @@
   }
 
   function setUpClips() {
-    const clips = Array.from(document.querySelectorAll('video[data-clip]'));
+    // Safari draws a clip's clear background black, so it plays only the clips
+    // with nothing to see through (data-plain).
+    const apple = /Apple/.test(navigator.vendor || '');
+    const clips = Array.from(document.querySelectorAll(apple ? 'video[data-clip][data-plain]' : 'video[data-clip]'));
     if (!clips.length || !clipsPlay()) return;
     const load = (video) => {
       if (video.src) return;

@@ -316,6 +316,28 @@ p { margin: 0 0 12px; }
 
 /* --- What's inside --------------------------------------------------------- */
 
+.watch {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 30px 0 34px;
+}
+.watch h2, .watch-main, .watch-trailer { grid-column: 1 / -1; }
+.watch h2 { margin: 0; text-align: center; }
+.watch-main { justify-self: center; width: min(100%, 920px); }
+.watch figure { margin: 0; }
+.watch video.clip {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #45524f;
+  border-bottom: 5px solid #0d1416;
+  border-radius: 14px;
+  background: #141c1f;
+}
+.watch figcaption { padding: 8px 4px 0; font-weight: 600; text-align: center; }
+.watch-trailer { justify-self: center; font-weight: 700; }
+
 .inside {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -922,6 +944,8 @@ video.duelist-right { right: 12%; height: 326px; bottom: 2px; }
   padding: 6px 2px;
   border-bottom: 1px dashed rgba(168, 213, 190, 0.18);
 }
+/* A count under its floor, or what stands in for it once it passes. */
+[data-over][hidden], [data-until][hidden] { display: none; }
 .tally div:last-child { border-bottom: 0; }
 .tally dt { color: var(--muted); font-size: 15px; }
 .tally dd { margin: 0; font: 400 22px/1 var(--display); color: var(--gold); text-shadow: var(--ink-shadow); font-variant-numeric: tabular-nums; }
@@ -938,7 +962,7 @@ video.duelist-right { right: 12%; height: 326px; bottom: 2px; }
 .panel-download .download-note b { color: var(--text); }
 /* The release listing beside the direct download: a quiet mint link, the
    game's colour for something to press that is not the main action. */
-.panel-download .release-link {
+.release-link {
   display: inline-block;
   margin-top: 10px;
   padding: 6px 4px;
@@ -947,8 +971,8 @@ video.duelist-right { right: 12%; height: 326px; bottom: 2px; }
   color: var(--mint);
   text-decoration: none;
 }
-.panel-download .release-link:hover { text-decoration: underline; }
-.panel-download .release-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
+.release-link:hover { text-decoration: underline; }
+.release-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
 
 .panel-play { text-align: center; text-decoration: none; color: var(--text); }
 .panel-play img { width: 170px; margin: 0 auto; filter: drop-shadow(0 8px 6px rgba(0, 0, 0, 0.5)); }
@@ -999,6 +1023,7 @@ video.duelist-right { right: 12%; height: 326px; bottom: 2px; }
 }
 
 @media (max-width: 720px) {
+  .watch { grid-template-columns: 1fr; }
   body { font-size: 16px; }
   .hero { min-height: 0; }
   .hero-copy { padding: 30px 20px 280px; max-width: none; }

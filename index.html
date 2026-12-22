@@ -22,7 +22,9 @@
 <meta name="twitter:image" content="https://ldbg.net/img/social_card.jpg">
 <link rel="alternate" type="text/markdown" href="llms.txt" title="LDBG, in plain text for AI assistants">
 <meta name="theme-color" content="#182226">
+<link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="ui/ldbg_icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="ui/ldbg_icon_180.png">
 <link rel="preload" as="font" type="font/woff2" href="fonts/baloo2-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/lilitaone-latin.woff2" crossorigin>
 <link rel="preload" as="image" href="img/area_bandit_camp.webp" fetchpriority="high">
@@ -77,18 +79,19 @@
    "inLanguage": "en",
    "isAccessibleForFree": true,
    "softwareVersion": "Early beta",
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-22",
    "gameEdition": "Early beta",
    "image": [
     "https://ldbg.net/img/social_card.jpg",
     "https://ldbg.net/img/diorama_bandit_king.webp"
    ],
    "screenshot": [
-    "https://ldbg.net/img/diorama_unbound.webp",
-    "https://ldbg.net/img/diorama_golem.webp",
-    "https://ldbg.net/img/diorama_desert_worm.webp",
-    "https://ldbg.net/img/diorama_cyclops.webp",
-    "https://ldbg.net/img/diorama_garbage_man.webp"
+    "https://ldbg.net/press/ldbg_boss_fight.jpg",
+    "https://ldbg.net/press/ldbg_farm.jpg",
+    "https://ldbg.net/press/ldbg_farm_versus.jpg",
+    "https://ldbg.net/press/ldbg_chest.jpg",
+    "https://ldbg.net/press/ldbg_world_map.jpg",
+    "https://ldbg.net/press/ldbg_hub.jpg"
    ],
    "offers": {
     "@type": "Offer",
@@ -153,7 +156,7 @@
      "name": "How does the RPG side work?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Clearing lines gathers logs, ore, fish and fiber on the Farm, or deals damage in a dungeon. Bigger clears hit harder, and Quads, T-spins and combos all pay extra. You earn XP and levels, spend points across 3 upgrade trees, craft gear and improve it at the Forge, finish quests, daily tasks and bounties, find pets, and open reward chests."
+      "text": "Clearing lines gathers logs, ore, fish and fiber on the Farm, or deals damage in a dungeon. Bigger clears hit harder, and Quads, T-Spins and combos all pay extra. You earn XP and levels, spend points across 3 upgrade trees, craft gear and improve it at the Forge, finish quests, daily tasks and bounties, find pets, and open reward chests."
      }
     },
     {
@@ -169,7 +172,7 @@
      "name": "Is my progress saved?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. When you log in, your progress is kept on the game's servers and follows you to any computer. We don't plan to wipe accounts, but a serious bug, an exploit or lost data could mean undoing some progress, as the Terms explain. Guest play is a short local demo, and nothing earned as a guest moves to an account."
+      "text": "Yes. When you log in, your progress is saved online and follows you to any computer. We don't plan to wipe accounts, but a serious bug, an exploit or lost data could mean undoing some progress, as the Terms explain. Guest play is a short local demo, and nothing earned as a guest moves to an account."
      }
     },
     {
@@ -240,6 +243,25 @@
     </div>
   </section>
 
+  <!-- ====================== REAL PLAY ====================== -->
+  <!-- Filmed from the game (tools/film_gameplay.mjs). -->
+  <section class="watch" aria-labelledby="watch-title">
+    <h2 id="watch-title" class="ink">See it played</h2>
+    <figure class="watch-main">
+      <video class="clip" data-clip="play_boss" data-plain poster="clips/play_boss.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Two Quads beat the Sandstone Golem in the Red Desert"></video>
+      <figcaption>Clear four lines at once and the boss takes the hit.</figcaption>
+    </figure>
+    <figure>
+      <video class="clip" data-clip="play_versus" data-plain poster="clips/play_versus.webp" width="1280" height="720" muted playsinline preload="none" aria-label="A Quad sends garbage that knocks a rival out of a Farm Versus round"></video>
+      <figcaption>Farm Versus: bury your rivals in garbage.</figcaption>
+    </figure>
+    <figure>
+      <video class="clip" data-clip="play_chest" data-plain poster="clips/play_chest.webp" width="1280" height="720" muted playsinline preload="none" aria-label="A reward chest opens on the reels in the Endless Dungeon"></video>
+      <figcaption>Beat a boss in the Endless Dungeon, open the chest.</figcaption>
+    </figure>
+    <a class="watch-trailer" href="press/#trailer">Watch the trailer &rsaquo;</a>
+  </section>
+
   <!-- ====================== WHAT'S INSIDE STRIP ====================== -->
   <section class="inside" aria-label="What is in the game">
     <a class="inside-tile" href="#armoury"><img src="img/icons/inventory.webp" alt="" width="56" height="56"><b data-count="content.items">222</b><span>Items</span></a>
@@ -269,17 +291,17 @@
           <ol class="gathered" aria-label="Materials gathered from clearing lines">
             <li class="gathered-card"><img src="img/items/maple_log.webp" alt="" loading="lazy">Maple Log <b>&times;3</b></li>
             <li class="gathered-card"><img src="img/items/mithril_ore.webp" alt="" loading="lazy">Mithril Ore <b>&times;1</b></li>
-            <li class="gathered-card"><img src="img/items/raw_trout.webp" alt="" loading="lazy">Raw Trout <b>&times;2</b></li>
+            <li class="gathered-card"><img src="img/items/raw_trout.webp" alt="" loading="lazy">Trout <b>&times;2</b></li>
             <li class="gathered-card"><img src="img/items/flax.webp" alt="" loading="lazy">Flax <b>&times;4</b></li>
           </ol>
         </div>
         <div class="chapter-body">
-          <p>The Farm is an endless run. Clear lines to gather logs, ore, fish and fiber, then craft with them. Quads, T-spins and combos gather more.</p>
+          <p>The Farm is an endless run. Clear lines to gather logs, ore, fish and fiber, then craft with them. Quads, T-Spins and combos gather more.</p>
           <div class="modes">
             <article class="mode">
               <img src="img/icons/farm_solo.webp" alt="" width="96" height="96" loading="lazy">
               <h3>Farm Solo</h3>
-              <p>Play on your own. Garbage rises every few pieces, so keep clearing.</p>
+              <p>Play on your own. Garbage rises faster the longer you last, so keep clearing.</p>
             </article>
             <article class="mode">
               <img src="img/icons/farm_versus.webp" alt="" width="96" height="96" loading="lazy">
@@ -589,12 +611,12 @@
             <figcaption>Your clears hit them. Theirs hit your board.</figcaption>
           </figure>
           <div>
-            <p>You start on Learner's Isle, with four easy fights to learn on. After it Greenshore's story runs <b data-count="content.storyEncounters">19</b> fights long, from zombies on the shore to the Cult Leader at the top of the tower. Beat him and the Red Desert opens, with <b data-count="content.desertEncounters">20</b> more fights across <span data-count="content.desertLocations">6</span> places, ending with the Unbound in the Hellish Desert. Your lines are your attacks, and theirs land on your board. Arrows knock out blocks, fire spreads along the bottom row, a worm chomps your tower and a mummy shuts your HOLD.</p>
+            <p>You start on Learner's Isle, with four easy fights to learn on. After it Greenshore's story runs <b data-count="content.storyEncounters">19</b> fights long, from zombies on the shore to the Cult Leader at the top of the tower. Beat him and the Red Desert opens, with <b data-count="content.desertEncounters">20</b> more fights across <span data-count="content.desertLocations">6</span> places, ending with the Unbound in the Hellish Desert. Your lines are your attacks, and theirs land on your board. Arrows knock out blocks, fire spreads along the bottom row, a worm chomps your stack and a mummy shuts your HOLD.</p>
             <ul class="mode-list">
               <li><img src="img/icons/story.webp" alt="" width="56" height="56" loading="lazy"><div><b>Story</b>Three set routes through every area and boss. Learner's Isle comes first, then Greenshore, then the Red Desert.</div></li>
               <li><img src="img/icons/endless.webp" alt="" width="56" height="56" loading="lazy"><div><b>The Endless Dungeon</b><span data-count="content.regions">14</span> regions, from Learner's Isle to the Hellish Desert. The desert's open once you have finished its Story. Plan a trip place by place on the world map, or just wander. The deeper you go, the better the chests.</div></li>
               <li><img src="img/icons/dungeon_coop.webp" alt="" width="56" height="56" loading="lazy"><div><b>With a Friend</b>Take a friend into the Endless Dungeon. You fight the same monster, share every kill, and can pick each other up when one of you goes down.</div></li>
-              <li class="dark"><img src="img/icons/dark_dungeon.webp" alt="" width="56" height="56" loading="lazy"><div><b>Dark Endless</b>DANGER. A riskier, more rewarding endless dungeon. Fight other players for their gear, and higher monster drop rates, while risking your gear.</div></li>
+              <li class="dark"><img src="img/icons/dark_dungeon.webp" alt="" width="56" height="56" loading="lazy"><div><b>Dark Endless Dungeon</b>DANGER. A riskier, more rewarding endless dungeon. Fight other players for their gear, and higher monster drop rates, while risking your gear.</div></li>
               <li><img src="img/icons/garbage_man.webp" alt="" width="56" height="56" loading="lazy"><div><b>The Garbage Man</b><span data-count="content.garbageWaves">10</span> waves of garbage, faster every wave. One top-out ends it.</div></li>
               <li><img src="img/icons/slime_king.webp" alt="" width="56" height="56" loading="lazy"><div><b>The Slime King</b>A king after every king, alone or with a friend. He walls your board down to four columns until he falls. A Slime Key opens his door.</div></li>
             </ul>
@@ -617,13 +639,13 @@
           <h3 class="bestiary-place">Greenshore</h3>
           <ul class="posters">
             <li class="poster" data-enemy="bandit_king"><div class="portrait"><img width="793" height="900" src="img/enemy_bandit_king.webp" srcset="img/enemy_bandit_king_sm.webp 423w, img/enemy_bandit_king.webp 793w" sizes="200px" alt="The Bandit King, a boss in LDBG" loading="lazy"><video class="clip portrait-clip" data-clip="bandit_king_spin" data-play="hover" poster="clips/bandit_king_spin.webp" style="--h: 1.914; --x: -0.522; --y: -0.242" muted playsinline preload="none" aria-hidden="true"></video></div><h3>Bandit King</h3><p>Switches between arrow rain and a blade spin that cuts your top and bottom rows.</p><span class="bounty">Slain <b data-kills="bandit_king">467</b> times</span></li>
-            <li class="poster" data-enemy="cyclops"><img width="581" height="900" src="img/enemy_cyclops.webp" srcset="img/enemy_cyclops_sm.webp 310w, img/enemy_cyclops.webp 581w" sizes="200px" alt="The Cyclops, a dungeon boss in LDBG" loading="lazy"><h3>Cyclops</h3><p>Knocks blocks loose from the top of your stack, then sets it on fire.</p><span class="bounty">Slain <b data-kills="cyclops">799</b> times</span></li>
+            <li class="poster" data-enemy="cyclops"><img width="581" height="900" src="img/enemy_cyclops.webp" srcset="img/enemy_cyclops_sm.webp 310w, img/enemy_cyclops.webp 581w" sizes="200px" alt="The Cyclops, a dungeon boss in LDBG" loading="lazy"><h3>Cyclops</h3><p>Knocks blocks loose from the top of your stack, then sets it on fire.</p><span class="bounty">Slain <b data-kills="cyclops">800</b> times</span></li>
             <li class="poster" data-enemy="punchy"><img width="573" height="900" src="img/enemy_punchy.webp" srcset="img/enemy_punchy_sm.webp 306w, img/enemy_punchy.webp 573w" sizes="200px" alt="Punchy, a red cyclops boss" loading="lazy"><h3>Punchy</h3><p>Slams the ground, and a stone wave sweeps across one of your rows.</p><span class="bounty">Slain <b data-kills="punchy">186</b> times</span></li>
             <li class="poster" data-enemy="shooty"><div class="portrait"><img width="550" height="900" src="img/enemy_shooty.webp" srcset="img/enemy_shooty_sm.webp 293w, img/enemy_shooty.webp 550w" sizes="200px" alt="Shooty, a green cyclops boss" loading="lazy"><video class="clip portrait-clip" data-clip="shooty_bonk" data-play="hover" poster="clips/shooty_bonk.webp" style="--h: 1.798; --x: -0.861; --y: -0.154" muted playsinline preload="none" aria-hidden="true"></video></div><h3>Shooty</h3><p>Hurls boulders that drop three or four stone blocks onto your board.</p><span class="bounty">Slain <b data-kills="shooty">191</b> times</span></li>
             <li class="poster" data-enemy="bernie"><img width="545" height="900" src="img/enemy_bernie.webp" srcset="img/enemy_bernie_sm.webp 291w, img/enemy_bernie.webp 545w" sizes="200px" alt="Bernie, a blue fire-casting cyclops boss" loading="lazy"><h3>Bernie</h3><p>A fire-casting cyclops whose fireball spreads along your bottom row.</p><span class="bounty">Slain <b data-kills="bernie">196</b> times</span></li>
             <li class="poster" data-enemy="cult_leader"><div class="portrait"><img width="642" height="900" src="img/enemy_cult_leader.webp" srcset="img/enemy_cult_leader_sm.webp 342w, img/enemy_cult_leader.webp 642w" sizes="200px" alt="The Cult Leader, the boss at the top of the Cultist Tower" loading="lazy"><video class="clip portrait-clip" data-clip="cult_leader_flex" data-play="hover" poster="clips/cult_leader_flex.webp" style="--h: 1.471; --x: -0.43; --y: -0.079" muted playsinline preload="none" aria-hidden="true"></video></div><h3>Cult Leader</h3><p>Opens portals and hurls fireballs, then shields itself from your next hit.</p><span class="bounty">Slain <b data-kills="cult_leader">162</b> times</span></li>
             <li class="poster poster-wide" data-enemy="garbage_man"><div class="portrait"><img width="652" height="900" src="img/enemy_garbage_man.webp" srcset="img/enemy_garbage_man_sm.webp 348w, img/enemy_garbage_man.webp 652w" sizes="200px" alt="The Garbage Man, the boss of his own dungeon" loading="lazy"><video class="clip portrait-clip" data-clip="garbage_man_juggle" data-play="hover" poster="clips/garbage_man_juggle.webp" style="--h: 1.093; --x: -0.144; --y: -0.017" muted playsinline preload="none" aria-hidden="true"></video></div><h3>The Garbage Man</h3><p>Throws garbage at you one line at a time, faster every wave. Beat wave ten for an Arcane Vault, then keep going.</p><span class="bounty">Lives in his own dungeon</span></li>
-            <li class="poster poster-wide" data-enemy="slime_king"><img width="810" height="900" src="img/enemy_slime_king.webp" srcset="img/enemy_slime_king_sm.webp 432w, img/enemy_slime_king.webp 810w" sizes="200px" alt="The Slime King, a crowned slime boss" loading="lazy"><h3>The Slime King</h3><p>Walls your board down to four columns, slimes your tower and wraps you up until you shake him off. Beat him and a bigger one comes for you.</p><span class="bounty">Slain <b data-kills="slime_king">1,087</b> times</span></li>
+            <li class="poster poster-wide" data-enemy="slime_king"><img width="810" height="900" src="img/enemy_slime_king.webp" srcset="img/enemy_slime_king_sm.webp 432w, img/enemy_slime_king.webp 810w" sizes="200px" alt="The Slime King, a crowned slime boss" loading="lazy"><h3>The Slime King</h3><p>Walls your board down to four columns, slimes your stack and wraps you up until you shake him off. Beat him and a bigger one comes for you.</p><span class="bounty">Slain <b data-kills="slime_king">1,087</b> times</span></li>
           </ul>
           <ul class="rabble" aria-label="Lesser foes of Greenshore">
             <li><img width="757" height="900" src="img/enemy_zombie.webp" srcset="img/enemy_zombie_sm.webp 404w, img/enemy_zombie.webp 757w" sizes="100px" alt="A zombie" loading="lazy"><b>Zombie</b>Swipes a block off your top.</li>
@@ -637,10 +659,10 @@
           </ul>
           <h3 class="bestiary-place">The Red Desert</h3>
           <ul class="posters">
-            <li class="poster poster-wide poster-long" data-enemy="desert_worm"><img width="900" height="546" src="img/enemy_desert_worm.webp" srcset="img/enemy_desert_worm_sm.webp 480w, img/enemy_desert_worm.webp 900w" sizes="200px" alt="The Desert Worm, the boss of the Dust Bowl" loading="lazy"><h3>Desert Worm</h3><p>A giant worm that chomps blocks out of your tower to heal, then burrows through it. While it's under, only a clear across its trail can hit it.</p><span class="bounty">Rules the Dust Bowl</span></li>
-            <li class="poster" data-enemy="scrap_warlord"><img width="881" height="900" src="img/enemy_scrap_warlord.webp" srcset="img/enemy_scrap_warlord_sm.webp 470w, img/enemy_scrap_warlord.webp 881w" sizes="200px" alt="The Scrap Warlord, the chief of the Marauders" loading="lazy"><h3>Scrap Warlord</h3><p>Pays his crew to shoot your board, then spins into a dust devil that rips at the sides of your tower until you hit him.</p><span class="bounty">Leads the Sand Storm</span></li>
-            <li class="poster" data-enemy="sarcophagus"><img width="515" height="900" src="img/enemy_sarcophagus.webp" srcset="img/enemy_sarcophagus_sm.webp 275w, img/enemy_sarcophagus.webp 515w" sizes="200px" alt="The Possessed Sarcophagus, a gilded coffin boss" loading="lazy"><h3>Possessed Sarcophagus</h3><p>Seals your deepest well with a stone, lets spirits loose on your tower, and raises the dead to take your hits for it.</p><span class="bounty">Waits in the Pyramids</span></li>
-            <li class="poster" data-enemy="golem"><img width="811" height="900" src="img/enemy_golem.webp" srcset="img/enemy_golem_sm.webp 433w, img/enemy_golem.webp 811w" sizes="200px" alt="The Sandstone Golem, the guardian of the Sand Cave" loading="lazy"><h3>Sandstone Golem</h3><p>Cracks your stack, blinds your queue with dust and makes your pieces heavy. Clear his crack or T-spin into his gap to stun him.</p><span class="bounty">Guards the Sand Cave</span></li>
+            <li class="poster poster-wide poster-long" data-enemy="desert_worm"><img width="900" height="546" src="img/enemy_desert_worm.webp" srcset="img/enemy_desert_worm_sm.webp 480w, img/enemy_desert_worm.webp 900w" sizes="200px" alt="The Desert Worm, the boss of the Dust Bowl" loading="lazy"><h3>Desert Worm</h3><p>A giant worm that chomps blocks out of your stack to heal, then burrows through it. While it's under, only a clear across its trail can hit it.</p><span class="bounty">Rules the Dust Bowl</span></li>
+            <li class="poster" data-enemy="scrap_warlord"><img width="881" height="900" src="img/enemy_scrap_warlord.webp" srcset="img/enemy_scrap_warlord_sm.webp 470w, img/enemy_scrap_warlord.webp 881w" sizes="200px" alt="The Scrap Warlord, the chief of the Marauders" loading="lazy"><h3>Scrap Warlord</h3><p>Pays his crew to shoot your board, then spins into a dust devil that rips at the sides of your stack until you hit him.</p><span class="bounty">Leads the Sand Storm</span></li>
+            <li class="poster" data-enemy="sarcophagus"><img width="515" height="900" src="img/enemy_sarcophagus.webp" srcset="img/enemy_sarcophagus_sm.webp 275w, img/enemy_sarcophagus.webp 515w" sizes="200px" alt="The Possessed Sarcophagus, a gilded coffin boss" loading="lazy"><h3>Possessed Sarcophagus</h3><p>Seals your deepest well with a stone, lets spirits loose on your stack, and raises the dead to take your hits for it.</p><span class="bounty">Waits in the Pyramids</span></li>
+            <li class="poster" data-enemy="golem"><img width="811" height="900" src="img/enemy_golem.webp" srcset="img/enemy_golem_sm.webp 433w, img/enemy_golem.webp 811w" sizes="200px" alt="The Sandstone Golem, the guardian of the Sand Cave" loading="lazy"><h3>Sandstone Golem</h3><p>Cracks your stack, blinds your queue with dust and makes your pieces heavy. Clear his crack or T-Spin into his gap to stun him.</p><span class="bounty">Guards the Sand Cave</span></li>
             <li class="poster poster-wide" data-enemy="old_man"><img width="681" height="900" src="img/enemy_old_man.webp" srcset="img/enemy_old_man_sm.webp 363w, img/enemy_old_man.webp 681w" sizes="200px" alt="The Old Man, chained at the bottom of the dig" loading="lazy"><h3>The Old Man</h3><p>The Sand Veil keep him chained at the bottom of their dig. They have studied him for years and never let him die. He doesn't fight back.</p><span class="bounty">At the bottom of the dig</span></li>
             <li class="poster poster-wide" data-enemy="old_man_unbound"><img width="801" height="900" src="img/enemy_old_man_unbound.webp" srcset="img/enemy_old_man_unbound_sm.webp 427w, img/enemy_old_man_unbound.webp 801w" sizes="200px" alt="The Unbound, the Red Desert's last boss" loading="lazy"><h3>The Unbound</h3><p>A demon from the gate. He lights a ward on your stack to fill, rewrites your next pieces and demands three clears in a row. Miss them and a row of hell-iron rises that takes two clears to break.</p><span class="bounty">Ends the Red Desert</span></li>
           </ul>
@@ -648,7 +670,7 @@
             <li><img width="765" height="900" src="img/enemy_sand_zombie.webp" srcset="img/enemy_sand_zombie_sm.webp 408w, img/enemy_sand_zombie.webp 765w" sizes="100px" alt="A sand zombie" loading="lazy"><b>Sand Zombie</b>Swipes a block off your top, twice as hard.</li>
             <li><img width="643" height="900" src="img/enemy_wormling.webp" srcset="img/enemy_wormling_sm.webp 343w, img/enemy_wormling.webp 643w" sizes="100px" alt="A wormling" loading="lazy"><b>Wormling</b>Bites off a block and heals on it.</li>
             <li><img width="823" height="900" src="img/enemy_raider.webp" srcset="img/enemy_raider_sm.webp 439w, img/enemy_raider.webp 823w" sizes="100px" alt="A raider with two scimitars" loading="lazy"><b>Raider</b>Slashes a block off your top.</li>
-            <li><img width="727" height="900" src="img/enemy_mummy.webp" srcset="img/enemy_mummy_sm.webp 388w, img/enemy_mummy.webp 727w" sizes="100px" alt="A mummy" loading="lazy"><b>Mummy</b>Binds your HOLD shut until you hit it twice.</li>
+            <li><img width="727" height="900" src="img/enemy_mummy.webp" srcset="img/enemy_mummy_sm.webp 388w, img/enemy_mummy.webp 727w" sizes="100px" alt="A mummy" loading="lazy"><b>Mummy</b>Binds your HOLD shut until you hit it.</li>
             <li><img width="854" height="900" src="img/enemy_rockling.webp" srcset="img/enemy_rockling_sm.webp 455w, img/enemy_rockling.webp 854w" sizes="100px" alt="A rockling" loading="lazy"><b>Rockling</b>Heaves stones onto your tallest column.</li>
             <li><img width="900" height="826" src="img/enemy_cave_spider.webp" srcset="img/enemy_cave_spider_sm.webp 480w, img/enemy_cave_spider.webp 900w" sizes="100px" alt="A cave spider" loading="lazy"><b>Cave Spider</b>Lays an egg on your stack. Clear it before it hatches.</li>
             <li><img width="659" height="900" src="img/enemy_sand_veil_cultist.webp" srcset="img/enemy_sand_veil_cultist_sm.webp 351w, img/enemy_sand_veil_cultist.webp 659w" sizes="100px" alt="A Sand Veil cultist with a staff and a spellbook" loading="lazy"><b>Sand Veil Cultist</b>Brands blocks to flare unless you clear them.</li>
@@ -668,13 +690,14 @@
           </div>
         </header>
         <div class="banner banner-duel" style="--area: url(img/area_spire.webp)">
-          <video class="clip duelist duelist-left" data-clip="hero_knight_backflip" poster="clips/hero_knight_backflip.webp" width="434" height="520" muted playsinline preload="none" aria-label="A duellist in adamantite doing a backflip"></video>
+          <video class="clip duelist duelist-left" data-clip="hero_knight_backflip" poster="clips/hero_knight_backflip.webp" width="434" height="520" muted playsinline preload="none" aria-label="A duelist in adamantite doing a backflip"></video>
           <span class="versus" aria-hidden="true">VS</span>
           <video class="clip duelist duelist-right" data-clip="hero_mage_block_trick" poster="clips/hero_mage_block_trick.webp" width="336" height="520" muted playsinline preload="none" aria-label="A wizard catching a spinning block on the tip of the Horned Staff"></video>
         </div>
         <div class="chapter-body">
           <p>Pick an opponent, check their gear, then fight for fun or for a piece of their gear. Better stacking wins.</p>
-          <p class="aside-line">Duels won so far: <b data-count="live.duelWins">105</b> &middot; Versus rounds won on the Farm: <b data-count="live.versusWins">467</b></p>
+          <p class="aside-line" data-over="live.duelWins>500" hidden>Duels won so far: <b data-count="live.duelWins">105</b></p>
+          <p class="aside-line" data-over="live.versusWins>500" hidden>Versus rounds won on the Farm: <b data-count="live.versusWins">467</b></p>
         </div>
       </section>
 
@@ -692,7 +715,7 @@
           <p>Take bounties from Rook's board for Marks and Hunter's Rings. Fill in the Collection Log, and work through each Endless Dungeon region's diary from Easy to Elite.</p>
           <p>Katherine, Vesper and Maeve's stories carry on into the desert, and the Old Man has one of his own. Some quests give you an item to carry. For Brann's Ancient Mask quest, you find a Desert Orb on the Pyramids' mummies and charge it on five desert bosses in one trip.</p>
           <div class="ledger">
-            <div class="ledger-item"><img src="img/icons/upgrades.webp" alt="" width="64" height="64" loading="lazy"><b data-count="content.upgrades">112</b><span>upgrades across <span data-count="content.upgradeTrees">3</span> atlases, for Combat, Skills and Build</span></div>
+            <div class="ledger-item"><img src="img/icons/upgrades.webp" alt="" width="64" height="64" loading="lazy"><b data-count="content.upgrades">112</b><span>upgrades across <span data-count="content.upgradeTrees">3</span> trees, for Combat, Skills and Build</span></div>
             <div class="ledger-item"><img src="img/icons/greenshore.webp" alt="" width="64" height="64" loading="lazy"><b data-count="content.quests">102</b><span>quests from <span data-count="content.questGivers">8</span> quest givers</span></div>
             <div class="ledger-item"><img src="img/icons/market.webp" alt="" width="64" height="64" loading="lazy"><b data-count="content.tasks">97</b><span>daily and weekly tasks that pay out in chests</span></div>
             <div class="ledger-item"><img src="img/icons/play.webp" alt="" width="64" height="64" loading="lazy"><b data-count="content.feats">13</b><span>Feats that give permanent perks for hard challenges</span></div>
@@ -710,6 +733,7 @@
             <h3>Dress your board</h3>
             <p>Unlock new block skins as you level, from Toybox to Celestial at level 50, and earn eleven more by taking on challenges, like Gel Packs for a maxed-out Slime King run.</p>
             <ul class="skin-rows" aria-label="Block skins you unlock as you level">
+              <li data-skin="inlay"><span class="skin-name">Inlay</span><span class="lvreq">Free</span></li>
               <li data-skin="chalk"><span class="skin-name">Chalk</span><span class="lvreq">Free</span></li>
               <li data-skin="toybox"><span class="skin-name">Toybox</span><span class="lvreq">Free</span></li>
               <li data-skin="gemstone"><span class="skin-name">Gemstone</span><span class="lvreq">Lv 10</span></li>
@@ -722,9 +746,9 @@
             <ul class="skin-rows skin-rows-earned" aria-label="Block skins you earn by taking on challenges">
               <li data-skin="bevel"><span class="skin-name"><b>Bevel</b><small>Clear 10 Quads in one run.</small></span></li>
               <li data-skin="voxel"><span class="skin-name"><b>Voxel</b><small>Beat the Garbage Man's wave 10.</small></span></li>
-              <li data-skin="gummy"><span class="skin-name"><b>Gummy</b><small>Get 2 Perfect Clears in one run.</small></span></li>
+              <li data-skin="gummy"><span class="skin-name"><b>Gummy</b><small>Get 2 All Clears in one run.</small></span></li>
               <li data-skin="chrome"><span class="skin-name"><b>Chrome</b><small>Win a duel against someone 5 or more levels above you.</small></span></li>
-              <li data-skin="glacier"><span class="skin-name"><b>Glacier</b><small>Defeat 25 enemies in one Dark Endless run.</small></span></li>
+              <li data-skin="glacier"><span class="skin-name"><b>Glacier</b><small>Defeat 25 enemies in one Dark Endless Dungeon run.</small></span></li>
               <li data-skin="pocket"><span class="skin-name"><b>Pocket</b><small>Reach level 10 in a Farm run without using hold.</small></span></li>
               <li data-skin="eight_bit"><span class="skin-name"><b>8-Bit</b><small>Build a 12 combo in one run.</small></span></li>
               <li data-skin="vector"><span class="skin-name"><b>Vector</b><small>Land 5 T-Spin Triples in one run.</small></span></li>
@@ -774,7 +798,7 @@
             </div>
             <div class="faq-item">
               <dt>How does the RPG side work?</dt>
-              <dd>Clearing lines gathers logs, ore, fish and fiber on the Farm, or deals damage in a dungeon. Bigger clears hit harder, and Quads, T-spins and combos all pay extra. You earn XP and levels, spend points across <span data-count="content.upgradeTrees">3</span> upgrade trees, craft gear and improve it at the Forge, finish quests, daily tasks and bounties, find pets, and open reward chests.</dd>
+              <dd>Clearing lines gathers logs, ore, fish and fiber on the Farm, or deals damage in a dungeon. Bigger clears hit harder, and Quads, T-Spins and combos all pay extra. You earn XP and levels, spend points across <span data-count="content.upgradeTrees">3</span> upgrade trees, craft gear and improve it at the Forge, finish quests, daily tasks and bounties, find pets, and open reward chests.</dd>
             </div>
             <div class="faq-item">
               <dt>Can I play with friends?</dt>
@@ -782,7 +806,7 @@
             </div>
             <div class="faq-item">
               <dt>Is my progress saved?</dt>
-              <dd>Yes. When you log in, your progress is kept on the game's servers and follows you to any computer. We don't plan to wipe accounts, but a serious bug, an exploit or lost data could mean undoing some progress, as the Terms explain. Guest play is a short local demo, and nothing earned as a guest moves to an account.</dd>
+              <dd>Yes. When you log in, your progress is saved online and follows you to any computer. We don't plan to wipe accounts, but a serious bug, an exploit or lost data could mean undoing some progress, as the Terms explain. Guest play is a short local demo, and nothing earned as a guest moves to an account.</dd>
             </div>
             <div class="faq-item">
               <dt>Is LDBG finished?</dt>
@@ -808,45 +832,53 @@
       <section class="panel realm" aria-labelledby="realm-title">
         <h2 id="realm-title" class="plaque">The Game So Far</h2>
         <dl class="tally">
-          <div><dt>Adventurers</dt><dd data-count="live.players">27</dd></div>
-          <div><dt>Monsters slain</dt><dd data-count="live.monstersSlain">11,500</dd></div>
-          <div><dt>Bosses slain</dt><dd data-count="live.bossesSlain">3,268</dd></div>
+          <div data-over="live.players>500" hidden><dt>Adventurers</dt><dd data-count="live.players">0</dd></div>
+          <div data-until="live.players>500"><dt>Bosses to fight</dt><dd data-count="content.bosses">15</dd></div>
+          <div><dt>Monsters slain</dt><dd data-count="live.monstersSlain">11,524</dd></div>
+          <div><dt>Bosses slain</dt><dd data-count="live.bossesSlain">3,269</dd></div>
           <div><dt>Champions felled</dt><dd data-count="live.championsSlain">1,707</dd></div>
-          <div><dt>Quads cleared</dt><dd data-count="live.quads">4,289</dd></div>
-          <div><dt>T-spins</dt><dd data-count="live.tSpins">2,550</dd></div>
-          <div><dt>Items crafted</dt><dd data-count="live.itemsCrafted">8,215</dd></div>
+          <div><dt>Quads cleared</dt><dd data-count="live.quads">4,342</dd></div>
+          <div><dt>T-Spins</dt><dd data-count="live.tSpins">2,596</dd></div>
+          <div><dt>Items crafted</dt><dd data-count="live.itemsCrafted">8,217</dd></div>
           <div><dt>Chests opened</dt><dd data-count="live.chestsOpened">832</dd></div>
-          <div><dt>Farm runs</dt><dd data-count="live.farmRuns">2,052</dd></div>
-          <div><dt>Greenshore conquered</dt><dd data-count="live.storyClears">5</dd></div>
-          <div><dt>Red Desert conquered</dt><dd data-count="live.desertClears">3</dd></div>
+          <div><dt>Farm runs</dt><dd data-count="live.farmRuns">2,069</dd></div>
+          <div data-over="live.storyClears>500" hidden><dt>Greenshore conquered</dt><dd data-count="live.storyClears">0</dd></div>
+          <div data-until="live.storyClears>500"><dt>Regions to explore</dt><dd data-count="content.regions">14</dd></div>
+          <div data-over="live.desertClears>500" hidden><dt>Red Desert conquered</dt><dd data-count="live.desertClears">0</dd></div>
+          <div data-until="live.desertClears>500"><dt>Items to find</dt><dd data-count="content.items">222</dd></div>
         </dl>
-        <p class="tally-when">Tallied from the live game <time data-read-at datetime="2026-12-17T05:39:39.218Z">17 Dec 2026</time></p>
+        <p class="tally-when">Tallied from the live game <time data-read-at datetime="2026-12-22T09:06:44.037Z">22 Dec 2026</time></p>
       </section>
 
 
       <section class="panel" aria-labelledby="new-title">
         <h2 id="new-title" class="plaque">Recently Added</h2>
         <ul class="news" data-news>
-          <li><time datetime="2026-12-16">16 Dec</time><b>Greenshore and Learner's Isle, repainted</b> Two places have new scenery.
-• Greenshore Fields: brighter grass, a clear lake, snowy mountains, and clouds down to the trees
-• Learner's Isle: a long sandy beach with palms and a sailboat
-• START on the Story card now always opens the place it shows</li>
-          <li><time datetime="2026-12-16">16 Dec</time><b>Pick your menu colour</b> The menus come in two more colours.
-• Darkwood: warm brown wood with green buttons
-• Game Table: green felt with ivory buttons
-• Slate is the one you know, and nothing changes unless you pick
-• In SETTINGS &gt; ACCESSIBILITY, and it follows your account</li>
-          <li><time datetime="2026-12-16">16 Dec</time><b>Upgrades explained at a glance</b> Two small things that were asked for.
-• Point at any upgrade to read what it does and what the next rank gives, on Combat, Skills and Build
-• Your account menu shows how long you've played</li>
-          <li><time datetime="2026-12-16">16 Dec</time><b>Learner's Isle</b> A new first stop for new players: Learner's Isle.
-• Four easy fights: Weak Entlings, a Baby Zombie and the Orange Slime
-• Clearing it opens Greenshore, the Endless Dungeon, the other dungeons and the Arena
-• Then it's a trip of its own in the Endless Dungeon: start there, and you stay there until you leave
-• Ines shows you around the Farm, the isle and Upgrades the first time you visit
-• Guests can play the whole isle before signing up
-• Already played a dungeon? You have the isle cleared, and everything stays open</li>
+          <li><time datetime="2026-12-22">22 Dec</time><b>Pick a plot, find a road sooner</b> Choices come sooner in the Endless Dungeon and on the Farm.
+• The first chest and the first road come after fight 6, or fight 7 in co-op, and every chest after it comes sooner too. A run's first two chests are always Wooden
+• WEAK TO is worth playing for: the right clear hits 30% harder, and always at least 1 more
+• Farm Solo has plots: pick wood, ore, fish, crops or coal, and 40% of your clears are that
+• Places far past your next one are only rumors on the map until you get closer
+• Endless tasks come up as soon as you've cleared Greenshore Fields</li>
+          <li><time datetime="2026-12-22">22 Dec</time><b>Six ranks of Harvest, and a sharper Kris</b> More from the Farm, and a few prices and items put right.
+• Lord of the Harvest has six ranks now, from 2,000 lines to 100,000. Each pays more Farm XP, up to three times as much
+• The Kris: against another player, a clear can stab a random block out of their stack. Four lines or more of garbage always does
+• Gambler's Brew gives every chest a 30% chance to pay twice
+• A Minor Healing Potion costs 250 Gold in the shop, down from 2,500
+• A roll at the Scrap Forge costs Gold as well as Scrap: 10 for each Scrap</li>
+          <li><time datetime="2026-12-22">22 Dec</time><b>Less waiting for a game</b> Finding somebody to play with is quicker.
+• If only two of you are searching in Ranked or co-op, you're matched after 20 seconds
+• The tab tells you, with a sound, when somebody joins while you're looking at something else
+• Waiting in Farm Versus? A bot plays you until somebody joins, and keeps to your speed
+• You're no longer disconnected for waiting
+• Shared a private room? Add each other as friends at any level</li>
+          <li><time datetime="2026-12-22">22 Dec</time><b>Send a friend a link</b> Bring a friend straight into your room.
+• COPY INVITE LINK in any private Farm or co-op room
+• They open it, log in, and land in the room with you
+• It stops working when the room closes
+• The main menu now tells you when somebody is waiting for a game: 1 waiting in Farm Versus. JOIN</li>
         </ul>
+        <a class="release-link" href="news/">All the news&nbsp;&rsaquo;</a>
       </section>
 
       <!-- The desktop client (desktop/, docs/DESKTOP_CLIENT.md): a release asset
@@ -872,10 +904,10 @@
 
 <footer class="footer">
   <img src="ui/ldbg_icon.svg" alt="" width="40" height="40">
-  <p>LDBG is a free falling-block RPG in early beta. Everything here was rendered from the game's own models.</p>
+  <p>LDBG is a free falling-block RPG in early beta. Every picture here comes from the game.</p>
   <!-- The same invite the game's Reach out page gives (src/ui/reach_out_screen.gd). -->
   <p class="footer-small">Questions, ideas or a bug to report? <a href="https://discord.gg/FQdcrjJKB9">Join us on Discord</a> or email <a href="mailto:support@ldbg.net">support@ldbg.net</a></p>
-  <p class="footer-small"><a href="wiki/">Wiki</a> &middot; <a href="store/">Store</a> &middot; <a href="terms/">Terms of Service</a> &middot; <a href="privacy/">Privacy Policy</a></p>
+  <p class="footer-small"><a href="wiki/">Wiki</a> &middot; <a href="news/">News</a> &middot; <a href="press/">Press</a> &middot; <a href="store/">Store</a> &middot; <a href="terms/">Terms of Service</a> &middot; <a href="privacy/">Privacy Policy</a></p>
   <p class="footer-small">Made with Godot &middot; Type set in Baloo 2 and Lilita One (<a href="fonts/OFL-Baloo2.txt">license</a>, <a href="fonts/OFL-LilitaOne.txt">license</a>)</p>
   <p class="footer-small">&copy; 2026 <span data-copyright-holder>DjYale</span>. All rights reserved.</p>
 </footer>

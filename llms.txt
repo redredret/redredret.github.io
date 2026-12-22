@@ -8,7 +8,7 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 - Official site: https://ldbg.net/
 - Optional Windows app: https://github.com/redredret/redredret.github.io/releases/latest
 - Controls: keyboard or controller, every action rebindable. Built for computers, not phones.
-- Price: free. Guests can try a local demo; logging in keeps progress on the game's servers.
+- Price: free. Guests can try a local demo; logging in saves your progress online.
 
 ## The game in numbers
 
@@ -18,13 +18,13 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 - The Endless Dungeon: 14 regions, a world map to plan trips on, and 10 pets to find
 - 112 upgrades across 3 upgrade trees (Combat, Skills and Build)
 - 102 quests from 8 townsfolk, and 97 daily and weekly tasks
-- Live totals, read 2026-12-17: 27 adventurers, 11,500 monsters slain, 3,268 bosses slain, 4,289 Quads and 2,550 T-spins cleared, 2,052 Farm runs
+- Live totals, read 2026-12-22: 11,524 monsters slain, 3,269 bosses slain, 4,342 Quads and 2,596 T-Spins cleared, 2,069 Farm runs
 
 ## The Farm
 
-The Farm is an endless run. Clear lines to gather logs, ore, fish and fiber, then craft with them. Quads, T-spins and combos gather more.
+The Farm is an endless run. Clear lines to gather logs, ore, fish and fiber, then craft with them. Quads, T-Spins and combos gather more.
 
-- **Farm Solo**: Play on your own. Garbage rises every few pieces, so keep clearing.
+- **Farm Solo**: Play on your own. Garbage rises faster the longer you last, so keep clearing.
 - **Farm Versus**: Up to ten players in a room, sending garbage at each other. You keep everything you gather.
 - **Dark Farm**: Versus for stakes. Half of everything you gather goes in a pot, and the winner takes it.
 
@@ -34,12 +34,12 @@ Smelt ore into ingots and weave fiber into fabric, then craft 86 pieces of gear 
 
 ## Dungeons
 
-You start on Learner's Isle, with four easy fights to learn on. After it Greenshore's story runs 19 fights long, from zombies on the shore to the Cult Leader at the top of the tower. Beat him and the Red Desert opens, with 20 more fights across 6 places, ending with the Unbound in the Hellish Desert. Your lines are your attacks, and theirs land on your board. Arrows knock out blocks, fire spreads along the bottom row, a worm chomps your tower and a mummy shuts your HOLD.
+You start on Learner's Isle, with four easy fights to learn on. After it Greenshore's story runs 19 fights long, from zombies on the shore to the Cult Leader at the top of the tower. Beat him and the Red Desert opens, with 20 more fights across 6 places, ending with the Unbound in the Hellish Desert. Your lines are your attacks, and theirs land on your board. Arrows knock out blocks, fire spreads along the bottom row, a worm chomps your stack and a mummy shuts your HOLD.
 
 - **Story**: Three set routes through every area and boss. Learner's Isle comes first, then Greenshore, then the Red Desert.
 - **The Endless Dungeon**: 14 regions, from Learner's Isle to the Hellish Desert. The desert's open once you have finished its Story. Plan a trip place by place on the world map, or just wander. The deeper you go, the better the chests.
 - **With a Friend**: Take a friend into the Endless Dungeon. You fight the same monster, share every kill, and can pick each other up when one of you goes down.
-- **Dark Endless**: DANGER. A riskier, more rewarding endless dungeon. Fight other players for their gear, and higher monster drop rates, while risking your gear.
+- **Dark Endless Dungeon**: DANGER. A riskier, more rewarding endless dungeon. Fight other players for their gear, and higher monster drop rates, while risking your gear.
 - **The Garbage Man**: 10 waves of garbage, faster every wave. One top-out ends it.
 - **The Slime King**: A king after every king, alone or with a friend. He walls your board down to four columns until he falls. A Slime Key opens his door.
 
@@ -52,11 +52,11 @@ You start on Learner's Isle, with four easy fights to learn on. After it Greensh
 - **Bernie**: A fire-casting cyclops whose fireball spreads along your bottom row.
 - **Cult Leader**: Opens portals and hurls fireballs, then shields itself from your next hit.
 - **The Garbage Man**: Throws garbage at you one line at a time, faster every wave. Beat wave ten for an Arcane Vault, then keep going.
-- **The Slime King**: Walls your board down to four columns, slimes your tower and wraps you up until you shake him off. Beat him and a bigger one comes for you.
-- **Desert Worm**: A giant worm that chomps blocks out of your tower to heal, then burrows through it. While it's under, only a clear across its trail can hit it.
-- **Scrap Warlord**: Pays his crew to shoot your board, then spins into a dust devil that rips at the sides of your tower until you hit him.
-- **Possessed Sarcophagus**: Seals your deepest well with a stone, lets spirits loose on your tower, and raises the dead to take your hits for it.
-- **Sandstone Golem**: Cracks your stack, blinds your queue with dust and makes your pieces heavy. Clear his crack or T-spin into his gap to stun him.
+- **The Slime King**: Walls your board down to four columns, slimes your stack and wraps you up until you shake him off. Beat him and a bigger one comes for you.
+- **Desert Worm**: A giant worm that chomps blocks out of your stack to heal, then burrows through it. While it's under, only a clear across its trail can hit it.
+- **Scrap Warlord**: Pays his crew to shoot your board, then spins into a dust devil that rips at the sides of your stack until you hit him.
+- **Possessed Sarcophagus**: Seals your deepest well with a stone, lets spirits loose on your stack, and raises the dead to take your hits for it.
+- **Sandstone Golem**: Cracks your stack, blinds your queue with dust and makes your pieces heavy. Clear his crack or T-Spin into his gap to stun him.
 - **The Old Man**: The Sand Veil keep him chained at the bottom of their dig. They have studied him for years and never let him die. He doesn't fight back.
 - **The Unbound**: A demon from the gate. He lights a ward on your stack to fill, rewrites your next pieces and demands three clears in a row. Miss them and a row of hell-iron rises that takes two clears to break.
 
@@ -73,7 +73,7 @@ You start on Learner's Isle, with four easy fights to learn on. After it Greensh
 - **Sand Zombie**: Swipes a block off your top, twice as hard.
 - **Wormling**: Bites off a block and heals on it.
 - **Raider**: Slashes a block off your top.
-- **Mummy**: Binds your HOLD shut until you hit it twice.
+- **Mummy**: Binds your HOLD shut until you hit it.
 - **Rockling**: Heaves stones onto your tallest column.
 - **Cave Spider**: Lays an egg on your stack. Clear it before it hatches.
 - **Sand Veil Cultist**: Brands blocks to flare unless you clear them.
@@ -107,7 +107,7 @@ Not yet. LDBG needs a keyboard or a controller, so play it on a computer. Touch 
 
 ### How does the RPG side work?
 
-Clearing lines gathers logs, ore, fish and fiber on the Farm, or deals damage in a dungeon. Bigger clears hit harder, and Quads, T-spins and combos all pay extra. You earn XP and levels, spend points across 3 upgrade trees, craft gear and improve it at the Forge, finish quests, daily tasks and bounties, find pets, and open reward chests.
+Clearing lines gathers logs, ore, fish and fiber on the Farm, or deals damage in a dungeon. Bigger clears hit harder, and Quads, T-Spins and combos all pay extra. You earn XP and levels, spend points across 3 upgrade trees, craft gear and improve it at the Forge, finish quests, daily tasks and bounties, find pets, and open reward chests.
 
 ### Can I play with friends?
 
@@ -115,7 +115,7 @@ Yes. Farm Versus seats up to ten players who send garbage at each other. In Dark
 
 ### Is my progress saved?
 
-Yes. When you log in, your progress is kept on the game's servers and follows you to any computer. We don't plan to wipe accounts, but a serious bug, an exploit or lost data could mean undoing some progress, as the Terms explain. Guest play is a short local demo, and nothing earned as a guest moves to an account.
+Yes. When you log in, your progress is saved online and follows you to any computer. We don't plan to wipe accounts, but a serious bug, an exploit or lost data could mean undoing some progress, as the Terms explain. Guest play is a short local demo, and nothing earned as a guest moves to an account.
 
 ### Is LDBG finished?
 
@@ -123,52 +123,53 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-22, **Pick a plot, find a road sooner**: Choices come sooner in the Endless Dungeon and on the Farm.
+• The first chest and the first road come after fight 6, or fight 7 in co-op, and every chest after it comes sooner too. A run's first two chests are always Wooden
+• WEAK TO is worth playing for: the right clear hits 30% harder, and always at least 1 more
+• Farm Solo has plots: pick wood, ore, fish, crops or coal, and 40% of your clears are that
+• Places far past your next one are only rumors on the map until you get closer
+• Endless tasks come up as soon as you've cleared Greenshore Fields
+- 2026-12-22, **Six ranks of Harvest, and a sharper Kris**: More from the Farm, and a few prices and items put right.
+• Lord of the Harvest has six ranks now, from 2,000 lines to 100,000. Each pays more Farm XP, up to three times as much
+• The Kris: against another player, a clear can stab a random block out of their stack. Four lines or more of garbage always does
+• Gambler's Brew gives every chest a 30% chance to pay twice
+• A Minor Healing Potion costs 250 Gold in the shop, down from 2,500
+• A roll at the Scrap Forge costs Gold as well as Scrap: 10 for each Scrap
+- 2026-12-22, **Less waiting for a game**: Finding somebody to play with is quicker.
+• If only two of you are searching in Ranked or co-op, you're matched after 20 seconds
+• The tab tells you, with a sound, when somebody joins while you're looking at something else
+• Waiting in Farm Versus? A bot plays you until somebody joins, and keeps to your speed
+• You're no longer disconnected for waiting
+• Shared a private room? Add each other as friends at any level
+- 2026-12-22, **Send a friend a link**: Bring a friend straight into your room.
+• COPY INVITE LINK in any private Farm or co-op room
+• They open it, log in, and land in the room with you
+• It stops working when the room closes
+• The main menu now tells you when somebody is waiting for a game: 1 waiting in Farm Versus. JOIN
+- 2026-12-22, **New blocks: Inlay**: The blocks you start with have a new look.
+• Inlay: bordered blocks with cut corners and a small diamond in each
+• The colors are easier to tell apart, for color-blind players too
+• The Farm's blocks match
+• Chalk, the old look, is still free in SKINS
+- 2026-12-22, **A smoother first hour**: New to LDBG? The start is easier to follow.
+• A quick lesson on the controls before your first run, skipped with one press
+• Your keys are listed beside the board until you've used each one
+• On Learner's Isle, reaching the top hurts but never knocks you out
+• Your welcome vault always has something to put on
+• Your next step always tells you what to do, from your first quest to Greenshore
 - 2026-12-16, **Greenshore and Learner's Isle, repainted**: Two places have new scenery.
 • Greenshore Fields: brighter grass, a clear lake, snowy mountains, and clouds down to the trees
 • Learner's Isle: a long sandy beach with palms and a sailboat
 • START on the Story card now always opens the place it shows
-- 2026-12-16, **Pick your menu colour**: The menus come in two more colours.
+- 2026-12-16, **Pick your menu color**: The menus come in two more colors.
 • Darkwood: warm brown wood with green buttons
 • Game Table: green felt with ivory buttons
 • Slate is the one you know, and nothing changes unless you pick
 • In SETTINGS > ACCESSIBILITY, and it follows your account
-- 2026-12-16, **Upgrades explained at a glance**: Two small things that were asked for.
-• Point at any upgrade to read what it does and what the next rank gives, on Combat, Skills and Build
-• Your account menu shows how long you've played
-- 2026-12-16, **Learner's Isle**: A new first stop for new players: Learner's Isle.
-• Four easy fights: Weak Entlings, a Baby Zombie and the Orange Slime
-• Clearing it opens Greenshore, the Endless Dungeon, the other dungeons and the Arena
-• Then it's a trip of its own in the Endless Dungeon: start there, and you stay there until you leave
-• Ines shows you around the Farm, the isle and Upgrades the first time you visit
-• Guests can play the whole isle before signing up
-• Already played a dungeon? You have the isle cleared, and everything stays open
-- 2026-12-10, **Four new skins in the Store**: Four clean new premium skins are in the Store.
-• Keycaps: keyboard keys that press down as each piece lands
-• Fuse: slabs of colour, and blocks of one colour that touch join into one shape
-• Quarters: blocks scored into four that jump apart on a landing and fly apart on a clear
-• Switch: lit panels that glow their own colour
-• $4.99 each, looks only, in STORE > PREMIUM > SKINS
-- 2026-12-07, **28 more board backgrounds**: BOARD BACKGROUNDS has 28 more to pick from, in every colour.
-• Blueprint, Denim, Pegboard, Gold inlay, Picnic cloth, Card table and more
-• Checks, stitches, tiles, rivets, frames, and plain ones with no grid
-• Five that fade from one colour to another, like Sunset and Abyss
-• Free for everyone, on SKINS > BOARD BACKGROUNDS
-- 2026-12-07, **Pick your board background**: The board behind your blocks is now its own choice.
-• SKINS has a new BOARD BACKGROUNDS tab
-• Every card shows the skin you're wearing on that board
-• Pick any one, or MATCH SKIN to keep each skin's own
-• Your choice follows your account to other devices
-- 2026-12-05, **Wander walks the map**: WANDER in the Endless Dungeon now walks the world map, one road at a time.
-• At every region chest it turns onto a road out of where you are, and never back the way it came unless it has to
-• It goes only to places you have open, and takes the roads you've built
-• A chart jumps you straight to its place at the first turn, and is used only if it does
-• On the open road you meet wanderers and rare visitors more often than on a planned trip, and each new place adds a find to its chest
-• Playing solo, the road card at each chest says where the road turns next, with EXIT in the corner
-• The Dark Endless Dungeon always opens on a trip you plan on the map, and its checkpoint is the road card
-• Runs you started before this keep the old Wander
 
 ## Data
 
 - [Live statistics and content counts (JSON)](https://ldbg.net/stats.json)
 - [Every obtainable item, with rarity and level (JSON)](https://ldbg.net/items.json)
-- [Everything added to the game, newest first (JSON)](https://ldbg.net/news.json)
+- [Everything added to the game, newest first](https://ldbg.net/news/), and the same [as JSON](https://ldbg.net/news.json)
+- [Press page](https://ldbg.net/press/): facts, logo, trailer, screenshots and clips
