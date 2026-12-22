@@ -123,10 +123,14 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-22, **Your Farm Solo run is safe**: Close the tab in the middle of a Farm Solo run and you still get what you earned.
+• It's paid the next time you log in on the same browser, as if you had left the Farm
+• LATELY on the main menu now names you for a new rank, a first place or a badge, as it does for a big find
+• Rather not be named? Turn off Name Me in LATELY, in FRIENDS > PRIVACY
 - 2026-12-22, **Pick a plot, find a road sooner**: Choices come sooner in the Endless Dungeon and on the Farm.
 • The first chest and the first road come after fight 6, or fight 7 in co-op, and every chest after it comes sooner too. A run's first two chests are always Wooden
 • WEAK TO is worth playing for: the right clear hits 30% harder, and always at least 1 more
-• Farm Solo has plots: pick wood, ore, fish, crops or coal, and 40% of your clears are that
+• Farm Solo has plots from level 8: pick wood, ore, fish, crops or coal, and 40% of your clears are that
 • Places far past your next one are only rumors on the map until you get closer
 • Endless tasks come up as soon as you've cleared Greenshore Fields
 - 2026-12-22, **Six ranks of Harvest, and a sharper Kris**: More from the Farm, and a few prices and items put right.
@@ -161,11 +165,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • Greenshore Fields: brighter grass, a clear lake, snowy mountains, and clouds down to the trees
 • Learner's Isle: a long sandy beach with palms and a sailboat
 • START on the Story card now always opens the place it shows
-- 2026-12-16, **Pick your menu color**: The menus come in two more colors.
-• Darkwood: warm brown wood with green buttons
-• Game Table: green felt with ivory buttons
-• Slate is the one you know, and nothing changes unless you pick
-• In SETTINGS > ACCESSIBILITY, and it follows your account
 
 ## Data
 
