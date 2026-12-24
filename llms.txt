@@ -123,6 +123,11 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-23, **Better-looking menus and fights**: The menus, the Farm and fights look better. Everything plays the same.
+• Every menu page has its own color, with big low-poly shapes behind it
+• The cards beside your board have more room, and their numbers line up
+• You fight on a real piece of ground: grass or stones on top, chunks of rock below
+• Choosing a mode? Point at one to see its place
 - 2026-12-22, **Replays at your own speed**: A replay now plays every piece when you placed it.
 • Every move, turn and wait is the one you made, on the Farm and in dungeons and duels
 • PIECES/S shows on Farm replays too
@@ -159,12 +164,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • The colors are easier to tell apart, for color-blind players too
 • The Farm's blocks match
 • Chalk, the old look, is still free in SKINS
-- 2026-12-22, **A smoother first hour**: New to LDBG? The start is easier to follow.
-• A quick lesson on the controls before your first run, skipped with one press
-• Your keys are listed beside the board until you've used each one
-• On Learner's Isle, reaching the top hurts but never knocks you out
-• Your welcome vault always has something to put on
-• Your next step always tells you what to do, from your first quest to Greenshore
 
 ## Data
 
