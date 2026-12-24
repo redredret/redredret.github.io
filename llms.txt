@@ -123,6 +123,11 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-24, **A new view on the Farm**: The Farm looks out over a whole valley now.
+• Mountains, rolling hills and sown fields behind your board
+• Wild flowers by the trails
+• Dark Farm is played at night, under the moon
+• Your board is as easy to read as before, and everything plays the same
 - 2026-12-23, **Better-looking menus and fights**: The menus, the Farm and fights look better. Everything plays the same.
 • Every menu page has its own color, with big low-poly shapes behind it
 • The cards beside your board have more room, and their numbers line up
@@ -159,11 +164,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • They open it, log in, and land in the room with you
 • It stops working when the room closes
 • The main menu now tells you when somebody is waiting for a game: 1 waiting in Farm Versus. JOIN
-- 2026-12-22, **New blocks: Inlay**: The blocks you start with have a new look.
-• Inlay: bordered blocks with cut corners and a small diamond in each
-• The colors are easier to tell apart, for color-blind players too
-• The Farm's blocks match
-• Chalk, the old look, is still free in SKINS
 
 ## Data
 
