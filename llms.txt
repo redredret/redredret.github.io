@@ -124,8 +124,8 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 ## Recently added
 
 - 2026-12-24, **A new view on the Farm**: The Farm looks out over a whole valley now.
-• Mountains, rolling hills and sown fields behind your board
-• Wild flowers by the trails
+• Mountains, wooded hills and sown fields behind your board
+• Real sunlight and shadows, and wild flowers by the trails
 • Dark Farm is played at night, under the moon
 • Your board is as easy to read as before, and everything plays the same
 - 2026-12-23, **Better-looking menus and fights**: The menus, the Farm and fights look better. Everything plays the same.
