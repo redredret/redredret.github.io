@@ -123,6 +123,38 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-26, **Menus that are easier to read**: More of the menus look better, and everything plays the same.
+• The Store and the Shop show their places and merchants on big cards
+• Point at Farm, Dungeons or Arena in PLAY to see where it goes, and the Farm's modes show the Farm
+• Quests show who gives them, and Feats show CLAIM only when one is ready
+• Your Attack, Armor and Weapon Bonus are three big numbers in the Inventory, and Craft shows its materials larger
+• Starting a run, the dark breaks into blocks to show your board
+• With a keyboard or a controller you can now go through every feat
+- 2026-12-26, **Your next goal, on the main menu**: The main menu shows what to do next, and Unlocks is simpler.
+• Your next goal is under your fighter, with what it still needs. Press it to open it in Unlocks
+• Unlocks shows three goals at a time, each with one button that takes you where to go
+• The levels are along the bottom. Press one to see what it opens
+• Track a goal to keep it on the main menu
+- 2026-12-26, **See what a run brought closer**: After a dungeon, the results card has a new part: CLOSER NOW.
+• It shows the tasks, quests, bounty, Feats and diaries your run moved forward, and how far along they are
+• It also shows what your next level opens, and how much XP is left
+- 2026-12-26, **Hits feel bigger**: Fights look and sound better. Damage and everything else play the same.
+• Bigger clears sound heavier, and the last hit has a sound of its own
+• A Quad or a big spin that kills sends the enemy flying off into the distance
+• From the fourth clear of a combo, each hit pops the enemy into the air
+• Your combo's damage adds up under the island
+• Duels show damage numbers
+• An enemy low on health sags and sweats
+• Kill one just before it attacks and the fight says Just in time
+- 2026-12-26, **Your Builds stand on your Farm**: More of what you build now shows up behind your board.
+• The Repair Station, Scrap Forge and Training Post each have a place on the Farm once you build them
+• The Cookhouse, Smelter and Trading Post have new looks
+• Everything works as before
+- 2026-12-26, **An easier first run**: New to LDBG? Your first run on the Farm goes easier on you.
+• The controls lesson ends once you've tried every key and cleared a line
+• Garbage comes one row at a time until you've cleared ten lines
+• Stuck? Wait five seconds and a good spot for your piece lights up
+• What's in your welcome vault goes straight on
 - 2026-12-24, **A new view on the Farm**: The Farm looks out over a whole valley now.
 • Mountains, wooded hills and sown fields behind your board
 • Real sunlight and shadows, and wild flowers by the trails
@@ -133,37 +165,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • The cards beside your board have more room, and their numbers line up
 • You fight on a real piece of ground: grass or stones on top, chunks of rock below
 • Choosing a mode? Point at one to see its place
-- 2026-12-22, **Replays at your own speed**: A replay now plays every piece when you placed it.
-• Every move, turn and wait is the one you made, on the Farm and in dungeons and duels
-• PIECES/S shows on Farm replays too
-• Runs you finished before today play as they did
-- 2026-12-22, **Your Farm Solo run is safe**: Close the tab in the middle of a Farm Solo run and you still get what you earned.
-• It's paid the next time you log in on the same browser, as if you had left the Farm
-• LATELY on the main menu now names you for a new rank, a first place or a badge, as it does for a big find
-• Rather not be named? Turn off Name Me in LATELY, in FRIENDS > PRIVACY
-- 2026-12-22, **Pick a plot, find a road sooner**: Choices come sooner in the Endless Dungeon and on the Farm.
-• The first chest and the first road come after fight 6, or fight 7 in co-op, and every chest after it comes sooner too. A run's first two chests are always Wooden
-• WEAK TO is worth playing for: the right clear hits 30% harder, and always at least 1 more
-• Farm Solo has plots from level 8: pick wood, ore, fish, crops or coal, and 40% of your clears are that
-• Places far past your next one are only rumors on the map until you get closer
-• Endless tasks come up as soon as you've cleared Greenshore Fields
-- 2026-12-22, **Six ranks of Harvest, and a sharper Kris**: More from the Farm, and a few prices and items put right.
-• Lord of the Harvest has six ranks now, from 2,000 lines to 100,000. Each pays more Farm XP, up to three times as much
-• The Kris: against another player, a clear can stab a random block out of their stack. Four lines or more of garbage always does
-• Gambler's Brew gives every chest a 30% chance to pay twice
-• A Minor Healing Potion costs 250 Gold in the shop, down from 2,500
-• A roll at the Scrap Forge costs Gold as well as Scrap: 10 for each Scrap
-- 2026-12-22, **Less waiting for a game**: Finding somebody to play with is quicker.
-• If only two of you are searching in Ranked or co-op, you're matched after 20 seconds
-• The tab tells you, with a sound, when somebody joins while you're looking at something else
-• Waiting in Farm Versus? A bot plays you until somebody joins, and keeps to your speed
-• You're no longer disconnected for waiting
-• Shared a private room? Add each other as friends at any level
-- 2026-12-22, **Send a friend a link**: Bring a friend straight into your room.
-• COPY INVITE LINK in any private Farm or co-op room
-• They open it, log in, and land in the room with you
-• It stops working when the room closes
-• The main menu now tells you when somebody is waiting for a game: 1 waiting in Farm Versus. JOIN
 
 ## Data
 
