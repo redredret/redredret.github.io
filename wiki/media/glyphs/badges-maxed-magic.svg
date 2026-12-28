@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>maxed_magic</title>
+  <!-- Master Mage: a wand held up with a sparkle bursting from its tip (the
+       Magic node's sparkle, magic.svg), over the set's rank chevron
+       (maxed_melee.svg). The node-glyph contract, as heavy as beta.svg. -->
+  <path d="M 32 24 L 32 40"/>
+  <path d="M 32 34 L 32 41" stroke-width="7"/>
+  <path d="M 32 3 Q 32 15 44 15 Q 32 15 32 27 Q 32 15 20 15 Q 32 15 32 3 Z" fill="#ffffff" stroke-width="1.6"/>
+  <path d="M 47 28 Q 47 32 51 32 Q 47 32 47 36 Q 47 32 43 32 Q 47 32 47 28 Z" fill="#ffffff" stroke-width="1.2"/>
+  <path d="M 17 28 Q 17 32 21 32 Q 17 32 17 36 Q 17 32 13 32 Q 17 32 17 28 Z" fill="#ffffff" stroke-width="1.2"/>
+  <path d="M 15 58 L 32 47 L 49 58" stroke-width="6"/>
+</svg>

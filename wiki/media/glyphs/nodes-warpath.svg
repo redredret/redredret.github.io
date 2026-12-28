@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>warpath</title>
+  <!-- Lines flying at a rival. -->
+  <path d="M 10 32 L 54 32 M 54 32 L 45.3 38.8 M 54 32 L 45.3 25.2"/>
+  <path d="M 10 21 H 30 M 10 43 H 30" stroke-width="3.4"/>
+</svg>

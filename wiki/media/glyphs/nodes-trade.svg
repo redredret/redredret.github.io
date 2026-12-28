@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>trade</title>
+  <!-- A merchant's balance, its two pans hung from the beam: the Trading Post. -->
+  <path d="M 32 15 V 50"/>
+  <path d="M 23 51 H 41"/>
+  <path d="M 14 20 H 50"/>
+  <path d="M 14 20 L 9 34 M 14 20 L 19 34" stroke-width="2.8"/>
+  <path d="M 50 20 L 45 34 M 50 20 L 55 34" stroke-width="2.8"/>
+  <path d="M 8 34 H 20 C 19 40 9 40 8 34 Z" stroke-width="3.2"/>
+  <path d="M 44 34 H 56 C 55 40 45 40 44 34 Z" stroke-width="3.2"/>
+  <circle cx="32" cy="13" r="3" fill="#ffffff" stroke="none"/>
+</svg>

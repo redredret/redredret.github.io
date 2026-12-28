@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>repair</title>
+  <!-- A hammer and a spanner crossed: the Repair Station. Each is drawn upright
+       about the middle and turned a quarter-turn's half either way, so the two
+       mirror each other exactly. -->
+  <g transform="rotate(-45 32 32)">
+  <path d="M 32 50 V 23"/>
+  <rect x="22" y="12.5" width="20" height="9" rx="2"/>
+  </g>
+  <g transform="rotate(45 32 32)">
+  <path d="M 32 50 V 24.5"/>
+  <path d="M 26.4 11.6 A 7.6 7.6 0 1 0 37.6 11.6" stroke-width="3.6"/>
+  </g>
+</svg>

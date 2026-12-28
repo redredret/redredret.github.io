@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>magic</title>
+  <!-- A wand with a sparkle bursting from its tip and two more drifting off it
+       (redrawn 2026-10-29: the owner's note, a stone with lines off it did not
+       read as magic). -->
+  <path d="M 12 54 L 36 30"/>
+  <path d="M 12 54 L 19 47" stroke-width="6.5"/>
+  <path d="M 43 9 Q 43 23 57 23 Q 43 23 43 37 Q 43 23 29 23 Q 43 23 43 9 Z" fill="#ffffff" stroke-width="1.6"/>
+  <path d="M 55 37 Q 55 43 61 43 Q 55 43 55 49 Q 55 43 49 43 Q 55 43 55 37 Z" fill="#ffffff" stroke-width="1.2"/>
+  <path d="M 24 6 Q 24 11 29 11 Q 24 11 24 16 Q 24 11 19 11 Q 24 11 24 6 Z" fill="#ffffff" stroke-width="1.2"/>
+</svg>

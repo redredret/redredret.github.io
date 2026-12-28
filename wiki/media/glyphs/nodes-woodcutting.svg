@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>woodcutting</title>
+  <!-- A felling axe: a flared head with a curved bit, the haft dropping from its eye, tilted into the swing. -->
+  <g transform="translate(-2 5) rotate(30 32 32)">
+  <path d="M 38 25 V 50"/>
+  <path d="M 42 12 V 25 H 34 C 27 25 21 29 16 33 Q 8 20.5 16 8 C 21 12 27 12 34 12 Z"/>
+  </g>
+</svg>

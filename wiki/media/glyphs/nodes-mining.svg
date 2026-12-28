@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>mining</title>
+  <!-- A pickaxe: a crescent head with two points, the haft dropping from its middle. -->
+  <g transform="rotate(-30 32 34)">
+  <path d="M 32 21 V 56"/>
+  <path d="M 10 26 Q 32 6 54 26 Q 32 18 10 26 Z"/>
+  </g>
+</svg>

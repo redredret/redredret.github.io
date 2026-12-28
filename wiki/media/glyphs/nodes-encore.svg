@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>encore</title>
+  <!-- Two empty boards, one behind the other: an All Clear made again. -->
+  <path d="M 40 17 V 13 Q 40 10 37 10 H 15 Q 12 10 12 13 V 44 Q 12 47 15 47 H 24"/>
+  <rect x="24" y="17" width="28" height="40" rx="3"/>
+</svg>

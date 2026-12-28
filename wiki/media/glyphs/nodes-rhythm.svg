@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>rhythm</title>
+  <!-- Beats rising, the last one still climbing. -->
+  <path d="M 15 52 V 42 M 26 52 V 34 M 37 52 V 26"/>
+  <path d="M 48 52 L 48 12 M 48 12 L 52.3 17.5 M 48 12 L 43.7 17.5"/>
+  <path d="M 9 57 H 55" stroke-width="2.8"/>
+</svg>

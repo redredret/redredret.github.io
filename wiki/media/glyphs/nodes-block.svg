@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>block</title>
+  <!-- A shield taking a hit head on, with the impact marked. -->
+  <path d="M 32 8 L 52 15 V 32 C 52 44 43 52 32 56 C 21 52 12 44 12 32 V 15 Z"/>
+  <path d="M 32 22 V 27 M 32 37 V 42 M 22 32 H 27 M 37 32 H 42 M 25 25 L 28.5 28.5 M 39 25 L 35.5 28.5 M 25 39 L 28.5 35.5 M 39 39 L 35.5 35.5" stroke-width="2.8"/>
+</svg>

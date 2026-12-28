@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>fishing</title>
+  <!-- A fish: lens body, fanned tail, gill sweep and an eye. -->
+  <path d="M 21 32 C 27 20 43 18 52 32 C 43 46 27 44 21 32 Z"/>
+  <path d="M 21 32 L 10 22 V 42 Z"/>
+  <path d="M 36 24 C 40 28 40 36 36 40" stroke-width="3"/>
+  <circle cx="44.5" cy="29" r="2.2" fill="#ffffff" stroke="none"/>
+</svg>

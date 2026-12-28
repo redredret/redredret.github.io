@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>salvage</title>
+  <!-- A spade: digging the garbage rows out. -->
+  <g transform="rotate(35 32 34)">
+  <path d="M 32 15 V 34"/>
+  <path d="M 24 12 H 40" stroke-width="3.4"/>
+  <path d="M 22 34 H 42 V 44 C 42 50 37.5 55 32 55 C 26.5 55 22 50 22 44 Z"/>
+  </g>
+</svg>

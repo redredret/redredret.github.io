@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>szspin</title>
+  <!-- An S over a Z: the wriggling pair Wriggle Room reads. -->
+  <path d="M 11 21 L 19 21 L 19 13 L 35 13 L 35 21 L 27 21 L 27 29 L 11 29 Z"/>
+  <path d="M 29 35 L 45 35 L 45 43 L 53 43 L 53 51 L 37 51 L 37 43 L 29 43 Z"/>
+</svg>

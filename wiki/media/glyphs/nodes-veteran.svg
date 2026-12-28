@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>veteran</title>
+  <!-- Seasoned Gatherer's stump, its shoot grown into a full tree: experience that has kept growing (tier four). -->
+  <path d="M 12 42 C 12 35 52 35 52 42 V 50 C 52 57 12 57 12 50 Z"/>
+  <path d="M 21 42 C 21 39 43 39 43 42 C 43 45 21 45 21 42 Z" stroke-width="2.8"/>
+  <path d="M 32 42 V 25" stroke-width="3.4"/>
+  <path d="M 32 25 C 21 27 16 20 20 14 C 21 8 29 6 32 9 C 35 6 43 8 44 14 C 48 20 43 27 32 25 Z" stroke-width="3.4"/>
+</svg>

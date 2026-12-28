@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>harvest</title>
+  <!-- A basket: rim, tapered body with its weave, and the handle over it. -->
+  <path d="M 11 27 H 53"/>
+  <path d="M 14 27 L 18.5 48 A 4 4 0 0 0 22.5 51 H 41.5 A 4 4 0 0 0 45.5 48 L 50 27"/>
+  <path d="M 24 33 L 25.5 45 M 32 33 V 45 M 40 33 L 38.5 45" stroke-width="2.8"/>
+  <path d="M 19 27 A 13 13 0 0 1 45 27"/>
+</svg>

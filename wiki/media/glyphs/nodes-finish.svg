@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>finish</title>
+  <!-- A blade coming down on the last of a chain, and the break it makes. -->
+  <g transform="rotate(-38 32 33)">
+  <path d="M 32 8 V 18 M 23 18 H 41"/>
+  <path d="M 32 18 V 45" stroke-width="5"/>
+  <path d="M 23 55 L 27.5 50 M 41 55 L 36.5 50 M 32 58 V 52.5" stroke-width="2.8"/>
+  </g>
+</svg>

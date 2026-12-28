@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>rejuvenation</title>
+  <!-- A cross of healing inside the spin that pays it. -->
+  <path d="M 32 21 V 43 M 21 32 H 43"/>
+  <path d="M 43 12.9 A 22 22 0 1 1 17.9 15.1 M 17.9 15.1 L 16.3 22.5 M 17.9 15.1 L 10.4 15.4" stroke-width="3.2"/>
+</svg>

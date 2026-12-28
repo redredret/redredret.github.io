@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>expertise</title>
+  <!-- A rosette medal: the mark of a trade mastered. -->
+  <circle cx="32" cy="24" r="12"/>
+  <circle cx="32" cy="24" r="5" stroke-width="2.8"/>
+  <path d="M 24.5 33 L 21 55 L 29 49 M 39.5 33 L 43 55 L 35 49"/>
+</svg>

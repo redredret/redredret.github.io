@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>seasoned</title>
+  <!-- A stump with its growth rings, and a fresh shoot rising from the heart: experience that keeps growing. -->
+  <path d="M 12 40 C 12 33 52 33 52 40 V 50 C 52 57 12 57 12 50 Z"/>
+  <path d="M 21 40 C 21 37 43 37 43 40 C 43 43 21 43 21 40 Z" stroke-width="2.8"/>
+  <path d="M 32 40 V 16" stroke-width="3.4"/>
+  <path d="M 32 26 C 26 26 21 22 20 15 C 27 15 31 19 32 26 Z" stroke-width="2.8"/>
+  <path d="M 32 21 C 37 21 42 17 44 10 C 37 10 33 14 32 21 Z" stroke-width="2.8"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>tidy</title>
+  <!-- A stack with no hole in it, and a tick for it. -->
+  <path d="M 15.5 30 L 48.5 30 L 48.5 52 L 15.5 52 Z"/>
+  <path d="M 26.5 41 V 30 M 37.5 41 V 30 M 15.5 41 H 48.5" stroke-width="2.8"/>
+  <path d="M 20 15 L 27 22 L 44 6" stroke-width="4.5"/>
+</svg>

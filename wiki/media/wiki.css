@@ -127,9 +127,9 @@ p { margin: 0 0 10px; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 6px; font-size: 13px; }
 .legend span { padding: 1px 8px; border-radius: 4px; border: 1px solid var(--line); }
 .logged { color: var(--uncommon); font-weight: 700; }
-.item-link { display: inline-flex; align-items: center; gap: 6px; }
+.item-link { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; }
 .item-link .icon { width: 28px; height: 28px; object-fit: contain; }
-.npc-link { display: inline-flex; align-items: center; gap: 6px; }
+.npc-link { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; }
 .npc-link .icon.face { width: 28px; height: 28px; object-fit: cover; border-radius: 50%; background: var(--panel-2); }
 .tone-npc .ib-picture img { border-radius: 50%; width: 160px; height: 160px; object-fit: cover; background: var(--panel-2); }
 .rarity-common { color: var(--common); } .rarity-uncommon { color: var(--uncommon); } .rarity-rare { color: var(--rare); } .rarity-epic { color: var(--epic); } .rarity-legendary { color: var(--legendary); }
@@ -152,7 +152,9 @@ p { margin: 0 0 10px; }
 .gallery li:hover { border-color: var(--wood-lit); }
 .gallery a { display: flex; flex-direction: column; align-items: center; gap: 6px; color: var(--text); font-weight: 700; }
 .gallery img { height: 84px; width: 100%; object-fit: contain; }
-.gallery small { color: var(--muted); text-transform: capitalize; }
+.gallery small { color: var(--muted); }
+.gallery small::first-letter { text-transform: uppercase; }
+.gallery small { display: block; }
 .no-picture { height: 84px; width: 84px; border-radius: 8px; background: var(--panel-2); display: block; }
 .portals { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin: 16px 0; }
 .portal { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px; margin: 3px; background: var(--panel); border: 3px solid var(--wood); border-radius: 12px; box-shadow: 0 0 0 3px var(--ink), 0 5px 0 3px var(--ink); color: var(--text); font: 20px var(--display); text-align: center; text-shadow: 0 2px 0 var(--title-outline); transition: transform .08s, box-shadow .08s; }
@@ -213,3 +215,19 @@ td.clip-cell { width: 176px; }
 @media (max-width: 600px) {
   .walkthrough .step-clips { float: none; margin: 6px 0; }
 }
+
+/* The game's line glyphs (a station's, a node's, a feat's, a badge's): white on
+   nothing, so they sit on a dark tile, as the game's menus set them. */
+.gallery img[src*="media/glyphs/"], .tone-glyph .ib-picture img { background: #2c4a42; border: 2px solid var(--ink); border-radius: 12px; }
+.gallery img[src*="media/glyphs/"] { width: 84px; padding: 14px; }
+.tone-glyph .ib-picture img { width: 128px; height: 128px; padding: 22px; }
+.gallery img[src*="media/npcs/"] { border-radius: 50%; width: 84px; object-fit: cover; background: var(--panel-2); }
+.rank-mark { width: 40px; height: 40px; display: block; }
+/* A skin's blocks: the first seven cells of its strip, one a piece. */
+.skin-strip { width: 168px; height: 24px; max-width: none; object-fit: cover; object-position: left; display: block; border-radius: 4px; }
+/* The Updates page: one card an update, under its month. */
+.update { margin: 10px 0 14px; padding: 2px 14px 8px; background: var(--well); border-left: 3px solid var(--wood); border-radius: 0 8px 8px 0; scroll-margin-top: 84px; }
+.update h3 { margin-top: 10px; }
+.update h3 small { color: var(--muted); font-weight: 500; }
+ul.changes li { margin: 6px 0; }
+tr.this-one td { background: color-mix(in srgb, var(--gold) 22%, transparent); }

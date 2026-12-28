@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>technique</title>
+  <!-- A T piece and the spark of the clear it makes. -->
+  <path d="M 15.5 22 L 48.5 22 L 48.5 33 L 37.5 33 L 37.5 44 L 26.5 44 L 26.5 33 L 15.5 33 Z"/>
+  <path d="M 49 8 Q 51.2 12.8 56 15 Q 51.2 17.2 49 22 Q 46.8 17.2 42 15 Q 46.8 12.8 49 8 Z" stroke-width="2.8"/>
+</svg>

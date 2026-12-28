@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>sealing</title>
+  <!-- A seal stamp over the disc of wax it has just pressed: the Sealwright. -->
+  <circle cx="32" cy="10" r="5"/>
+  <path d="M 29 15 V 24 M 35 15 V 24"/>
+  <path d="M 20 24 H 44 L 41 33 H 23 Z" stroke-width="3.4"/>
+  <ellipse cx="32" cy="48" rx="18" ry="8"/>
+  <path d="M 32 43 L 34 47 L 38 48 L 34 49.5 L 32 53 L 30 49.5 L 26 48 L 30 47 Z" stroke-width="2.4"/>
+</svg>

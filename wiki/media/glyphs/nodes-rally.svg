@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>rally</title>
+  <!-- A heart, and the call that brings it back up out of it. -->
+  <path d="M 32 54 L 18 34 A 7 7 0 0 1 32 34 A 7 7 0 0 1 46 34 Z"/>
+  <path d="M 32 34 V 10 M 25.5 16.5 L 32 10 L 38.5 16.5" stroke-width="3.2"/>
+</svg>

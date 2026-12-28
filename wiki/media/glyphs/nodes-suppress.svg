@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>suppress</title>
+  <!-- Three arrows loosed together, keeping the enemy back. -->
+  <path d="M 11 20 L 44 20 M 44 20 L 38.5 24.3 M 44 20 L 38.5 15.7" stroke-width="3.2"/>
+  <path d="M 11 32 L 53 32 M 53 32 L 46.7 36.9 M 53 32 L 46.7 27.1"/>
+  <path d="M 11 44 L 44 44 M 44 44 L 38.5 48.3 M 44 44 L 38.5 39.7" stroke-width="3.2"/>
+</svg>

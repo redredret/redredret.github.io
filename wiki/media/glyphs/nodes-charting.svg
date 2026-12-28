@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>charting</title>
+  <!-- A folded map with a dashed road to a cross: the Cartographer's Table. -->
+  <path d="M 9 15 L 23 10 L 41 15 L 55 10 V 49 L 41 54 L 23 49 L 9 54 Z"/>
+  <path d="M 23 10 V 49 M 41 15 V 54" stroke-width="2.8"/>
+  <path d="M 15 41 Q 24 33 31 37 T 44 27" stroke-width="3" stroke-dasharray="3 4"/>
+  <path d="M 45 20 L 51 26 M 51 20 L 45 26" stroke-width="3.4"/>
+</svg>

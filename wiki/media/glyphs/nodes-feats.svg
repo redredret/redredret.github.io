@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>feats</title>
+  <!-- A laurel wreath: two mirrored branches, their leaves grown off the stems, tied at the foot. -->
+  <path d="M 30 48 C 16 44 10 30 16 14"/>
+  <path d="M 34 48 C 48 44 54 30 48 14"/>
+  <path d="M 21 43.3 L 15.5 42 M 15.5 35.5 L 9.5 33 M 13.7 25.5 L 8.5 21.5 M 15.5 35.5 L 20 31 M 13.7 25.5 L 18.5 21.5" stroke-width="3.2"/>
+  <path d="M 43 43.3 L 48.5 42 M 48.5 35.5 L 54.5 33 M 50.3 25.5 L 55.5 21.5 M 48.5 35.5 L 44 31 M 50.3 25.5 L 45.5 21.5" stroke-width="3.2"/>
+  <path d="M 26 53 L 32 47 L 38 53" stroke-width="3.4"/>
+</svg>

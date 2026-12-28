@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>overcharge</title>
+  <!-- A staff, and the bolt breaking out of the side of its focus stone. -->
+  <g transform="translate(3.5 0)">
+  <circle cx="19" cy="14" r="6.5"/>
+  <path d="M 18.08 20.43 L 13 56"/>
+  <path d="M 24.77 11 H 37 L 34.5 28 H 44 L 27 55 L 30.5 33 H 23 Z" stroke-width="3.2"/>
+  </g>
+</svg>

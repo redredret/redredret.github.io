@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Damage and stats - LDBG Wiki</title>
+<meta name="description" content="How hard you hit, how much you take, and what each stat on your gear does. Equipment side by side has every piece's numbers.">
+<link rel="canonical" href="https://ldbg.net/wiki/damage-and-stats/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LDBG Wiki">
+<meta property="og:url" content="https://ldbg.net/wiki/damage-and-stats/">
+<meta property="og:title" content="Damage and stats">
+<meta property="og:description" content="How hard you hit, how much you take, and what each stat on your gear does. Equipment side by side has every piece's numbers.">
+<meta property="og:image" content="https://ldbg.net/img/social_card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../media/wiki.css">
+<link rel="icon" href="../media/favicon.svg" type="image/svg+xml">
+<script>try { if (localStorage.getItem('ldbg-wiki-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}</script>
+</head>
+<body data-kind="system">
+<a class="skip" href="#content">Skip to the article</a>
+<header class="top">
+  <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"></span>LDBG <span>Wiki</span></a>
+  <form class="search" action="../search/" role="search">
+    <input type="search" name="q" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off" data-index="../media/search.json" data-root="..">
+    <ul class="search-results" hidden></ul>
+  </form>
+  
+  <button class="theme-toggle" type="button" hidden>LIGHT</button>
+  <a class="play" href="https://play.ldbg.net/">Play LDBG</a>
+</header>
+<div class="frame">
+  <nav class="side" aria-label="Wiki"><ul><li><a href="../">Main page</a></li><li><a href="../category/enemies/">Enemies</a></li><li><a href="../category/bosses/">Bosses</a></li><li><a href="../category/items/">Items</a></li><li><a href="../category/equipment/">Equipment</a></li><li><a href="../category/locations/">Locations</a></li><li><a href="../category/quests/">Quests</a></li><li><a href="../category/npcs/">NPCs</a></li><li><a href="../category/activities/">Activities</a></li><li><a href="../category/skills/">Skills</a></li><li><a href="../category/how-it-works/">How it works</a></li><li><a href="../category/guides/">Guides</a></li><li><a href="../category/all/">All categories</a></li></ul></nav>
+  <main id="content" class="article">
+<h1>Damage and stats</h1>
+<p class="lead">How hard you hit, how much you take, and what each stat on your gear does. <a href="../equipment-compared/">Equipment side by side</a> has every piece's numbers.</p>
+<nav class="toc" aria-label="Contents"><b>Contents</b><ol><li><a href="#your-hit">Your hit</a></li><li><a href="#their-hit">Their hit</a></li><li><a href="#base">What your level gives</a></li><li><a href="#weakness">Weak spots</a></li><li><a href="#broken">Broken gear</a></li><li><a href="#duels">Against players</a></li></ol></nav>
+<h2 id="your-hit">Your hit</h2>
+<ol>
+<li>Start with your <b>Attack</b> and the bonus for your weapon's style (Melee, Ranged or Magic).</li>
+<li>Add a random amount from 0 up to your <b>Power</b> and that same bonus together.</li>
+<li>Multiply by the clear: its garbage divided by 4. A Quad is ×1, a clear that sends nothing ×⅛. <a href="../scoring-and-garbage/">Every clear</a>.</li>
+<li>If the enemy is weak to that kind of clear, add 30%, and at least 1.</li>
+<li>If the clear is your weapon's own move, add 5%: combos for melee, Triples and Quads for ranged, any spin for magic.</li>
+</ol>
+<p>Each hit also pushes the enemy's next attack back 1 second, never past its full wait. The <a href="../enemies/slime-king/">Slime King</a> is pushed back only 0.3 seconds.</p>
+<h2 id="their-hit">Their hit</h2>
+<p>An enemy rolls a number between its least and most damage, and your <b>Armor</b> cuts it. Something always gets through: at least 1.</p>
+<table class="wikitable"><thead><tr><th>Armor</th><th>You take</th></tr></thead><tbody><tr><td>0</td><td>100%</td></tr><tr><td>2</td><td>71%</td></tr><tr><td>5</td><td>50%</td></tr><tr><td>10</td><td>33%</td></tr><tr><td>15</td><td>25%</td></tr><tr><td>20</td><td>20%</td></tr><tr><td>30</td><td>14%</td></tr></tbody></table>
+<p>You have 100 health in every fight, at every level.</p>
+<h2 id="base">What your level gives</h2>
+<table class="wikitable"><thead><tr><th>Level</th><th>Attack</th><th>Power</th><th>Armor</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>10</td><td>2</td><td>3</td><td>3</td></tr><tr><td>20</td><td>5</td><td>5</td><td>5</td></tr><tr><td>30</td><td>7</td><td>8</td><td>8</td></tr><tr><td>40</td><td>10</td><td>10</td><td>10</td></tr><tr><td>50</td><td>12</td><td>13</td><td>13</td></tr><tr><td>60</td><td>15</td><td>15</td><td>15</td></tr></tbody></table>
+<p>Gear does the rest. The three Mastery nodes on the Combat tree each add 2 to one style's bonus a rank, for 3 ranks.</p>
+<h2 id="weakness">Weak spots</h2>
+<p>Most enemies are weak to one kind of clear. Pick the weapon that likes the same one and both bonuses land together.</p>
+<table class="wikitable"><thead><tr><th>Weak to</th><th>Enemies</th><th>Weapon that adds to it</th></tr></thead><tbody><tr><td>Combos</td><td><a href="../enemies/bandit/">Bandit</a>, <a href="../enemies/cave-spider/">Cave Spider</a>, <a href="../enemies/desert-worm/">Desert Worm</a>, <a href="../enemies/garbage-man/">Garbage Man</a>, <a href="../enemies/mummy/">Mummy</a>, <a href="../enemies/entling/">Oak Entling</a>, <a href="../enemies/scrap-warlord/">Scrap Warlord</a>, <a href="../enemies/slime-king/">Slime King</a>, <a href="../enemies/weak-entling/">Weak Entling</a>, <a href="../enemies/wormling/">Wormling</a></td><td>Melee</td></tr><tr><td>Triples and Quads</td><td><a href="../enemies/baby-zombie/">Baby Zombie</a>, <a href="../enemies/bandit-elite/">Bandit Elite</a>, <a href="../enemies/bandit-king/">Bandit King</a>, <a href="../enemies/orange-slime/">Orange Slime</a>, <a href="../enemies/punchy/">Punchy</a>, <a href="../enemies/raider/">Raider</a>, <a href="../enemies/rockling/">Rockling</a>, <a href="../enemies/sand-zombie/">Sand Zombie</a>, <a href="../enemies/golem/">Sandstone Golem</a>, <a href="../enemies/slime/">Slime</a>, <a href="../enemies/super-zombie/">Super Zombie</a>, <a href="../enemies/old-man/">The Old Man</a>, <a href="../enemies/zombie/">Zombie</a></td><td>Ranged</td></tr><tr><td>Spins</td><td><a href="../enemies/bernie/">Bernie</a>, <a href="../enemies/cult-leader/">Cult Leader</a>, <a href="../enemies/cultist/">Cultist</a>, <a href="../enemies/cyclops/">Cyclops</a>, <a href="../enemies/demonling/">Demonling</a>, <a href="../enemies/lesser-cult-leader/">Lesser Cult Leader</a>, <a href="../enemies/sarcophagus/">Possessed Sarcophagus</a>, <a href="../enemies/sand-veil-cultist/">Sand Veil Cultist</a>, <a href="../enemies/shooty/">Shooty</a>, <a href="../enemies/squirrel/">Squirrel</a>, <a href="../enemies/old-man-unbound/">The Unbound</a></td><td>Magic</td></tr></tbody></table>
+<h2 id="broken">Broken gear</h2>
+<p>A broken piece stays on you and gives a tenth of its stats until it is mended. <a href="../death-and-repair/">Death and repair</a>.</p>
+<h2 id="duels">Against players</h2>
+<p>A hit in a duel is about an eighth of what it is against an enemy, and at least 1. Armor works the same way. Most bonuses count for half. <a href="../activities/arena/">The Arena</a>.</p>
+  </main>
+</div>
+<footer class="foot">
+  <p>Every number on this page is read from the game's own data (build 76cc9d005, 2026-12-28), so it is current with the release it shipped beside.</p>
+  <p><a href="https://ldbg.net/">ldbg.net</a> · <a href="https://play.ldbg.net/">Play</a> · Fan-written text is welcome; game data is © the LDBG team.</p>
+</footer>
+<script src="../media/search.js" defer></script>
+</body>
+</html>

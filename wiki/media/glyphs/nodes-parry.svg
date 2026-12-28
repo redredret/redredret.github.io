@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>parry</title>
+  <!-- A blade held across, and the strike that glances off it. -->
+  <path d="M 14 50 L 46 18"/>
+  <path d="M 18 40 L 24 46" stroke-width="3.4"/>
+  <path d="M 30.5 33.5 L 46 50 M 46 50 L 39.1 48.9 M 46 50 L 45.4 43" stroke-width="2.8"/>
+  <path d="M 14 17 L 30.5 33.5" stroke-width="2.8"/>
+</svg>

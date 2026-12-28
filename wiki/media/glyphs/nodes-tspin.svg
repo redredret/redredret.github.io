@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>tspin</title>
+  <!-- A T piece turning: the curl of the spin around it. -->
+  <path d="M 17 24 L 47 24 L 47 34 L 37 34 L 37 44 L 27 44 L 27 34 L 17 34 Z"/>
+  <path d="M 17.7 13.5 A 25 25 0 0 1 54.7 23.4 M 54.7 23.4 L 48.4 20.3 M 54.7 23.4 L 56.2 16.6" stroke-width="3.2"/>
+</svg>

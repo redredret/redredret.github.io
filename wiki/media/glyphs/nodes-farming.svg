@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>farming</title>
+  <!-- Wheat: a stalk, a crowning kernel and three pairs of kernels. -->
+  <path d="M 32 56 V 20"/>
+  <path d="M 32 20 C 30 15 30 11 32 7 C 34 11 34 15 32 20 Z"/>
+  <path d="M 32 27 C 25 27 20 23 20 16 C 28 16 32 21 32 27 Z"/>
+  <path d="M 32 27 C 39 27 44 23 44 16 C 36 16 32 21 32 27 Z"/>
+  <path d="M 32 38 C 25 38 20 34 20 27 C 28 27 32 32 32 38 Z"/>
+  <path d="M 32 38 C 39 38 44 34 44 27 C 36 27 32 32 32 38 Z"/>
+  <path d="M 32 49 C 25 49 20 45 20 38 C 28 38 32 43 32 49 Z"/>
+  <path d="M 32 49 C 39 49 44 45 44 38 C 36 38 32 43 32 49 Z"/>
+</svg>

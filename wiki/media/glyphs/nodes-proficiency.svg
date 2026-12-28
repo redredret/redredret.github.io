@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>proficiency</title>
+  <!-- Three crates stacked in a pyramid: the same harvest, more of it. -->
+  <rect x="12" y="34" width="18" height="16" rx="2.5"/>
+  <rect x="34" y="34" width="18" height="16" rx="2.5"/>
+  <rect x="23" y="14" width="18" height="16" rx="2.5"/>
+  <path d="M 12 54 H 52" stroke-width="2.8"/>
+</svg>

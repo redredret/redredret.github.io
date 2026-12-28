@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>mini</title>
+  <!-- A small T under a magnifying glass: a mini counted as the full thing. -->
+  <circle cx="28" cy="28" r="17"/>
+  <path d="M 40.5 40.5 L 54 54" stroke-width="5.5"/>
+  <path d="M 18.2 21.5 L 37.8 21.5 L 37.8 28 L 31.2 28 L 31.2 34.5 L 24.8 34.5 L 24.8 28 L 18.2 28 Z" stroke-width="3"/>
+</svg>

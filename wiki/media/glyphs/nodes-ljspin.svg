@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>ljspin</title>
+  <!-- An L and a J standing back to back: the mirrored pair Odd Angles reads. -->
+  <path d="M 12.5 18.5 L 21.5 18.5 L 21.5 36.5 L 30.5 36.5 L 30.5 45.5 L 12.5 45.5 Z"/>
+  <path d="M 33.5 36.5 L 42.5 36.5 L 42.5 18.5 L 51.5 18.5 L 51.5 45.5 L 33.5 45.5 Z"/>
+</svg>

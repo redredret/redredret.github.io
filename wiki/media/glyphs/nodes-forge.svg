@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>forge</title>
+  <!-- An anvil, and the hammer coming down on its face: the Scrap Forge. -->
+  <g transform="translate(1 -1)">
+  <path d="M 9 33 H 53 V 40 H 45 L 41 46 L 47 55 H 21 L 27 46 L 25 40 C 18 40 12 37 9 33 Z"/>
+  <g transform="translate(30 22) rotate(-25)">
+  <rect x="-5.5" y="-8" width="11" height="16" rx="2"/>
+  <path d="M 5.5 0 H 25"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>spoils</title>
+  <!-- A cup: the Spoils of a Versus win. -->
+  <path d="M 20 10 H 44 V 26 C 44 34 38 40 32 40 C 26 40 20 34 20 26 Z"/>
+  <path d="M 20 16 H 12 C 12 26 16 30 22 30 M 44 16 H 52 C 52 26 48 30 42 30" stroke-width="3.2"/>
+  <path d="M 32 40 V 50 M 22 54 H 42" stroke-width="3.4"/>
+</svg>

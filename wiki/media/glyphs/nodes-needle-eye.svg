@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>needle_eye</title>
+  <!-- A needle seen close, its long eye with the thread drawn through it. -->
+  <g transform="translate(-1 1) rotate(45 32 32)">
+  <path d="M 32 57 V 23"/>
+  <rect x="27.5" y="6" width="9" height="17" rx="4.5" stroke-width="3.4"/>
+  <path d="M 32 13 C 44 10 53 20 52 34" stroke-width="2.8"/>
+  </g>
+</svg>

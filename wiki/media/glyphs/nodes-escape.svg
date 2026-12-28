@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>escape</title>
+  <!-- A piece lifted clear of the stack: the Narrow Escape. -->
+  <path d="M 13 34 V 53 H 51 V 34" stroke-width="3.2"/>
+  <path d="M 32 47 L 32 12 M 32 12 L 37.5 19.1 M 32 12 L 26.5 19.1" stroke-width="4.5"/>
+</svg>
