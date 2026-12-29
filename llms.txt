@@ -123,6 +123,14 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-29, **Better rematches**: Go straight back in with a friend, with your supplies full.
+• Resupply puts back the food and boosts you started with, from your bag, after a friendly duel or a co-op run
+• The end of a duel says how you both fought, and who wants a rematch
+• What hit you is named beside your board: a Quad, a spin, a combo
+• Their little board tells you when they're nearly down
+- 2026-12-29, **Press a material in Craft**: Follow a recipe down to what it's made of.
+• Press a material to go to its recipe, and the arrow to go back
+• If you can't craft it, a card says where to find it
 - 2026-12-29, **Learner's Isle comes sooner**: New here? After your first Farm run, go straight to Learner's Isle.
 • You don't need a sword for it, and its enemies have less health in the Story
 • Your first clear pays 2 Oak Planks, and your first goal starts there: an Iron Sword
@@ -148,18 +156,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • An enemy with a light around it is carrying something good
 • A drop that beats what you wear shows its name and what it adds, and lands last on your results
 • A drop only counts as better if you'd lose nothing by wearing it
-- 2026-12-29, **Play on a phone or a tablet**: LDBG now opens on phones and tablets. It's experimental: the game was made for a computer, and it still plays best on one.
-• Slide to move, tap to turn, flick down to drop and flick up to hold
-• Settings has two other ways to play, with buttons on the screen
-• Hold a phone upright for the main menu, the Farm, the Dungeons, Inventory, Craft, Upgrade, the Store and Quests. Some pages still ask you to turn it
-• It's about 50 MB to download, so Wi-Fi is best
-- 2026-12-29, **Less to read on every menu**: The menus show what you can do now, and the rest waits its turn. Nothing you own or earned has moved out of reach.
-• PLAY opens straight onto the Farm, with tabs for the Dungeons and the Arena
-• CLAIM lists everything that's ready: quests, bounties, Feats, and Combat and Skills points too. Press GO TO and it takes you there
-• Katherine and Brann are on the Store's first page, and the Market says when it opens for you
-• The quest board and Feats put what you can't do yet, and what you've finished, in one row each. Press the row to open it
-• The Collection Log dims the enemies you haven't found yet
-• Places that aren't open yet are dim, with a note saying what opens them
 
 ## Data
 
