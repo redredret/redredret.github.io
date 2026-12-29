@@ -1233,6 +1233,15 @@
   "level": 30
  },
  {
+  "id": "bernies_staff",
+  "icon": "bernies_staff.webp",
+  "source": "948a57f080ee1a41",
+  "name": "Bernie's Staff",
+  "rarity": "rare",
+  "type": "weapon",
+  "level": 20
+ },
+ {
   "id": "burning_staff",
   "icon": "burning_staff.webp",
   "source": "9fee4e559b618fc4",
@@ -1258,6 +1267,15 @@
   "rarity": "rare",
   "type": "weapon",
   "level": 35
+ },
+ {
+  "id": "shootys_bow",
+  "icon": "shootys_bow.webp",
+  "source": "5e84ba12e71f94ac",
+  "name": "Shooty's Bow",
+  "rarity": "rare",
+  "type": "weapon",
+  "level": 20
  },
  {
   "id": "magic_ring",

@@ -12,7 +12,7 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 
 ## The game in numbers
 
-- 222 items, including 86 pieces of gear (helmets, armor, swords, bows, staves, bucklers, rings, necklaces), from 140 crafting recipes
+- 224 items, including 88 pieces of gear (helmets, armor, swords, bows, staves, bucklers, rings, necklaces), from 142 crafting recipes
 - 34 kinds of monster, 15 of them bosses
 - 3 Stories: Learner's Isle, a short first one, then 19 fights in Greenshore's and 20 across the Red Desert's 6 locations
 - The Endless Dungeon: 14 regions, a world map to plan trips on, and 10 pets to find
@@ -30,7 +30,7 @@ The Farm is an endless run. Clear lines to gather logs, ore, fish and fiber, the
 
 ## Crafting and gear
 
-Smelt ore into ingots and weave fiber into fabric, then craft 86 pieces of gear from 140 recipes. Everything you wear shows on your character. Trade the rest with other players on the Market for Gold.
+Smelt ore into ingots and weave fiber into fabric, then craft 88 pieces of gear from 142 recipes. Everything you wear shows on your character. Trade the rest with other players on the Market for Gold.
 
 ## Dungeons
 
@@ -103,7 +103,7 @@ A keyboard or a controller, on a computer. Every control can be rebound in Setti
 
 ### Can I play on my phone?
 
-Not yet. LDBG needs a keyboard or a controller, so play it on a computer. Touch controls are planned.
+Yes, but it's experimental. LDBG was made for a keyboard or a controller, so it plays best on a computer. On a phone or tablet you play by touch.
 
 ### How does the RPG side work?
 
@@ -123,48 +123,47 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
-- 2026-12-26, **Menus that are easier to read**: More of the menus look better, and everything plays the same.
-• The Store and the Shop show their places and merchants on big cards
-• Point at Farm, Dungeons or Arena in PLAY to see where it goes, and the Farm's modes show the Farm
-• Quests show who gives them, and Feats show CLAIM only when one is ready
-• Your Attack, Armor and Weapon Bonus are three big numbers in the Inventory, and Craft shows its materials larger
-• Starting a run, the dark breaks into blocks to show your board
-• With a keyboard or a controller you can now go through every feat
-- 2026-12-26, **Your next goal, on the main menu**: The main menu shows what to do next, and Unlocks is simpler.
-• Your next goal is under your fighter, with what it still needs. Press it to open it in Unlocks
-• Unlocks shows three goals at a time, each with one button that takes you where to go
-• The levels are along the bottom. Press one to see what it opens
-• Track a goal to keep it on the main menu
-- 2026-12-26, **See what a run brought closer**: After a dungeon, the results card has a new part: CLOSER NOW.
-• It shows the tasks, quests, bounty, Feats and diaries your run moved forward, and how far along they are
-• It also shows what your next level opens, and how much XP is left
-- 2026-12-26, **Hits feel bigger**: Fights look and sound better. Damage and everything else play the same.
-• Bigger clears sound heavier, and the last hit has a sound of its own
-• A Quad or a big spin that kills sends the enemy flying off into the distance
-• From the fourth clear of a combo, each hit pops the enemy into the air
-• Your combo's damage adds up under the island
-• Duels show damage numbers
-• An enemy low on health sags and sweats
-• Kill one just before it attacks and the fight says Just in time
-- 2026-12-26, **Your Builds stand on your Farm**: More of what you build now shows up behind your board.
-• The Repair Station, Scrap Forge and Training Post each have a place on the Farm once you build them
-• The Cookhouse, Smelter and Trading Post have new looks
-• Everything works as before
-- 2026-12-26, **An easier first run**: New to LDBG? Your first run on the Farm goes easier on you.
-• The controls lesson ends once you've tried every key and cleared a line
-• Garbage comes one row at a time until you've cleared ten lines
-• Stuck? Wait five seconds and a good spot for your piece lights up
-• What's in your welcome vault goes straight on
-- 2026-12-24, **A new view on the Farm**: The Farm looks out over a whole valley now.
-• Mountains, wooded hills and sown fields behind your board
-• Real sunlight and shadows, and wild flowers by the trails
-• Dark Farm is played at night, under the moon
-• Your board is as easy to read as before, and everything plays the same
-- 2026-12-23, **Better-looking menus and fights**: The menus, the Farm and fights look better. Everything plays the same.
-• Every menu page has its own color, with big low-poly shapes behind it
-• The cards beside your board have more room, and their numbers line up
-• You fight on a real piece of ground: grass or stones on top, chunks of rock below
-• Choosing a mode? Point at one to see its place
+- 2026-12-29, **Color Clears, and a last skill for every weapon**: Five new skills, and a new clear to go for.
+• Clear every one of your own blocks and leave only garbage: that's a COLOR CLEAR. It hits 20% harder and heals 5, and on the Farm it gathers 1 more material
+• True Colors and Color Harvest make it worth more
+• Loaded Shot, after Headshot: lines you clear without a Quad load your bow, and the next Quad fires them
+• New Trick, after Overcharge: with a staff, a spin that isn't the same as your last one hits harder
+• Payback, after Opening Blow: with a sword, health you lose comes back as damage on your next Triple, Quad or spin
+• You keep every point you've spent
+- 2026-12-29, **Get your own back in the Story**: Whoever ends your Story run is remembered there. Meet them at that place again, beat them, and it's REVENGE.
+- 2026-12-29, **See the way your trip went**: The Endless Dungeon shows you more of the road.
+• When a trip ends you see the way it went: every place, every fight, who you met and who stopped you
+• At each chest the road card draws the places still to come, up to the arrival chest
+• On the map, a place you've been to shows how many of its drops you've found and which are missing
+- 2026-12-29, **Better gear, and you'll know it**: Better gear turns up sooner, and it's easier to spot.
+• Any enemy in the Story or the Endless Dungeon can drop gear with a Forge effect already on it, 1 time in 100. Level 10 gear starts at your twelfth kill. In co-op you each get your own
+• An enemy with a light around it is carrying something good
+• A drop that beats what you wear shows its name and what it adds, and lands last on your results
+• A drop only counts as better if you'd lose nothing by wearing it
+- 2026-12-29, **Play on a phone or a tablet**: LDBG now opens on phones and tablets. It's experimental: the game was made for a computer, and it still plays best on one.
+• Slide to move, tap to turn, flick down to drop and flick up to hold
+• Settings has two other ways to play, with buttons on the screen
+• Hold a phone upright for the main menu, the Farm, the Dungeons, Inventory, Craft, Upgrade, the Store and Quests. Some pages still ask you to turn it
+• It's about 50 MB to download, so Wi-Fi is best
+- 2026-12-29, **Less to read on every menu**: The menus show what you can do now, and the rest waits its turn. Nothing you own or earned has moved out of reach.
+• PLAY opens straight onto the Farm, with tabs for the Dungeons and the Arena
+• CLAIM lists everything that's ready: quests, bounties, Feats, and Combat and Skills points too. Press GO TO and it takes you there
+• Katherine and Brann are on the Store's first page, and the Market says when it opens for you
+• The quest board and Feats put what you can't do yet, and what you've finished, in one row each. Press the row to open it
+• The Collection Log dims the enemies you haven't found yet
+• Places that aren't open yet are dim, with a note saying what opens them
+- 2026-12-29, **The King's Chest, and two new weapons**: More to find and make between levels 10 and 30.
+• Beat the Bandit King in Greenshore's Story and he leaves a chest. One in eight holds a level 10 piece with a Forge effect already on it
+• Shooty's Bow and Bernie's Staff, from level 20. Make them from a Maple Bow or a Burning Staff and the boss's skin
+• Beat a boss faster than ever and your new time shows as he falls. Your fastest is on his Collection Log page, with another for co-op
+• A flag in the Story marks the furthest you have been, and passing it is a NEW RECORD
+• When a find is the last thing your tracked goal needed, the game says it's ready
+• A new item says which kill it came on
+- 2026-12-29, **Build a Birdhouse on your Farm**: The birds show what's coming, so you can plan for it. What a run pays is the same.
+• Build the Birdhouse from level 3 and NEXT CLEAR, under HOLD, shows the material your next clear gathers. Lv 2 shows the next three
+• A star marks what your goal needs
+• A bar fills up to your next level on the Farm, with your longest run beside it. A new level or a new best shows in hot pink
+• If you aren't tracking a goal, the Farm shows the next one your run can help with. Press its tab, or Tab, to tuck it away
 
 ## Data
 

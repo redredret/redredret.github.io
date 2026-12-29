@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>colorharvest</title>
+  <!-- The harvest basket with a block of garbage going in. -->
+  <path d="M 11 31 H 53"/>
+  <path d="M 14 31 L 18.5 51 A 4 4 0 0 0 22.5 54 H 41.5 A 4 4 0 0 0 45.5 51 L 50 31"/>
+  <path d="M 24 37 L 25.5 48 M 32 37 V 48 M 40 37 L 38.5 48" stroke-width="2.8"/>
+  <path d="M 24 31 V 13 A 2.5 2.5 0 0 1 26.5 10.5 H 37.5 A 2.5 2.5 0 0 1 40 13 V 31"/>
+  <path d="M 28.5 16.5 L 35.5 24.5 M 35.5 16.5 L 28.5 24.5" stroke-width="2.8"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>truecolors</title>
+  <!-- A board with nothing left on it but its garbage, and the shine on its corner. -->
+  <rect x="17" y="13" width="28" height="40" rx="3"/>
+  <path d="M 17 43 H 45 M 24 43 V 53 M 31 43 V 53 M 38 43 V 53" stroke-width="2.8"/>
+  <path d="M 46 5 Q 48.6 10.4 54 13 Q 48.6 15.6 46 21 Q 43.4 15.6 38 13 Q 43.4 10.4 46 5 Z" stroke-width="2.8"/>
+</svg>

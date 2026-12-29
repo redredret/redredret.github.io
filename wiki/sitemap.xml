@@ -52,6 +52,7 @@
   <url><loc>https://ldbg.net/wiki/items/bernie-hat/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/bernie-skin/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/bernie-spirit-hat/</loc></url>
+  <url><loc>https://ldbg.net/wiki/items/bernies-staff/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/binding-page/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/blank-chart/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/bone-meal/</loc></url>
@@ -217,6 +218,7 @@
   <url><loc>https://ldbg.net/wiki/items/scholars-tea/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/scrap/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/scrap-idol/</loc></url>
+  <url><loc>https://ldbg.net/wiki/items/shootys-bow/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/shooty-goggled-hat/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/shooty-hat/</loc></url>
   <url><loc>https://ldbg.net/wiki/items/shooty-skin/</loc></url>
@@ -438,6 +440,8 @@
   <url><loc>https://ldbg.net/wiki/stations/trees-level-4/</loc></url>
   <url><loc>https://ldbg.net/wiki/stations/plants-level-4/</loc></url>
   <url><loc>https://ldbg.net/wiki/stations/training-post/</loc></url>
+  <url><loc>https://ldbg.net/wiki/stations/birdhouse/</loc></url>
+  <url><loc>https://ldbg.net/wiki/stations/birdhouse-2/</loc></url>
   <url><loc>https://ldbg.net/wiki/stations/cookhouse/</loc></url>
   <url><loc>https://ldbg.net/wiki/stations/trading-post/</loc></url>
   <url><loc>https://ldbg.net/wiki/stations/smelter/</loc></url>
@@ -463,6 +467,7 @@
   <url><loc>https://ldbg.net/wiki/skills/rising-rhythm/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/finishing-blow/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/clean-slate/</loc></url>
+  <url><loc>https://ldbg.net/wiki/skills/true-colors/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/stand-firm/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/dodge/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/block/</loc></url>
@@ -475,12 +480,15 @@
   <url><loc>https://ldbg.net/wiki/skills/melee-mastery/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/brawler/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/opening-blow/</loc></url>
+  <url><loc>https://ldbg.net/wiki/skills/payback/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/ranged-mastery/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/sharpshooter/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/headshot/</loc></url>
+  <url><loc>https://ldbg.net/wiki/skills/loaded-shot/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/magic-mastery/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/spellweaver/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/overcharge/</loc></url>
+  <url><loc>https://ldbg.net/wiki/skills/new-trick/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/lifeline/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/crooked-cure/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/small-mercies/</loc></url>
@@ -526,6 +534,7 @@
   <url><loc>https://ldbg.net/wiki/skills/small-wonders/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/half-turn/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/clean-sweep/</loc></url>
+  <url><loc>https://ldbg.net/wiki/skills/color-harvest/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/deep-clean/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/encore/</loc></url>
   <url><loc>https://ldbg.net/wiki/skills/gleaming-clear/</loc></url>
