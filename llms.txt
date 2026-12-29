@@ -123,6 +123,14 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-29, **Learner's Isle comes sooner**: New here? After your first Farm run, go straight to Learner's Isle.
+• You don't need a sword for it, and its enemies have less health in the Story
+• Your first clear pays 2 Oak Planks, and your first goal starts there: an Iron Sword
+• Lose a Story with points to spend, and the results take you to them
+- 2026-12-29, **More to see in the Story**: The Story shows you more of where you are and how you did.
+• Every place in Greenshore says its name when you get there
+• Beat the Cult Leader and Greenshore comes back, with Katherine and Brann running in
+• Lose, and you see how much health they had left
 - 2026-12-29, **Color Clears, and a last skill for every weapon**: Five new skills, and a new clear to go for.
 • Clear every one of your own blocks and leave only garbage: that's a COLOR CLEAR. It hits 20% harder and heals 5, and on the Farm it gathers 1 more material
 • True Colors and Color Harvest make it worth more
@@ -152,18 +160,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • The quest board and Feats put what you can't do yet, and what you've finished, in one row each. Press the row to open it
 • The Collection Log dims the enemies you haven't found yet
 • Places that aren't open yet are dim, with a note saying what opens them
-- 2026-12-29, **The King's Chest, and two new weapons**: More to find and make between levels 10 and 30.
-• Beat the Bandit King in Greenshore's Story and he leaves a chest. One in eight holds a level 10 piece with a Forge effect already on it
-• Shooty's Bow and Bernie's Staff, from level 20. Make them from a Maple Bow or a Burning Staff and the boss's skin
-• Beat a boss faster than ever and your new time shows as he falls. Your fastest is on his Collection Log page, with another for co-op
-• A flag in the Story marks the furthest you have been, and passing it is a NEW RECORD
-• When a find is the last thing your tracked goal needed, the game says it's ready
-• A new item says which kill it came on
-- 2026-12-29, **Build a Birdhouse on your Farm**: The birds show what's coming, so you can plan for it. What a run pays is the same.
-• Build the Birdhouse from level 3 and NEXT CLEAR, under HOLD, shows the material your next clear gathers. Lv 2 shows the next three
-• A star marks what your goal needs
-• A bar fills up to your next level on the Farm, with your longest run beside it. A new level or a new best shows in hot pink
-• If you aren't tracking a goal, the Farm shows the next one your run can help with. Press its tab, or Tab, to tuck it away
 
 ## Data
 
