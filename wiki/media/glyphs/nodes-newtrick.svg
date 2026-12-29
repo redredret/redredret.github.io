@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>newtrick</title>
+  <!-- A T piece mid-turn, an arrow round either side: never the same spin twice. -->
+  <path d="M 19.4 32 H 27.8 V 23.6 H 36.2 V 32 H 44.6 V 40.4 H 19.4 Z" stroke-width="3.6"/>
+  <path d="M 9.7 35 A 22.5 22.5 0 0 1 43 12.4 M 43 12.4 L 40.4 5.6 M 43 12.4 L 36 13.7" stroke-width="3.6"/>
+  <path d="M 54.3 29 A 22.5 22.5 0 0 1 21 51.6 M 21 51.6 L 23.6 58.4 M 21 51.6 L 28 50.3" stroke-width="3.6"/>
+</svg>
