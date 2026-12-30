@@ -123,6 +123,8 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 
 ## Recently added
 
+- 2026-12-29, **A drawn Ranked round says DRAW**: When both boards fall together, the card says DRAW, with a sound of its own.
+• If your rival leaves in the middle of a round, it no longer says you lost
 - 2026-12-29, **New sounds for your best moments**: The big moments have new sounds, played on strings and drums.
 • Rare, Epic and Legendary finds each have their own, and so do the Forge's grades
 • So do winning, losing, duels, a new record, a pet, a repair, a new skill and a big sale
@@ -151,10 +153,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • Payback, after Opening Blow: with a sword, health you lose comes back as damage on your next Triple, Quad or spin
 • You keep every point you've spent
 - 2026-12-29, **Get your own back in the Story**: Whoever ends your Story run is remembered there. Meet them at that place again, beat them, and it's REVENGE.
-- 2026-12-29, **See the way your trip went**: The Endless Dungeon shows you more of the road.
-• When a trip ends you see the way it went: every place, every fight, who you met and who stopped you
-• At each chest the road card draws the places still to come, up to the arrival chest
-• On the map, a place you've been to shows how many of its drops you've found and which are missing
 
 ## Data
 
