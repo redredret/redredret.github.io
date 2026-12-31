@@ -484,7 +484,22 @@
   buildClearRows();
   buildBoard();
   buildSkins();
+  // The trailer's still has a button to press; from then on its own controls do.
+  function setUpTrailer() {
+    const video = document.getElementById('trailer');
+    const button = document.querySelector('.watch-play');
+    if (!video || !button) return;
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      const started = video.play();
+      if (started && started.catch) started.catch(() => { /* Its own controls are there. */ });
+      video.focus();
+    });
+    video.addEventListener('play', () => { button.hidden = true; });
+  }
+
   setUpClips();
+  setUpTrailer();
   // The clear is only worth watching once the two figures standing on the row
   // are drawn; the rest of the page may still be loading.
   const figures = Array.from(document.querySelectorAll('.hero-scene img'));

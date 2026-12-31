@@ -318,15 +318,15 @@ p { margin: 0 0 12px; }
 
 .watch {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
   margin: 30px 0 34px;
 }
-.watch h2, .watch-main, .watch-trailer { grid-column: 1 / -1; }
+.watch h2, .watch-main { grid-column: 1 / -1; }
 .watch h2 { margin: 0; text-align: center; }
-.watch-main { justify-self: center; width: min(100%, 920px); }
+.watch-main { position: relative; justify-self: center; width: min(100%, 920px); }
 .watch figure { margin: 0; }
-.watch video.clip {
+.watch figure video {
   display: block;
   width: 100%;
   height: auto;
@@ -336,7 +336,31 @@ p { margin: 0 0 12px; }
   background: #141c1f;
 }
 .watch figcaption { padding: 8px 4px 0; font-weight: 600; text-align: center; }
-.watch-trailer { justify-self: center; font-weight: 700; }
+.watch .watch-main video { aspect-ratio: 16 / 9; }
+/* Over the still until it plays; main.js shows it, so without a script the
+   video's own controls are all there is. */
+.watch-play {
+  position: absolute;
+  top: calc((100% - 40px) / 2);
+  left: 50%;
+  width: 92px;
+  height: 92px;
+  margin: -46px 0 0 -46px;
+  padding: 0;
+  border: 4px solid var(--gold);
+  border-radius: 50%;
+  background: rgba(13, 20, 22, 0.82);
+  cursor: pointer;
+}
+.watch-play::before {
+  content: "";
+  position: absolute;
+  inset: 24px 20px 24px 29px;
+  background: var(--gold);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.watch-play:hover, .watch-play:focus-visible { background: #0d1416; border-color: var(--gold-lit); }
+.watch-play:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
 
 .inside {
   display: grid;
@@ -1024,6 +1048,8 @@ video.duelist-right { right: 12%; height: 326px; bottom: 2px; }
 
 @media (max-width: 720px) {
   .watch { grid-template-columns: 1fr; }
+  .watch-play { width: 68px; height: 68px; margin: -34px 0 0 -34px; }
+  .watch-play::before { inset: 17px 13px 17px 20px; }
   body { font-size: 16px; }
   .hero { min-height: 0; }
   .hero-copy { padding: 30px 20px 280px; max-width: none; }

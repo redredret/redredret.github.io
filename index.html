@@ -148,7 +148,7 @@
      "name": "Can I play on my phone?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, but it's experimental. LDBG was made for a keyboard or a controller, so it plays best on a computer. On a phone or tablet you play by touch."
+      "text": "Kind of. Touch controls are implemented, but the game was built for mouse and keyboard. Using a phone might lead to issues, but certain game modes should work fine."
      }
     },
     {
@@ -181,6 +181,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "No, it's in early beta and grows every week. New dungeons, bosses, gear and modes come often. The Recently Added list on this page shows the latest."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What's the big idea?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "I wanted to make a block stacking game that consistently rewards the player. After playing similar games for years without anything to show for it, I wanted extrinsic rewards in my block falling games. LDBG was born from this idea, a block stacking game that has progress to build towards, reasons to improve, and wraps block stacking to control the character with an RPG around it."
      }
     }
    ]
@@ -244,22 +252,27 @@
   </section>
 
   <!-- ====================== REAL PLAY ====================== -->
-  <!-- Filmed from the game (tools/film_gameplay.mjs). -->
+  <!-- The owner's trailer, then three clips filmed from the game
+       (tools/film_gameplay.mjs). -->
   <section class="watch" aria-labelledby="watch-title">
     <h2 id="watch-title" class="ink">See it played</h2>
     <figure class="watch-main">
+      <video id="trailer" controls playsinline preload="none" width="1920" height="1080" poster="press/trailer.webp" src="press/trailer.mp4" aria-label="The LDBG trailer, One Monster Down"></video>
+      <button class="watch-play" type="button" aria-label="Play the trailer" hidden></button>
+      <figcaption><a href="https://www.youtube.com/watch?v=xDXr4ZFKUxs">Watch the trailer on YouTube &rsaquo;</a></figcaption>
+    </figure>
+    <figure>
       <video class="clip" data-clip="play_boss" data-plain poster="clips/play_boss.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Two Quads beat the Sandstone Golem in the Red Desert"></video>
-      <figcaption>Clear four lines at once and the boss takes the hit.</figcaption>
+      <figcaption>Clear four lines at once and the boss takes a big hit.</figcaption>
     </figure>
     <figure>
       <video class="clip" data-clip="play_versus" data-plain poster="clips/play_versus.webp" width="1280" height="720" muted playsinline preload="none" aria-label="A Quad sends garbage that knocks a rival out of a Farm Versus round"></video>
-      <figcaption>Farm Versus: bury your rivals in garbage.</figcaption>
+      <figcaption>Farm Versus: bury your rivals in garbage in classic block stacking game modes.</figcaption>
     </figure>
     <figure>
       <video class="clip" data-clip="play_chest" data-plain poster="clips/play_chest.webp" width="1280" height="720" muted playsinline preload="none" aria-label="A reward chest opens on the reels in the Endless Dungeon"></video>
-      <figcaption>Beat a boss in the Endless Dungeon, open the chest.</figcaption>
+      <figcaption>Explore the Endless Dungeon, and earn valuable rewards.</figcaption>
     </figure>
-    <a class="watch-trailer" href="press/#trailer">Watch the trailer &rsaquo;</a>
   </section>
 
   <!-- ====================== WHAT'S INSIDE STRIP ====================== -->
@@ -281,8 +294,8 @@
           <div class="clearrow" aria-hidden="true"></div>
           <span class="chapter-num" aria-hidden="true">I</span>
           <div>
-            <p class="kicker">Chapter I &middot; The Farm</p>
-            <h2 id="farm-title" class="ink">Clear lines, gather materials</h2>
+            <p class="kicker">I &middot; The Farm</p>
+            <h2 id="farm-title" class="ink">Clear lines, get stuff</h2>
           </div>
         </header>
         <div class="banner" style="--area: url(img/area_greenshore.webp)">
@@ -306,12 +319,12 @@
             <article class="mode">
               <img src="img/icons/farm_versus.webp" alt="" width="96" height="96" loading="lazy">
               <h3>Farm Versus</h3>
-              <p>Up to ten players in a room, sending garbage at each other. You keep everything you gather.</p>
+              <p>Up to ten players in a room, sending garbage at each other. Compete with others while earning materials.</p>
             </article>
             <article class="mode mode-dark">
               <img src="img/icons/dark_farm.webp" alt="" width="96" height="96" loading="lazy">
               <h3>Dark Farm</h3>
-              <p>Versus for stakes. Half of everything you gather goes in a pot, and the winner takes it.</p>
+              <p>Versus, but with stakes. Half of everything you gather goes in a pot, and the winner takes it.</p>
             </article>
           </div>
         </div>
@@ -323,7 +336,7 @@
           <div class="clearrow" aria-hidden="true"></div>
           <span class="chapter-num" aria-hidden="true">II</span>
           <div>
-            <p class="kicker">Chapter II &middot; The Armory</p>
+            <p class="kicker">II &middot; The Armory</p>
             <h2 id="armoury-title" class="ink">From leather to adamantite</h2>
           </div>
         </header>
@@ -336,7 +349,7 @@
           </ol>
         </div>
         <div class="chapter-body">
-          <p>Smelt ore into ingots and weave fiber into fabric, then craft <b data-count="content.equipment">89</b> pieces of gear from <b data-count="content.recipes">143</b> recipes. Everything you wear shows on your character. Trade the rest with other players on the Market for Gold.</p>
+          <p>Smelt ore, weave fabric, chop wood, then craft <b data-count="content.equipment">89</b> pieces of gear from <b data-count="content.recipes">143</b> recipes. Trade the rest with other players on the Market for Gold.</p>
           <div class="inventory" data-inventory>
             <div class="inventory-tabs" role="tablist" aria-label="Item kinds">
               <button class="tab" role="tab" aria-selected="true" data-filter="all">All</button>
@@ -586,8 +599,8 @@
           <div class="clearrow" aria-hidden="true"></div>
           <span class="chapter-num" aria-hidden="true">III</span>
           <div>
-            <p class="kicker">Chapter III &middot; Dungeons</p>
-            <h2 id="greenshore-title" class="ink">From the coast to the Red Desert</h2>
+            <p class="kicker">III &middot; Dungeons</p>
+            <h2 id="greenshore-title" class="ink">A whole world to explore</h2>
           </div>
         </header>
         <p class="route-label"><img src="img/icons/greenshore.webp" alt="" width="28" height="28" loading="lazy">Greenshore</p>
@@ -634,12 +647,12 @@
           <div class="clearrow" aria-hidden="true"></div>
           <span class="chapter-num" aria-hidden="true">IV</span>
           <div>
-            <p class="kicker">Chapter IV &middot; Bestiary</p>
-            <h2 id="bestiary-title" class="ink">Wanted, for crimes against your stack</h2>
+            <p class="kicker">IV &middot; Bestiary</p>
+            <h2 id="bestiary-title" class="ink">Wanted.</h2>
           </div>
         </header>
         <div class="chapter-body">
-          <p><b data-count="content.bosses">15</b> bosses and <span data-count="content.regulars">19</span> lesser foes, each with their own way of wrecking your board. The tallies are from the live game.</p>
+          <p><b data-count="content.bosses">15</b> bosses and <span data-count="content.regulars">19</span> lesser foes, each with their own way of destroying your board.</p>
           <h3 class="bestiary-place">Greenshore</h3>
           <ul class="posters">
             <li class="poster" data-enemy="bandit_king"><div class="portrait"><img width="793" height="900" src="img/enemy_bandit_king.webp" srcset="img/enemy_bandit_king_sm.webp 423w, img/enemy_bandit_king.webp 793w" sizes="200px" alt="The Bandit King, a boss in LDBG" loading="lazy"><video class="clip portrait-clip" data-clip="bandit_king_spin" data-play="hover" poster="clips/bandit_king_spin.webp" style="--h: 1.914; --x: -0.522; --y: -0.242" muted playsinline preload="none" aria-hidden="true"></video></div><h3>Bandit King</h3><p>Switches between arrow rain and a blade spin that cuts your top and bottom rows.</p><span class="bounty">Slain <b data-kills="bandit_king">467</b> times</span></li>
@@ -689,8 +702,8 @@
           <div class="clearrow" aria-hidden="true"></div>
           <span class="chapter-num" aria-hidden="true">V</span>
           <div>
-            <p class="kicker">Chapter V &middot; The Arena</p>
-            <h2 id="arena-title" class="ink">Duel for the win, or for their gear</h2>
+            <p class="kicker">V &middot; The Arena</p>
+            <h2 id="arena-title" class="ink">Duel others for their gear</h2>
           </div>
         </header>
         <div class="banner banner-duel" style="--area: url(img/area_spire.webp)">
@@ -699,7 +712,7 @@
           <video class="clip duelist duelist-right" data-clip="hero_mage_block_trick" poster="clips/hero_mage_block_trick.webp" width="336" height="520" muted playsinline preload="none" aria-label="A wizard catching a spinning block on the tip of the Horned Staff"></video>
         </div>
         <div class="chapter-body">
-          <p>Pick an opponent, check their gear, then fight for fun or for a piece of their gear. Better stacking wins.</p>
+          <p>Pick an opponent, check their gear, then fight for fun... or for everything they're wearing.</p>
           <p class="aside-line" data-over="live.duelWins>500" hidden>Duels won so far: <b data-count="live.duelWins">105</b></p>
           <p class="aside-line" data-over="live.versusWins>500" hidden>Versus rounds won on the Farm: <b data-count="live.versusWins">467</b></p>
         </div>
@@ -711,13 +724,13 @@
           <div class="clearrow" aria-hidden="true"></div>
           <span class="chapter-num" aria-hidden="true">VI</span>
           <div>
-            <p class="kicker">Chapter VI &middot; Your Legend</p>
+            <p class="kicker">VI &middot; Your Legend</p>
             <h2 id="grow-title" class="ink">Your account keeps growing</h2>
           </div>
         </header>
         <div class="chapter-body">
-          <p>Take bounties from Rook's board for Marks and Hunter's Rings. Fill in the Collection Log, and work through each Endless Dungeon region's diary from Easy to Elite.</p>
-          <p>Katherine, Vesper and Maeve's stories carry on into the desert, and the Old Man has one of his own. Some quests give you an item to carry. For Brann's Ancient Mask quest, you find a Desert Orb on the Pyramids' mummies and charge it on five desert bosses in one trip.</p>
+          <p>Take bounties, fill in the Collection Log, and work through each Endless Dungeon region's diary from Easy to Elite.</p>
+          <p>Complete quests for the NPCs, or pick your own path to greatness.</p>
           <div class="ledger">
             <div class="ledger-item"><img src="img/icons/upgrades.webp" alt="" width="64" height="64" loading="lazy"><b data-count="content.upgrades">120</b><span>upgrades across <span data-count="content.upgradeTrees">3</span> trees, for Combat, Skills and Build</span></div>
             <div class="ledger-item"><img src="img/icons/greenshore.webp" alt="" width="64" height="64" loading="lazy"><b data-count="content.quests">102</b><span>quests from <span data-count="content.questGivers">8</span> quest givers</span></div>
@@ -774,8 +787,8 @@
           <div class="clearrow" aria-hidden="true"></div>
           <span class="chapter-num" aria-hidden="true">VII</span>
           <div>
-            <p class="kicker">Chapter VII &middot; Questions</p>
-            <h2 id="faq-title" class="ink">What adventurers ask</h2>
+            <p class="kicker">VII &middot; Questions</p>
+            <h2 id="faq-title" class="ink">FAQ</h2>
           </div>
         </header>
         <div class="chapter-body">
@@ -798,7 +811,7 @@
             </div>
             <div class="faq-item">
               <dt>Can I play on my phone?</dt>
-              <dd>Yes, but it's experimental. LDBG was made for a keyboard or a controller, so it plays best on a computer. On a phone or tablet you play by touch.</dd>
+              <dd>Kind of. Touch controls are implemented, but the game was built for mouse and keyboard. Using a phone might lead to issues, but certain game modes should work fine.</dd>
             </div>
             <div class="faq-item">
               <dt>How does the RPG side work?</dt>
@@ -815,6 +828,10 @@
             <div class="faq-item">
               <dt>Is LDBG finished?</dt>
               <dd>No, it's in early beta and grows every week. New dungeons, bosses, gear and modes come often. The Recently Added list on this page shows the latest.</dd>
+            </div>
+            <div class="faq-item">
+              <dt>What's the big idea?</dt>
+              <dd>I wanted to make a block stacking game that consistently rewards the player. After playing similar games for years without anything to show for it, I wanted extrinsic rewards in my block falling games. LDBG was born from this idea, a block stacking game that has progress to build towards, reasons to improve, and wraps block stacking to control the character with an RPG around it.</dd>
             </div>
           </dl>
         </div>
@@ -858,6 +875,10 @@
       <section class="panel" aria-labelledby="new-title">
         <h2 id="new-title" class="plaque">Recently Added</h2>
         <ul class="news" data-news>
+          <li><time datetime="2026-12-31">31 Dec</time><b>Every fifth bounty pays extra</b> Keep your bounty streak going and Rook makes it worth more.
+• When your next turn-in is the fifth in a row, one bounty on his board has a twist and pays extra Marks. There's always an ordinary one beside it
+• Four new twists: no HOLD, a low stack, a spin or a combo to finish. Win that way and it counts
+• Twists about how you win count in co-op now</li>
           <li><time datetime="2026-12-30">30 Dec</time><b>More to do with what you collect</b> What you find now changes how you look.
 • Fill your Collection Log to win six new hair colors. Claim the Hellish Desert's Elite diary to win a seventh, Flame, which runs from red to yellow
 • Character Look has big pictures of every haircut, takes your helmet off while you choose, and has a SURPRISE ME button
@@ -875,11 +896,6 @@
 • The keyboard has layouts for one hand
 • Up on the D-pad drops now, and Exact DAS Cut is on, for everybody. Both can be changed in Settings
 • TRY IT, in Settings, lets you play with your slide before you save it</li>
-          <li><time datetime="2026-12-30">30 Dec</time><b>The end of a run is easier to read</b> The results say less, and say it once.
-• NEW, PET and QUEST are marked on the item itself
-• After a Solo Farm run the results stay up until you go again, and they're gone before your first piece
-• WATCH REPLAY is a small button beside PLAY STATS on every card
-• XP is blue everywhere</li>
         </ul>
         <a class="release-link" href="news/">All the news&nbsp;&rsaquo;</a>
       </section>

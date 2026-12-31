@@ -25,12 +25,12 @@ LDBG is a falling-block puzzle game and an RPG at once. You stack falling pieces
 The Farm is an endless run. Clear lines to gather logs, ore, fish and fiber, then craft with them. Quads, T-Spins and combos gather more.
 
 - **Farm Solo**: Play on your own. Garbage rises faster the longer you last, so keep clearing.
-- **Farm Versus**: Up to ten players in a room, sending garbage at each other. You keep everything you gather.
-- **Dark Farm**: Versus for stakes. Half of everything you gather goes in a pot, and the winner takes it.
+- **Farm Versus**: Up to ten players in a room, sending garbage at each other. Compete with others while earning materials.
+- **Dark Farm**: Versus, but with stakes. Half of everything you gather goes in a pot, and the winner takes it.
 
 ## Crafting and gear
 
-Smelt ore into ingots and weave fiber into fabric, then craft 89 pieces of gear from 143 recipes. Everything you wear shows on your character. Trade the rest with other players on the Market for Gold.
+Smelt ore, weave fabric, chop wood, then craft 89 pieces of gear from 143 recipes. Trade the rest with other players on the Market for Gold.
 
 ## Dungeons
 
@@ -81,7 +81,7 @@ You start on Learner's Isle, with four easy fights to learn on. After it Greensh
 
 ## The Arena
 
-Pick an opponent, check their gear, then fight for fun or for a piece of their gear. Better stacking wins.
+Pick an opponent, check their gear, then fight for fun... or for everything they're wearing.
 
 ## Questions
 
@@ -103,7 +103,7 @@ A keyboard or a controller, on a computer. Every control can be rebound in Setti
 
 ### Can I play on my phone?
 
-Yes, but it's experimental. LDBG was made for a keyboard or a controller, so it plays best on a computer. On a phone or tablet you play by touch.
+Kind of. Touch controls are implemented, but the game was built for mouse and keyboard. Using a phone might lead to issues, but certain game modes should work fine.
 
 ### How does the RPG side work?
 
@@ -121,8 +121,16 @@ Yes. When you log in, your progress is saved online and follows you to any compu
 
 No, it's in early beta and grows every week. New dungeons, bosses, gear and modes come often. The Recently Added list on this page shows the latest.
 
+### What's the big idea?
+
+I wanted to make a block stacking game that consistently rewards the player. After playing similar games for years without anything to show for it, I wanted extrinsic rewards in my block falling games. LDBG was born from this idea, a block stacking game that has progress to build towards, reasons to improve, and wraps block stacking to control the character with an RPG around it.
+
 ## Recently added
 
+- 2026-12-31, **Every fifth bounty pays extra**: Keep your bounty streak going and Rook makes it worth more.
+• When your next turn-in is the fifth in a row, one bounty on his board has a twist and pays extra Marks. There's always an ordinary one beside it
+• Four new twists: no HOLD, a low stack, a spin or a combo to finish. Win that way and it counts
+• Twists about how you win count in co-op now
 - 2026-12-30, **More to do with what you collect**: What you find now changes how you look.
 • Fill your Collection Log to win six new hair colors. Claim the Hellish Desert's Elite diary to win a seventh, Flame, which runs from red to yellow
 • Character Look has big pictures of every haircut, takes your helmet off while you choose, and has a SURPRISE ME button
@@ -164,9 +172,6 @@ No, it's in early beta and grows every week. New dungeons, bosses, gear and mode
 • Your 10th Slime King leaves a Small Vault, and so does every 20th after that
 • Your results draw every wave, who beat you and how much health they had left. A flag marks your best wave
 • KEEP FIGHTING against the Garbage Man starts a little slower
-- 2026-12-30, **New tricks for two enemies**: A Bandit Elite and a Raider each fight their own way now.
-• A Bandit Elite's arrow sticks in your stack: clear its row in three seconds and it flies back at him
-• A Raider takes blocks from your stack, then throws them back. Clear two lines and he drops them
 
 ## Data
 
