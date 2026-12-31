@@ -127,6 +127,7 @@ I wanted to make a block stacking game that consistently rewards the player. Aft
 
 ## Recently added
 
+- 2026-12-31, **Every menu fits your phone**: No more turning it on its side for Friends, co-op, duels or anything else.
 - 2026-12-30, **The Berry King**: A new Slime King waits in the pit, with a new ring to win.
 - 2026-12-30, **Team Combo**: A new co-op skill: take turns clearing lines and you both hit harder.
 - 2026-12-30, **Sudden death in Farm Versus**: From 3:00, everybody gets a new row every 4 seconds.
@@ -134,7 +135,6 @@ I wanted to make a block stacking game that consistently rewards the player. Aft
 - 2026-12-29, **Color Clears**: Leave nothing but garbage on your board to hit harder and heal.
 - 2026-12-29, **Two new boss weapons**: Make Shooty's Bow and Bernie's Staff from level 20.
 - 2026-12-26, **Your next goal**: The main menu shows what to do next, and takes you there.
-- 2026-12-24, **A new view on the Farm**: The Farm looks out over a whole valley, and Dark Farm is played at night.
 
 ## Data
 
