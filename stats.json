@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T21:13:00.056Z",
+  "generatedAt": "2026-12-31T06:17:16.923Z",
   "content": {
-    "items": 224,
-    "equipment": 88,
-    "recipes": 142,
-    "upgrades": 112,
+    "items": 226,
+    "equipment": 89,
+    "recipes": 143,
+    "upgrades": 120,
     "upgradeTrees": 3,
     "enemies": 34,
     "bosses": 15,
@@ -18,7 +18,7 @@
     "garbageWaves": 10,
     "quests": 102,
     "questGivers": 8,
-    "tasks": 97,
+    "tasks": 126,
     "feats": 13
   },
   "live": {
@@ -69,6 +69,7 @@
     "bernie_skin",
     "bernie_spirit_hat",
     "bernies_staff",
+    "berry_idol",
     "binding_page",
     "blank_chart",
     "bone_meal",
@@ -206,6 +207,7 @@
     "raw_guppy",
     "raw_trout",
     "recycler_ring",
+    "rescue_ring",
     "respec_orb",
     "respec_shard",
     "rich_compost",

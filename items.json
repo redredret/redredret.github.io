@@ -261,6 +261,15 @@
   "level": 35
  },
  {
+  "id": "rescue_ring",
+  "icon": "rescue_ring.webp",
+  "source": "312968bc35123a01",
+  "name": "Rescue Ring",
+  "rarity": "epic",
+  "type": "accessory",
+  "level": 40
+ },
+ {
   "id": "ring_of_garbage",
   "icon": "ring_of_garbage.webp",
   "source": "d706f232e91332fe",
@@ -931,6 +940,15 @@
   "icon": "adamantite_ore.webp",
   "source": "2ddcb023cc1d1d88",
   "name": "Adamantite Ore",
+  "rarity": "rare",
+  "type": "material",
+  "level": 1
+ },
+ {
+  "id": "berry_idol",
+  "icon": "berry_idol.webp",
+  "source": "31a73a76f9134a46",
+  "name": "Berry Idol",
   "rarity": "rare",
   "type": "material",
   "level": 1
