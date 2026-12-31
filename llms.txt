@@ -127,55 +127,18 @@ I wanted to make a block stacking game that consistently rewards the player. Aft
 
 ## Recently added
 
-- 2026-12-31, **Every fifth bounty pays extra**: Keep your bounty streak going and Rook makes it worth more.
-• When your next turn-in is the fifth in a row, one bounty on his board has a twist and pays extra Marks. There's always an ordinary one beside it
-• Four new twists: no HOLD, a low stack, a spin or a combo to finish. Win that way and it counts
-• Twists about how you win count in co-op now
-- 2026-12-30, **More to do with what you collect**: What you find now changes how you look.
-• Fill your Collection Log to win six new hair colors. Claim the Hellish Desert's Elite diary to win a seventh, Flame, which runs from red to yellow
-• Character Look has big pictures of every haircut, takes your helmet off while you choose, and has a SURPRISE ME button
-• The Collection Log opens on everything there is to find, and says which pages are nearly done
-• Pick a pet on the PETS page and it stands there. Press it and it jumps
-• In a run, your pet cheers a Quad, a spin or an All Clear
-• Player card, on a friend's menu, shows their character, what they're wearing, their pet and their badges
-• SHUFFLE, on Skins, wears another of your skins each time you're back at the menu
-- 2026-12-30, **Quests worth doing**: The townsfolk want fights won their way now.
-• Daily tasks ask how you win: with a spin, without HOLD, without getting hurt. The fight tells you as the enemy steps up
-- 2026-12-30, **Play it with a controller, your way**: Controllers feel right now, and Settings makes it easy to find what suits you.
-• One push of the stick is one move, and a slide goes as far as you hold it
-• Buttons go by the names on your own controller: Xbox, PlayStation or Nintendo
-• The triggers can be bound, and it rumbles
-• The keyboard has layouts for one hand
-• Up on the D-pad drops now, and Exact DAS Cut is on, for everybody. Both can be changed in Settings
-• TRY IT, in Settings, lets you play with your slide before you save it
-- 2026-12-30, **The end of a run is easier to read**: The results say less, and say it once.
-• NEW, PET and QUEST are marked on the item itself
-• After a Solo Farm run the results stay up until you go again, and they're gone before your first piece
-• WATCH REPLAY is a small button beside PLAY STATS on every card
-• XP is blue everywhere
-- 2026-12-30, **Versus and Ranked show you more**: Know how your rivals are doing without looking away from your board.
-• A bar beside your board shows how high your rivals are stacked
-• A rival who tops out is a K.O., and you see their board go
-• Out early in a big room? Your board shows a player who's still in
-• Farm Versus goes to sudden death at 3:00: a row for everybody every 4 seconds
-• Your Farm level climbs from 2:00 of a versus round, so long rounds pay more
-• Ranked has a clock, lights up for sudden death and says when it's MATCH POINT
-• The RANKED card shows your rank, how far the next one is and your last ten matches
-- 2026-12-30, **Co-op is more of a team**: What you do together counts, and you can both see it.
-• Team Combo is a new Combat skill: take turns clearing lines and you both hit harder
-• It works if only one of you has it, at half strength
-• Their little board tells you when they're in trouble
-• Revive them and you run over and pull them up
-- 2026-12-30, **The Berry King**: A new Slime King waits in the pit, and both challenges show you how close you came.
-• The Berry King comes on waves 3, 6 and 8 of every ten. His own slime comes up under your stack
-• He can drop a Berry Idol. It makes the Rescue Ring, which fills your 4 lowest rows when you're near the top
-• Your 10th Slime King leaves a Small Vault, and so does every 20th after that
-• Your results draw every wave, who beat you and how much health they had left. A flag marks your best wave
-• KEEP FIGHTING against the Garbage Man starts a little slower
+- 2026-12-30, **The Berry King**: A new Slime King waits in the pit, with a new ring to win.
+- 2026-12-30, **Team Combo**: A new co-op skill: take turns clearing lines and you both hit harder.
+- 2026-12-30, **Sudden death in Farm Versus**: From 3:00, everybody gets a new row every 4 seconds.
+- 2026-12-29, **Play on a phone or a tablet**: It's experimental, and the game still plays best on a computer.
+- 2026-12-29, **Color Clears**: Leave nothing but garbage on your board to hit harder and heal.
+- 2026-12-29, **Two new boss weapons**: Make Shooty's Bow and Bernie's Staff from level 20.
+- 2026-12-26, **Your next goal**: The main menu shows what to do next, and takes you there.
+- 2026-12-24, **A new view on the Farm**: The Farm looks out over a whole valley, and Dark Farm is played at night.
 
 ## Data
 
 - [Live statistics and content counts (JSON)](https://ldbg.net/stats.json)
 - [Every obtainable item, with rarity and level (JSON)](https://ldbg.net/items.json)
-- [Everything added to the game, newest first](https://ldbg.net/news/), and the same [as JSON](https://ldbg.net/news.json)
+- [The biggest changes to the game, newest first](https://ldbg.net/news/), and the same [as JSON](https://ldbg.net/news.json)
 - [Press page](https://ldbg.net/press/): facts, logo, trailer, screenshots and clips
